@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-11-30",
-updated_sgt: "30 Nov 2026, 8:30 AM",
+updated: "2026-12-01",
+updated_sgt: "1 Dec 2026, 8:26 AM",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,8 +99,8 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-11-24",
-whatsNewUpdated: "2026-11-30 8:30 AM SGT",
+whatsNewWeekOf: "2026-11-25",
+whatsNewUpdated: "2026-12-01 8:26 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
@@ -109,9 +109,9 @@ comingUp: [
   "time": "30 Nov–4 Dec, Las Vegas",
   "event": "AWS re:Invent 2026",
   "status": "Confirmed",
-  "note": "AWS events page. Specific chip or Trainium announcements are not listed there.",
-  "src": "AWS events page",
-  "url": "https://aws.amazon.com/events/reinvent/"
+  "note": "AWS keynotes page: CEO Matt Garman keynote Tue 1 Dec 8:30–10:45 a.m. PT (~00:30 2 Dec SGT) with Peter DeSantis and Sam Altman listed; Technical Innovations keynote Thu 3 Dec 8:30–10:00 a.m. PT (~00:30 4 Dec SGT) with Chief Trainium Architect Ron Diamant. No chip launch is confirmed until AWS announces it.",
+  "src": "AWS re:Invent keynotes page",
+  "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
  },
  {
   "date": "2026-12-01",
@@ -132,20 +132,40 @@ comingUp: [
   "url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx"
  },
  {
-  "date": "2026-11-30",
-  "event": "House reportedly to consider the Senate-passed permitting bill after members return",
-  "status": "Reported",
-  "note": "Bloomberg Government, 24 Nov 2026, 11:26 p.m. UTC, citing aides familiar with the plan, says the House will consider H.R. 2347 next week and that the House and Senate plan to return to Washington on 30 Nov. Not a House calendar entry opened for this item. Congress.gov’s latest action is still Senate passage on 19 Nov, 62–33. Not law.",
-  "src": "Bloomberg Government, 2026-11-24 (reported)",
-  "url": "https://news.bgov.com/bloomberg-government-news/house-plans-to-take-up-bipartisan-permitting-bill-vote-next-week"
+  "date": "2026-12-01",
+  "time": "Week of 30 Nov; Rules Committee met 30 Nov, 4:00 p.m. ET",
+  "event": "House floor consideration of the Senate amendment to H.R. 2347 (permitting bill)",
+  "status": "Scheduled",
+  "note": "House Majority Leader’s ‘Floor Lookout: Week of November 30, 2026’ lists the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, for this week; the Rules Committee page shows its meeting on Monday 30 Nov at 4:00 p.m. The exact floor day is not on the leader’s page (a 1 Dec vote is reported by secondary outlets only). Senate passed it 19 Nov, 62–33. Not law until the House passes it unchanged and the President signs.",
+  "src": "House Majority Leader floor lookout; House Rules Committee",
+  "url": "https://www.majorityleader.gov/news/documentsingle.aspx?DocumentID=6106"
  },
  {
   "date": "2026-12-01",
-  "event": "House committees’ transcribed interview of Huang (reported)",
-  "status": "Reported",
-  "note": "CNBC, 24 Nov 2026, updated 12:51 p.m. EST, says the chairs of Foreign Affairs, the Select Committee on the CCP, and the Select Committee on Intelligence said Huang has confirmed he will appear for a transcribed interview that day, behind closed doors. No committee notice was opened, and no start time is taken from CNBC. This is not a public hearing and not a finding.",
-  "src": "CNBC, 2026-11-24, updated 12:51 p.m. EST (reported)",
-  "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html"
+  "time": "9:00 a.m. ET (~10:00 p.m. 1 Dec SGT), Rayburn 2172",
+  "event": "House Foreign Affairs and China Select Committee closed-door transcribed interview of Huang",
+  "status": "Confirmed",
+  "note": "House Foreign Affairs Committee media advisory dated 30 Nov 2026: the chairs and ranking members of Foreign Affairs and the Select Committee on China will hold a closed-door, transcribed interview with NVIDIA CEO Jensen Huang on Tuesday 1 Dec at 9:00 a.m. ET in Rayburn 2172; media will be notified when it ends. Closed-door, not a public hearing and not a finding. CNBC (24 Nov) had also named the Intelligence Committee; the advisory lists Foreign Affairs and the China committee.",
+  "src": "House Foreign Affairs Committee media advisory, 2026-11-30",
+  "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp"
+ },
+ {
+  "date": "2026-12-01",
+  "time": "2:00–2:40 p.m. EST (~3:00 a.m. 2 Dec SGT)",
+  "event": "NVIDIA GTC Washington, D.C. spotlight: Ian Buck on NVIDIA’s full-stack platform",
+  "status": "Confirmed",
+  "note": "NVIDIA GTC DC spotlight-sessions page lists Ian Buck (VP and GM, Hyperscale & HPC) first, followed by sessions on agents, open models and physical AI through 5:10 p.m. EST. Jensen Huang is not listed as speaker.",
+  "src": "NVIDIA GTC DC page",
+  "url": "https://www.nvidia.com/gtc/dc/spotlight-sessions/"
+ },
+ {
+  "date": "2026-12-02",
+  "time": "2–3 Dec, Fira Barcelona Gran Via",
+  "event": "HPE Discover Barcelona 2026",
+  "status": "Confirmed",
+  "note": "HPE’s event page. Antonio Neri’s keynote is listed for Wednesday 2 Dec 2026, 9:30–10:30 CET. This is a conference date, not an earnings release, and the page does not give a new capex figure.",
+  "src": "HPE Discover Barcelona",
+  "url": "https://www.hpe.com/us/en/discover/barcelona.html"
  },
  {
   "date": "2026-12-03",
@@ -172,15 +192,6 @@ comingUp: [
   "note": "Associated Press, Josh Boak, updated 6:32 a.m. MST on 26 Nov 2026, says Trump will travel to Arizona on 4 Dec to speak at the groundbreaking for a new TSMC foundry, according to both the White House and the company. The Arizona Republic, updated 25 Nov 2026, 5:06 p.m. MT, says TSMC spokesperson Christine Dotts said the president will be the special guest at a TSMC event on 4 Dec, and that the White House says he will speak at the groundbreaking. The Hill, 27 Nov 2026, 1:49 p.m. ET, says a White House official said the ceremony will celebrate TSMC Arizona’s phase-5 expansion and the launch of its South Campus Project, and that a TSMC spokesperson confirmed the visit. No TSMC newsroom release and no White House schedule page were opened. Not a new capex figure.",
   "src": "Associated Press, updated 2026-11-26 6:32 a.m. MST; Arizona Republic, updated 2026-11-25 5:06 p.m. MT; The Hill, 2026-11-27 1:49 p.m. ET (reported)",
   "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85"
- },
- {
-  "date": "2026-12-02",
-  "time": "2–3 Dec, Fira Barcelona Gran Via",
-  "event": "HPE Discover Barcelona 2026",
-  "status": "Confirmed",
-  "note": "HPE’s event page. Antonio Neri’s keynote is listed for Wednesday 2 Dec 2026, 9:30–10:30 CET. This is a conference date, not an earnings release, and the page does not give a new capex figure.",
-  "src": "HPE Discover Barcelona",
-  "url": "https://www.hpe.com/us/en/discover/barcelona.html"
  },
  {
   "date": "2026-12-08",
@@ -225,6 +236,15 @@ comingUp: [
   "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx"
  },
  {
+  "date": "2026-12-10",
+  "time": "13:30 Taipei (13:30 SGT)",
+  "event": "TSMC November 2026 monthly sales",
+  "status": "Confirmed",
+  "note": "TSMC investor-relations financial calendar.",
+  "src": "TSMC IR financial calendar",
+  "url": "https://investor.tsmc.com/english/financial-calendar"
+ },
+ {
   "date": "2026-12-11",
   "time": "After the US close, on the methodology calendar",
   "event": "Nasdaq-100 annual reconstitution announcement",
@@ -243,8 +263,96 @@ comingUp: [
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  }
 ],
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (24–30 Nov 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (25 Nov–1 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+ {
+  "date": "2026-12-01",
+  "layer": "memory",
+  "headline": "South Korea’s November exports hit a record $121.6 billion; chip exports up 265% to $62.98 billion (official data)",
+  "detail": "Yonhap, 1 Dec 2026, 09:05 KST, citing the Ministry of Trade, Industry and Resources press release: exports rose over 100% on-year to a record US$121.6 billion in November; semiconductor exports jumped 265% on-year to $62.98 billion; imports rose 42% to $73.03 billion; trade surplus $48.61 billion. The ministry release itself was not opened; figures are as Yonhap reports them. The 1–20 Nov customs preliminary (23 Nov) had chips at $38.5 billion, up 294.4%. Country-level data, not company results.",
+  "url": "https://en.yna.co.kr/view/AEN20261201002800320",
+  "src": "Yonhap, 2026-12-01 09:05 KST, citing MOTIR (official data)"
+ },
+ {
+  "date": "2026-12-01",
+  "layer": "memory",
+  "headline": "KB Securities: memory shortage to worsen in 2027; DRAM supply meeting only 50–60% of demand (broker view, reported)",
+  "detail": "Chosun Biz, 1 Dec 2026, 08:04 KST: KB Securities research head Kim Dong-won says major customers show no sign of scaling back AI data-center investment or memory demand; memory inventories at a record low of under 10 days; supply meets 50–60% of DRAM and 60–70% of NAND demand; DRAM bit-shipment growth at most 20% in 2027 vs 26% demand growth. Chosun also says Samsung has completed 2027 HBM4 price talks with prices ‘understood to be’ 150% higher — an unconfirmed industry figure, not Samsung guidance. Broker opinion and forecast, not company guidance.",
+  "url": "https://biz.chosun.com/en/en-finance/2026/12/01/XWAFKAHOZ5HAZMBFJBSG2BFZ24/",
+  "src": "Chosun Biz, 2026-12-01 08:04 KST (KB Securities view; reported)"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "semis",
+  "headline": "NVIDIA: Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 NVIDIA GPUs in Israel through 2030 (company)",
+  "detail": "NVIDIA newsroom, 30 Nov 2026: AI factories with Blackwell and Rubin GPUs, Grace and Vera CPUs, Spectrum-X/Spectrum-6 Ethernet and Quantum-X800 InfiniBand, coming online in phases through 2030. Nebius says it has more than 200 MW of contracted capacity in Israel; SDS AI is adding 30,240 Rubin GPUs through 2027 and plans 100,000 GPUs in total by 2029. Company announcement; no dollar value or MW total for the whole program given.",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+  "src": "NVIDIA newsroom, 2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "semis",
+  "headline": "NVIDIA expands export-control compliance: Fleet Intelligence location verification required for non-US neoclouds; new chief compliance officer role (company)",
+  "detail": "NVIDIA newsroom, 30 Nov 2026: NVIDIA will require Fleet Intelligence, which lets customers verify GPU identity and location for BIS audits, for non-US neocloud providers; it says the tool already covers over 100,000 data-center GPUs in the field. It is applying Commerce’s new remote-access rules worldwide, creating a chief compliance officer reporting to the CEO and board (external candidates being evaluated), and a VP of Global Intelligence/National Security. Announced the day before Huang’s closed-door House interview. Company statement; not a regulatory finding.",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+  "src": "NVIDIA newsroom, 2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "capex",
+  "headline": "Queensland pauses the council decision on the Anthropic-anchored 1.44 GW Western Downs Digital Park for 60 business days (pause, not a rejection)",
+  "detail": "Reuters, 30 Nov 2026: the state directed Western Downs Regional Council to pause its decision for 60 business days while it finalises a data-centre planning framework weighing electricity, water and community impacts; planned computing load 1.44 GW; developer Zerra DC (Singapore), backed by Macquarie Capital; Anthropic would be anchor tenant. ABC News, 1 Dec 2026 (updated 10:29 a.m. AEST): Deputy Premier Jarrod Bleijie’s extraordinary gazette was issued Friday 27 Nov; Anthropic and Zerra DC said in a joint statement they support the decision; the mayor says council remains assessment manager and the application is undecided. Forbes Australia (30 Nov) describes it as a $32 billion campus — Forbes’s figure, currency not specified as company guidance. This is a procedural pause; no cancellation or delay of construction is stated.",
+  "url": "https://www.investing.com/news/stock-market-news/australian-state-pauses-anthropics-big-data-centre-application-until-2027-5055105",
+  "src": "Reuters (via Investing.com), 2026-11-30; ABC News, 2026-12-01; Forbes Australia, 2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "power",
+  "headline": "Ontario proposes a top ‘Class C’ electricity rate for data centres above 1 MW and new grid surcharges (proposed, not law)",
+  "detail": "Ontario Newsroom, 30 Nov 2026: the province unveiled its AI Industrial Strategy and Data Centre Playbook and proposes a new Class C rate class, the highest industrial rate, for new and existing data centres above 1 MW, with upcoming legislation to enable surcharges for new transmission and generation. CBC News, 30 Nov 2026: Energy Minister Stephen Lecce said data centres would pay $160 per MWh (CAD), applying retroactively to existing data centres; the measures are part of the Strengthening Sovereignty and Affordability Act, 2026, introduced that day — if passed. Surcharges not finalised. Proposal, not enacted policy.",
+  "url": "https://news.ontario.ca/en/release/1008339/ontario_unveils_its_ai_industrial_strategy_and_data_centre_playbook",
+  "src": "Ontario Newsroom, 2026-11-30; CBC News, 2026-11-30 (proposed)"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "power",
+  "headline": "Bloomberg: SpaceX’s Texas air-permit request lists about 4.3 GW of Bloom Energy fuel cells for its $24 billion Starbase compute facility (permit filing, reported)",
+  "detail": "Bloomberg Law, 30 Nov 2026, 9:48 p.m. UTC: the permit request was filed with the Texas Commission on Environmental Quality on 13 Nov and obtained via a public-records request; Bloom’s fuel cells would total about 4.3 GW at the facility. A permit application, not a disclosed Bloom contract; no price, timing or terms disclosed. The $24 billion figure is Bloomberg’s description of the facility.",
+  "url": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1",
+  "src": "Bloomberg Law, 2026-11-30 (reported; permit filing)"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "capex",
+  "headline": "Bloomberg: CoreWeave launches a $4.3 billion six-year loan backed by its Meta contract to buy Nvidia chips for Dalton, Georgia (reported)",
+  "detail": "Aju Press, 1 Dec 2026 08:00 KST, citing Bloomberg (30 Nov, people familiar): the loan is secured by the AI chips CoreWeave runs for Meta, yields at least 7.6% versus about 16% on CoreWeave’s junk-rated 2032 bonds; early orders exceeded the deal size; proceeds for Nvidia chips at a Dalton, Georgia data center. CoreWeave raised a similar $8.5 billion Meta-backed loan in March. Separate from the $4.5 billion bank loan sale reported 26 Nov. Not a CoreWeave release.",
+  "url": "https://www.ajupress.com/view/20261201075900691",
+  "src": "Bloomberg, 2026-11-30, via Aju Press 2026-12-01 (reported)"
+ },
+ {
+  "date": "2026-11-30",
+  "layer": "capex",
+  "headline": "Edo Teraone secures project financing and starts building a 50 MW (32 MW IT) AI data center in Incheon; KT Cloud main tenant",
+  "detail": "Chosun Biz, 30 Nov 2026, 14:05 KST: total project cost about 870 billion won; gross floor area about 39,174 m²; power supply 50 MW, IT capacity 32 MW; completion targeted 2H 2029; KT Cloud will design, build and operate it as main tenant; Hyundai Engineering builds and guarantees completion. Company statement as reported.",
+  "url": "https://biz.chosun.com/en/en-realestate/2026/11/30/HS2H43QYE5DNLACA32VDFA73MY/",
+  "src": "Chosun Biz, 2026-11-30"
+ },
+ {
+  "date": "2026-11-29",
+  "layer": "semis",
+  "headline": "Bloomberg: Amazon is testing Trainium in data centers it doesn’t run, ahead of ready-to-use system sales from late 2027 (reported)",
+  "detail": "Bloomberg, 29 Nov 2026, as summarised by TrendForce (30 Nov): Amazon is testing Trainium outside AWS and checking compatibility with third-party networking; it plans to sell complete systems, first shipments expected late 2027; Graviton sales could follow; Peter DeSantis says external scale depends on TSMC allocation. Company context: Andy Jassy said on the 29 Oct Q3 call Amazon intends to offer Trainium outside AWS late in 2027. More detail may come at re:Invent (Technical Innovations keynote 3 Dec).",
+  "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
+  "src": "Bloomberg, 2026-11-29, via TrendForce 2026-11-30 (reported)"
+ },
+ {
+  "date": "2026-11-29",
+  "layer": "capex",
+  "headline": "J.P. Morgan: global AI capex to nearly double to almost $1.4 trillion in 2027; Big Five cash capex $1.27 trillion (bank forecast)",
+  "detail": "Investing.com, 29 Nov 2026, on a J.P. Morgan research report: global AI capex near $1.4 trillion in 2027 before growth slows sharply in 2028; combined cash capex at Alphabet, Amazon, Meta, Microsoft and Oracle up 58% to $1.27 trillion in 2027, growth moderating to 14% in 2028; $7 trillion cumulative AI data-center spend 2027–2031 for 151 GW (up from $5.5 trillion for 2026–2030); $450 billion of high-grade AI debt issuance in 2027. Wall Street forecast, not company guidance.",
+  "url": "https://www.investing.com/news/stock-market-news/why-jpmorgan-says-2027-will-be-a-big-and-strange-year-in-ai-capex-5054648",
+  "src": "Investing.com, 2026-11-29 (J.P. Morgan forecast)"
+ },
  {
   "date": "2026-11-29",
   "published_at": "2026-11-29T18:32:41.000Z",
@@ -253,6 +361,14 @@ whatsNewThisWeek: [
   "detail": "Elon Musk, @elonmusk, 29 Nov 2026, 18:32:41 UTC. The post is the source of the claim. The text is: \u201cConnecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.\u201d Half a megavolt is 500 kV. The almost one gigawatt is Musk\u2019s wording for additional power. The post says \u201cconnecting.\u201d It does not say the line is energized, and it does not give a date for full load. Voltgrid, 29 Nov 2026, 4:38 p.m. ET, says it found no TVA or MLGW statement on this link, so the 500 kV figure and the almost 1 GW rest on the post. This feed did not open a TVA or MLGW release dated 29 Nov. An August TVA board approval for a load above 100 MW is before this window and is not the same figure.",
   "url": "https://x.com/elonmusk/status/2127108500866126131",
   "src": "Elon Musk, @elonmusk, 2026-11-29 18:32:41 UTC (reported; not a TVA or MLGW figure); Voltgrid, 2026-11-29 4:38 p.m. ET"
+ },
+ {
+  "date": "2026-11-28",
+  "layer": "capex",
+  "headline": "Google halts works at its Farciennes, Belgium data-center site after Wallonia says a building went up without a valid permit",
+  "detail": "Brussels Times/Belga, 28 Nov 2026: Google confirmed the pause on Saturday, saying it halted activity in line with authorities’ instructions and holds other permits not in dispute. Politico Europe, 29 Nov 2026 3:08 p.m. CET, quotes spokesperson Michiel Sallaets: ‘We have halted works consistent with the direction from local authorities and pending additional guidance.’ The Guardian (27 Nov) and RTBF (26 Nov) report regional official Raphaël Stokis said a 30,000 m² building was almost finished although the amended permit (fewer buildings, River Sambre water cooling) had been refused; about 300 workers told to stop. Google’s Council of State appeal is to be heard 7 Jan 2027. A permit dispute stop-work, not a Google cancellation.",
+  "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
+  "src": "Brussels Times/Belga, 2026-11-28; Politico Europe, 2026-11-29; The Guardian, 2026-11-27"
  },
  {
   "date": "2026-11-28",
@@ -435,66 +551,6 @@ whatsNewThisWeek: [
   "detail": "MIT Technology Review, 25 Nov 2026, Casey Crownhart. No clock is printed. The same writer’s 24 Nov 2026 feature is where the Cleanview and BloombergNEF figures below are set out. The 25 Nov essay points back to that feature and repeats the planned-capacity total. These are announced projects, not plants in service, and the feature says it is possible that not all of them will be built. The feature says that as of October 2026, data from Cleanview, a market-intelligence company, show data-center developers have announced plans for more than 100 behind-the-meter gas plants in the United States, with combined planned capacity of over 115 gigawatts. It says the vast majority of those announcements have come since the beginning of 2025. The comparison with “more than double the peak power demand of California” is the feature’s. Cleanview’s own tracker was not opened. The feature says just 4.9 gigawatts of behind-the-meter gas projects tied to data centers are operating and 15.8 gigawatts are under construction, according to Cleanview’s data. It says BloombergNEF is tracking 181 gigawatts of announced on-site natural-gas plants at data centers globally, with 90% of that capacity designated for the United States. It says a BloombergNEF report finds that if all planned behind-the-meter gas plants for data centers in the United States go ahead, they could emit 345 million metric tons of carbon dioxide equivalent a year by 2035, which is 152 million metric tons more than if those data centers drew power from the US grid. The feature says that difference is greater than the total annual emissions of the Netherlands. Those tonnage figures are the feature’s account of BloombergNEF. The BloombergNEF report was not opened. The 25 Nov essay, citing an August announcement that is before this window, says PJM accepted proposals for 715 projects with a capacity of over 200 gigawatts, and that nearly half of that capacity was natural-gas plants. “Nearly half” is the essay’s wording. It says an analysis by Kevin Kircher of Purdue finds that if all the projects in the queue were built, the fossil-fuel share on PJM’s grid would rise from 61% to 67%. That is an analysis of a queue, not a metered result. The essay says plans for the Meta data center in Louisiana have expanded and the local utility went from three planned natural-gas plants to 10. That is the essay’s account. The utility filing was not opened. It says Meta’s emissions are up 45% over last year’s, according to the company’s 2026 sustainability report, against 18% for Google, 16% for Amazon and 25% for Microsoft, and that Meta is “reevaluating” its 2030 net-zero goal, with no details on how or when. The report was not opened. Those percentages are the essay’s account of it. Feature: https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
   "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants",
   "src": "MIT Technology Review, 2026-11-25 (no clock), citing its 2026-11-24 feature; Cleanview and BloombergNEF figures as MIT Technology Review reports them; PJM queue is an August announcement"
- },
- {
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T08:00:00-05:00",
-  "layer": "capex",
-  "headline": "Polaris Forge 2: first 25 MW hall in Harwood ready for service; base-build commissioning of the first 75 MW complete",
-  "detail": "Applied Digital, Dallas, 24 Nov 2026, 8:00 a.m. EST, on GlobeNewswire. This is a commissioning milestone at Polaris Forge 2. It is not the 23 Nov lease, and the customer is not named. The company says it has completed base-build commissioning for the first 75 MW of its initial 150 MW data-center building at Polaris Forge 2 in Harwood, North Dakota. Within that phase, it says it has completed the integrated fit-out of the first 25 MW data hall and achieved Ready for Service on schedule. It says the base-build infrastructure for the full 75 MW phase has been tested and commissioned, and that the remaining 50 MW can now advance through fit-out and customer delivery. That remaining 50 MW is not described as ready for service. The company says this is the first Ready for Service achievement at its second AI Factory campus, following delivery of 250 MW of operational critical IT load at Polaris Forge 1 in Ellendale. That Ellendale figure is the company’s comparison. It is not a new Ellendale delivery in this release. The company says the Harwood building is fully leased as part of the customer’s 200 MW long-term lease at Polaris Forge 2, and that the building contributes to a portfolio of more than $41 billion in contracted base-term lease revenue. That portfolio total is the same wording as in the 23 Nov lease release. This release does not say the 23 Nov lease is this building. It says each 150 MW building is commissioned in two 75 MW phases, with three 25 MW data halls tested and commissioned together in each phase. Data Center Dynamics, 25 Nov 2026, no clock printed, reports the same 24 Nov milestone. DCD: https://www.datacenterdynamics.com/en/news/applied-digital-brings-online-25mw-data-hall-at-polaris-forge-2-data-center-in-north-dakota/",
-  "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
-  "src": "Applied Digital, 2026-11-24 8:00 a.m. EST; Data Center Dynamics, 2026-11-25 (no clock)"
- },
- {
-  "date": "2026-11-24",
-  "layer": "capex",
-  "headline": "XTX Markets opens its first Kajaani data centre, 22.5 MW of IT capacity; power for a third building remains uncertain on the company’s account",
-  "detail": "XTX Markets, London and Kajaani, 24 Nov 2026. No clock is printed. The company says it opened the first data centre on its Kajaani campus. The first facility provides 22.5 MW of IT power capacity and has 15,000 square metres of floor space, on a 193-hectare site. The second data centre is scheduled to become operational in 2027. That is a schedule, not a recorded opening. The company says it has hired more than 30 full-time employees in Kajaani and that the site can accommodate 50 permanent employees. It says this is the first time its compute is housed in its own data-centre infrastructure. Chief operating officer Mike Irwin says the firm has already invested over €400 million in construction, overwhelmingly with Finnish companies, and has ambitions to invest billions more. The billions are an ambition, not a contracted sum. He says those ambitions are being put at risk by expropriation permitting for grid development, and that without meaningful government engagement “future investment decisions will inevitably be called into question.” That is the company’s statement. It is not a finding that the opened hall, or the second building, has been cancelled or delayed. The company says electricity supply and grid connections have been secured for the first two facilities, and that permitting delays mean power availability remains uncertain for the third facility, already under construction and due for completion in mid-2028, and for further facilities planned annually after that. The third building’s completion date is the company’s “due for completion.” The power for it is the company’s “uncertain,” not a utility order opened for this item. The company says the data centre operates without consuming water for cooling. It says new philanthropic commitments total more than €1.6 million. On the move from leased space, it says that in one six-week period the team moved 417 petabytes of storage capacity, 385 servers containing 17,000 drives, with a combined weight of 26 tonnes, from a leased centre five kilometres away. Data Center Dynamics, 25 Nov 2026, no clock printed, reports the same opening. Dollar conversions in that article are not used. DCD: https://www.datacenterdynamics.com/en/news/quant-trading-firm-xtx-markets-launches-225mw-data-center-in-kajaani-finland/",
-  "url": "https://www.xtxmarkets.com/news/2026-xtx-markets-opens-first-data-centre/",
-  "src": "XTX Markets, 2026-11-24 (no clock printed); Data Center Dynamics, 2026-11-25 (no clock)"
- },
- {
-  "date": "2026-11-24",
-  "published_clock": "2026-11-24T15:24:17",
-  "layer": "memory",
-  "headline": "Korea Herald: Huang’s return eases HBM worries; the new figures are an industry estimate and TrendForce forecasts",
-  "detail": "The Korea Herald, published 24 Nov 2026, 15:24:17, updated 16:51:11. The zone is not printed. The reinstatement itself is the 23 Nov NVIDIA release already in this feed. This item is only what the Herald adds. An unnamed industry source says existing partnerships are expected to remain stable, with some uncertainties remaining. That is the source’s view, not a Samsung or SK hynix statement. Sales to Nvidia in the first nine months of this year are estimated at nearly 35 trillion won ($26.06 billion), or 14.8 percent of SK hynix’s total revenue, according to industry sources. The dollar figure is the Herald’s conversion. It is not an SK hynix release. The Herald says TrendForce expects average HBM selling prices to more than double next year, rising 122 percent to $3.70 per gigabit. That is a forecast, and the TrendForce note was not opened. The Herald says TrendForce projects Nvidia will remain the largest source of global HBM demand in 2027, with its share falling from 55 percent this year to 42 percent, and Google’s share rising from 22 percent to 31 percent. Those shares are TrendForce forecasts as the Herald reports them. The Herald says SK hynix has signed long-term supply agreements with 14 major customers, including cloud providers, covering more than half of its projected production capacity for 2027 and 2028. The SK hynix release was not opened. The Herald says Samsung said on last month’s earnings call that planned HBM output for 2027 was already sold out, and that SK hynix said its DRAM and HBM supplies were effectively booked through 2029, counting signed contracts and demand under negotiation. Those are the Herald’s account of earlier remarks, not a new 24 Nov guide. Samsung’s deals with 10 major customers and talks with 10 more are the October briefing already in the 21 Nov Economy Tribune item. They are not a new count. The Herald also says Nvidia disclosed last week that supply and production-capacity commitments rose to $390 billion from $279 billion, with multiyear memory procurement accounting for most of the increase. That disclosure is last week’s, before this window. The CFO commentary was not reopened for this item, and those dollar figures are not restated here.",
-  "url": "https://www.koreaherald.com/article/10947677",
-  "src": "The Korea Herald, published 2026-11-24 15:24:17, updated 16:51:11 (zone not printed); industry estimate and TrendForce forecasts as the Herald reports them, not company guidance"
- },
- {
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:05:00-05:00",
-  "layer": "racks",
-  "headline": "Dell Q3 FY27: revenue $54.9 billion, up 103%; AI-optimized server revenue $22.0 billion; FY27 AI-server outlook raised to $78.0 billion",
-  "detail": "Dell IR, Round Rock, 24 Nov 2026, 4:05 p.m. EST. Quarter figures below are results. The fourth-quarter and full-year lines are guidance, not results. The release says third-quarter revenue was a record $54.9 billion, up 103% year over year. The results table states net revenue of 54,937 million against 27,005 million a year earlier, and marks that change up 103%. The prose figure is the rounding of that table. The same summary says diluted EPS was a record $8.82, up 287%, and non-GAAP diluted EPS was a record $9.45, up 265%. The table states diluted EPS of 8.82 against 2.28, up 287%. Cash flow from operations was a record $4.5 billion for the quarter; the table states 4,459 million. The release says year-to-date cash flow from operations was a record $10.8 billion; the nine-month column states 10,765 million. Infrastructure Solutions Group revenue was a record $42.0 billion, up 198%. Within that, AI-optimized server revenue was a record $22.0 billion, up 291%; traditional servers and networking were a record $15.0 billion, up 235%; storage was a record $4.9 billion, up 24%. ISG operating income was a record $7.1 billion, up 308%. Jeff Clarke, vice chairman and chief operating officer, says the company ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders, “each rigorously vetted for customer quality and access to capital, land and power,” and that more than 7,500 customers are deploying Dell AI Factories. Those order, backlog, and customer figures are the company’s. The guidance table lists full-year FY27 revenue of $202.0 billion, up 78%, against a previous $192.0 billion, and AI-optimized server revenue of $78.0 billion, up 216%, against a previous $74.0 billion. It lists GAAP diluted EPS of $28.24, up 225%, against a previous $24.37, and non-GAAP diluted EPS of $29.68, up 188%, against a previous $25.50. The same table lists fourth-quarter revenue of $56.3 billion with 69 in the year-on-year column, GAAP diluted EPS of $7.90 with 134, and non-GAAP diluted EPS of $8.40 with 116. The prepared remarks state the fourth-quarter revenue midpoint as $56.25 billion, up 69% year over year, with AI-server revenue up sequentially to roughly $23.5 billion, and non-GAAP diluted EPS of $8.40 at the midpoint, up roughly 115%. The remarks also say the fourth-quarter guide implies full-year revenue of $202 billion, up nearly 80%, and non-GAAP diluted EPS of $29.68, up nearly 190% at the midpoint, “despite the mix pressure of $78 billion in AI server revenue.” The $56.3 billion in the table and the $56.25 billion midpoint in the remarks are both printed. They are not restated here as one number. Prepared remarks: https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf",
-  "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
-  "src": "Dell IR, 2026-11-24 4:05 p.m. EST; Q3 FY27 prepared remarks"
- },
- {
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:00:00-05:00",
-  "layer": "memory",
-  "headline": "SanDisk closed down 11.13% on 24 Nov; Motley Fool ties the session to an Evercore target cut and AI-memory pricing worries (reported)",
-  "detail": "StockAnalysis, citing S&P Global Market Intelligence, last updated 24 Nov 2026, shows the 24 Nov close at $77.95, down 11.13%, after a 23 Nov close of $87.71. Yahoo Finance’s history page shows the same close, $77.95, down $9.76, or 11.13%, at 4:00:00 p.m. EST. Those are closing prints. They are not SanDisk guidance, and they are not a finding that NAND demand fell. The Motley Fool, 24 Nov 2026, 12:45 p.m. EST, written while the shares were still trading, says the catalyst was Evercore ISI analyst Amit Daryanani maintaining an outperform rating and cutting his price target to $175 from $200. The Fool says the note pointed to the correction in AI-infrastructure stocks and to investors focusing on “pricing dynamics and potential downside risks.” The Fool also says investors are concerned that producers ramping supply for AI demand will create more supply than demand. The Evercore note was not opened. The $175 and $200 targets are the Fool’s account of a Wall Street forecast. The Fool’s page later shows the same close, $77.95, down $9.76, or 11.13%, as of 4:00 p.m. ET. No SanDisk statement on 24 Nov demand was opened. Yahoo history: https://finance.yahoo.com/quote/SNDK/history/",
-  "url": "https://stockanalysis.com/stocks/sndk/history/",
-  "src": "StockAnalysis (S&P Global Market Intelligence), last updated 2026-11-24; Yahoo Finance close, 2026-11-24 4:00:00 p.m. EST; The Motley Fool, 2026-11-24 12:45 p.m. EST (Evercore note not opened)"
- },
- {
-  "date": "2026-11-24",
-  "layer": "semis",
-  "headline": "House Democratic ranking members write Trump on Huang’s reinstatement and ask for answers by 8 Dec",
-  "detail": "Democrats on the House Energy and Commerce Committee, press release, 24 Nov 2026. No clock is printed. The letter is from Ranking Members Frank Pallone Jr., Gregory Meeks, Jamie Raskin, and Robert Garcia. The release says they wrote “today.” The letter itself is dated 24 Nov 2026. It asks for responses “as soon as possible, and no later than December 8.” That date is a request in the letter. It is not a subpoena, not a statute, and not a finding. The letter says the board “reinstated Jensen Huang as its CEO, apparently after you participated in NVIDIA’s board meeting to advocate for his return,” and footnote 10 cites a Semafor article of 23 Nov that was not opened. NVIDIA’s own 23 Nov release says the board received input from senior levels of the United States government. It does not say the president attended a board meeting. The letter dates the reinstatement to 23 Nov. The 8-K dates the board vote to 22 Nov and the press release to 23 Nov. Question 6 asks for communications between the president, the vice president, White House officials, or senior administration officials and the NVIDIA board between the resignation on 12 Nov 2026 and the reinstatement on 23 Nov 2026. The release’s account of what the president knew, and of his council of science advisers, is the committees’ description of reports. Press release: https://democrats-energycommerce.house.gov/media/press-releases/house-democrats-demand-answers-trump-nvidia",
-  "url": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/2026.11.24-multi-committee-letter-to-president-trump-re-jensen-huang.pdf",
-  "src": "House Democratic ranking members’ letter and Energy and Commerce Democratic press release, 2026-11-24 (no clock printed)"
- },
- {
-  "date": "2026-11-24",
-  "layer": "memory",
-  "headline": "SALP Letter 5: the memory complex is a core holding, and combined lab revenue run rate is above $1T by end-2027 (SALP view, not company guidance)",
-  "detail": "Situational Awareness LP, Letter 5, Q3 2026, San Francisco, dated 24 Nov 2026. Third-party opinion. SALP view, not company guidance. The letter is marked confidential. No official public URL is used. The letter treats the memory complex as a core holding: SK hynix, because reinforcement learning and agents would be bound by memory, with agentic workloads and the KV cache bound by memory bandwidth; and Kioxia and SanDisk, which the letter groups with that complex (the letter spells the NAND name Sandisk). On spot compute, the letter\u2019s thesis uses an H100 that draws about a kilowatt: leading models have started earning about $10 per kWh of inference compute, and a lab making $10 per kWh on marginal inference buys marginal compute at $5 per kWh. The letter\u2019s forecast is that combined lab revenue run rate will be above $1 trillion by the end of 2027. It says worries about datacenter moratoria and borrowing costs are real but surmountable, and that the politics will prove navigable. No other figures from the letter are used.",
-  "url": null,
-  "src": "SALP Q3 2026 letter, 24 Nov 2026 (third-party opinion; SALP view, not company guidance)"
  },
 ]
 
