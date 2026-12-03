@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-02",
-updated_sgt: "2 Dec 2026, 8:26 AM SGT",
+updated: "2026-12-03",
+updated_sgt: "3 Dec 2026, 8:26 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,36 +99,36 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-11-26",
-whatsNewUpdated: "2026-12-02 8:26 AM SGT",
+whatsNewWeekOf: "2026-11-27",
+whatsNewUpdated: "2026-12-03 8:26 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
  {
-  "date": "2026-12-02",
-  "time": "2–3 Dec, Fira Barcelona Gran Via",
+  "date": "2026-12-03",
+  "time": "Through 3 Dec, Fira Barcelona Gran Via",
   "event": "HPE Discover Barcelona 2026",
   "status": "Confirmed",
-  "note": "HPE’s event page. Antonio Neri’s keynote is listed for Wednesday 2 Dec 2026, 9:30–10:30 CET. This is a conference date, not an earnings release, and the page does not give a new capex figure.",
+  "note": "HPE’s event page still covers 2–3 Dec at Fira Barcelona Gran Via. Antonio Neri’s keynote was listed for Wednesday 2 Dec 2026, 9:30–10:30 CET, and that session is in the past relative to this check. The AMD and HPE rack announcements from that day are in What’s new. This entry is the rest of the conference, not an earnings release, and the page does not give a new capex figure.",
   "src": "HPE Discover Barcelona",
   "url": "https://www.hpe.com/us/en/discover/barcelona.html"
  },
  {
   "date": "2026-12-03",
-  "time": "8:30–10:00 a.m. PT (~00:30 4 Dec SGT)",
+  "time": "8:30–10:00 a.m. (~00:30–02:00 4 Dec SGT)",
   "event": "AWS re:Invent 2026 Technical Innovations keynote",
   "status": "Confirmed",
-  "note": "The conference runs through 4 Dec in Las Vegas. Matt Garman’s CEO keynote was 1 Dec and is in What’s new. The AWS keynotes page still lists the Technical Innovations keynote for Thursday 3 Dec, 8:30–10:00 a.m. PT, with Chief Trainium Architect Ron Diamant. Garman’s 1 Dec remarks pointed attendees to that session for a deeper look at Trainium4.",
+  "note": "The AWS keynotes page, opened for this check, lists the Technical Innovations keynote for Thursday 3 Dec, 8:30 a.m. to 10:00 a.m. It does not print a zone on that line. The event is in Las Vegas, so the clock is Pacific. Speakers listed include Matt Wood, Amy Herzog, Colm MacCárthaigh, Ron Diamant, and Oliver Cameron. The same page lists the CEO keynote for Tuesday 1 Dec (already in What’s new), the Data and AI keynote for Wednesday 2 Dec, 8:30 a.m. to 10:00 a.m., and the Partner keynote for Wednesday 2 Dec, 3:00 p.m. to 4:00 p.m. Those Wednesday sessions are before this check. The conference page says re:Invent runs through 4 Dec.",
   "src": "AWS re:Invent keynotes page",
   "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
 },
  {
   "date": "2026-12-03",
-  "time": "10:00 a.m., Dirksen Senate Office Building 106",
+  "time": "10:00 a.m., Hart Senate Office Building 216",
   "event": "Senate Banking hearing on export controls; witness Jensen Huang",
   "status": "Confirmed",
-  "note": "Senate Banking Committee hearing page: open session, hybrid, Thursday 3 Dec 2026, 10:00 a.m., titled “Protecting America’s AI Advantage: Oversight of U.S. Export Controls.” The only witness listed is Jensen Huang, NVIDIA president and CEO. CNBC, 1 Dec 2026, 5:03 p.m. EST, reports that Chair Tim Scott invited Commerce Secretary Lutnick to a 10 Dec hearing and that Sen. John Kennedy says Lutnick is no longer willing to appear. No 10 Dec hearing was on the committee page opened for this check. Kennedy’s remark is reported, not a committee cancellation notice.",
-  "src": "Senate Banking Committee hearing page; CNBC, 2026-12-01 5:03 p.m. EST (Lutnick attendance reported)",
+  "note": "Senate Banking hearings index and the hearing page, opened for this check: open session, hybrid, Thursday 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216, titled “Protecting America’s AI Advantage: Oversight of U.S. Export Controls.” The only witness listed is Jensen Huang, NVIDIA president and CEO. The page does not print a time zone. The hearings index lists this hearing and no other December hearing. It does not list a 10 Dec hearing or a 17 Dec Lutnick appearance. An earlier check of this hearing had listed Dirksen 106. Later 2 Dec reporting on Lutnick is a separate What’s new item and a separate Coming up line, and it is not a posting on this page.",
+  "src": "Senate Banking Committee hearing page and hearings index, opened 2026-12-03",
   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
 },
  {
@@ -161,7 +161,7 @@ comingUp: [
   "time": "After the US close; call 2:00 p.m. PT / 5:00 p.m. ET (~06:00 10 Dec SGT)",
   "event": "Broadcom Q4 and FY26 results",
   "status": "Confirmed",
-  "note": "Broadcom news release dated 9 Nov 2026. Fiscal fourth quarter and full-year results and business outlook.",
+  "note": "Broadcom news release dated 9 Nov 2026, reopened 3 Dec 2026. Fiscal fourth quarter and full-year results and business outlook on Wednesday 9 Dec 2026, after the U.S. close. The call is 2:00 p.m. Pacific / 5:00 p.m. Eastern.",
   "src": "Broadcom news release",
   "url": "https://www.broadcom.com/company/news/financial-releases/64841"
  },
@@ -182,6 +182,14 @@ comingUp: [
   "url": "https://www.fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
  },
  {
+  "date": "2026-12-09",
+  "event": "House Intelligence closed-door hearing with Jensen Huang (reported; committee page not opened)",
+  "status": "Reported",
+  "note": "CNBC, 2 Dec 2026, 11:33 a.m. EST, says House Intelligence Committee Chairman Rick Crawford invited Jensen Huang to testify at a closed-door hearing on 9 Dec, and that the committee announced it. The Intelligence Committee page was not opened. This is not a Senate Banking hearing, and it is not on the Banking hearings index opened for this check.",
+  "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported; committee page not opened)",
+  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+ },
+ {
   "date": "2026-12-10",
   "time": "Before the US open; webcast 8:30 a.m. ET (~9:30 p.m. 10 Dec SGT)",
   "event": "Ciena fiscal Q4 and year-end 2026 results",
@@ -195,9 +203,17 @@ comingUp: [
   "time": "13:30 Taipei (13:30 SGT)",
   "event": "TSMC November 2026 monthly sales",
   "status": "Confirmed",
-  "note": "TSMC investor-relations financial calendar.",
+  "note": "TSMC investor-relations financial calendar, reopened 3 Dec 2026. November 2026 monthly sales are listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change.",
   "src": "TSMC IR financial calendar",
   "url": "https://investor.tsmc.com/english/financial-calendar"
+ },
+ {
+  "date": "2026-12-10",
+  "event": "Requested appearance by Commerce undersecretary Jeffrey Kessler on export controls",
+  "status": "Requested",
+  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, opened for this check, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
+  "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (requested, not a posted hearing)",
+  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  },
  {
   "date": "2026-12-11",
@@ -209,23 +225,91 @@ comingUp: [
   "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
  },
  {
+  "date": "2026-12-14",
+  "event": "Oracle fiscal Q2 2027 results",
+  "status": "Unconfirmed",
+  "note": "No Oracle investor-news release setting a Q2 FY27 date was opened. The Q1 FY27 results release of 10 Sep 2026, which was opened, does not print a December date. A third-party transcript of that call, on roic.ai, quotes Ken Bond: “we expect our Q2 fiscal year 2027 earnings results will be announced on December 14th of 2027, 2026,” and “Any change to the date will be publicly announced.” The year in that sentence is printed twice. This line uses 14 Dec only as the day named in that transcript. It is not a company date notice.",
+  "src": "roic.ai transcript of the Oracle Q1 FY27 call, 2026-09-10 (third party; not an IR date notice)",
+  "url": "https://www.roic.ai/quote/XETR-ORC/transcripts"
+ },
+ {
   "date": "2026-12-17",
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026. The release announces the call. It does not say whether the results go out before the call.",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 3 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call.",
   "src": "Micron IR, 2026-11-19",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+ },
+ {
+  "date": "2026-12-17",
+  "event": "Commerce Secretary Lutnick before Senate Banking on Nvidia export controls (reported; not on the hearings index)",
+  "status": "Reported",
+  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index opened for this check does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
+  "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (reported; hearings index has no 17 Dec listing)",
+  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  }
 ],
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (26 Nov–2 Dec 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (27 Nov–3 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+ {
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T11:33:00-05:00",
+  "layer": "semis",
+  "headline": "CNBC: Lutnick says he will appear publicly on 17 Dec; the Banking hearings page still lists only Huang on 3 Dec (reported; not a posted hearing)",
+  "detail": "Reported scheduling, not a hearing on the committee calendar. CNBC, Luke Fountain, published 2 Dec 2026, 11:33 a.m. EST: Commerce Secretary Howard Lutnick plans to testify publicly before the Senate Banking Committee on 17 Dec, and a Commerce spokesperson confirmed he intends to testify publicly. CNBC quotes a post it attributes to Lutnick: “You guys want a public hearing? I have nothing to hide. See you on the 17th!” CNBC says the committee had initially said Wednesday that Lutnick would sit for a sworn, transcribed interview behind closed doors, rather than a 10 Dec public hearing, and quotes a committee spokesperson: “The American people will get the answers they deserve.” Axios the same day, no clock printed on the portion opened, says a Banking Committee spokesperson said Lutnick will appear under oath on 17 Dec and that the appearance will be a sworn transcribed interview rather than the public hearing Chair Tim Scott had requested. Those two accounts disagree on public versus closed-door. This feed did not open Lutnick’s post or a committee press release. The committee hearings index, opened for this check, lists one December hearing: 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216. It does not list 10 Dec or 17 Dec. CNBC also says Scott on Tuesday requested that Jeffrey Kessler, undersecretary for industry and security, testify on 10 Dec, and that House Intelligence Chairman Rick Crawford invited Jensen Huang to a closed-door hearing on 9 Dec, which “the committee announced.” The Intelligence Committee page was not opened. Axios: https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+  "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported); Axios, 2026-12-02 (no clock printed; closed-door account); Senate Banking hearings index (no 10 Dec or 17 Dec listing)"
+ },
+ {
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T08:05:00-06:00",
+  "layer": "semis",
+  "headline": "AMD names Jeff Wittich SVP and GM of the data center GPU business (company)",
+  "detail": "Company appointment, not a shipment or a revenue guide. AMD newsroom, published 2 Dec 2026, 8:05 a.m. CST: Jeff Wittich has joined as senior vice president and general manager, Data Center GPU Business, reporting to Vamsi Boppana, and joins the executive team. He will lead the data center GPU product and solutions business and Instinct adoption. Lisa Su is quoted that customers are rapidly expanding Instinct and Helios deployments. Wittich was most recently co-CEO of Ampere Computing and earlier spent 15 years at Intel. No unit or dollar figure is in the release.",
+  "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
+  "src": "AMD newsroom, published 2026-12-02 8:05 a.m. CST"
+ },
+ {
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T05:11:00-05:00",
+  "layer": "semis",
+  "headline": "Meeks’s written statement says Huang agreed some NVIDIA chips were diverted; ABC says Meeks told reporters he did not say they were Nvidia chips (not a transcript)",
+  "detail": "A lawmaker’s account, not a released transcript and not a finding. House Foreign Affairs Democrats, statement dated 1 Dec 2026, no clock: Ranking Member Gregory Meeks said, “Mr. Huang admitted under oath that he now agrees that some NVIDIA chips had been diverted to China, which was not the case when he made prior statements denying diversion.” The same statement says Huang said the administration solicited donations from NVIDIA for the White House ballroom, which NVIDIA made shortly before allowing the sale of H200 chips to China, and that Huang said he regularly deletes his text messages. It says Huang confirmed no one from the administration contacted him or NVIDIA staff about an investigation the president had described. ABC News, 2 Dec 2026, 7:39 a.m., zone not printed: Meeks told reporters Huang acknowledged that U.S. chips were being diverted into China, but he did not say they were Nvidia chips, and quotes Meeks: “Now he did not say, to be clear, that there were Nvidia chips.” ABC also quotes Meeks that “Nvidia’s subsequent $25 million gift” was followed within a couple of months by the H200 decision. The $25 million figure is ABC’s quotation of Meeks’s remarks. It is not in the written statement opened here. CNBC, Arjun Kharpal, published 2 Dec 2026, 5:11 a.m. EST, updated 12:48 p.m. EST, quotes the written sentence and quotes Rep. John Moolenaar that Huang “dropped his longstanding argument that chip smuggling is ‘fake news.’” CNBC says Nvidia was not immediately available for comment. Huang’s prepared remarks, already in the 1 Dec item, said Nvidia had not sold restricted chips to any customer it believed would divert them. No transcript was opened. ABC: https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744. Meeks: https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+  "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+  "src": "CNBC, published 2026-12-02 5:11 a.m. EST, updated 12:48 p.m. EST; Meeks statement dated 2026-12-01 (no clock); ABC News, 2026-12-02 7:39 a.m. (zone not printed). Not a transcript."
+ },
+ {
+  "date": "2026-12-02",
+  "layer": "power",
+  "headline": "Vistra, Diamondback and Helix: 486 MW gas bridge and a 15-year PPA for phase one at Bryant Ranch; about $2.3 billion (company)",
+  "detail": "Company announcement, not power that is operating. Vistra, 2 Dec 2026, no clock printed: a joint venture with Diamondback Energy and Helix Digital Infrastructure for a data-center campus at Bryant Ranch near Midland, Texas. A leading frontier AI lab, not named, has executed definitive power agreements for phase one. Under a 15-year power purchase agreement, Vistra will develop and operate the power solution. Diamondback provided about 2,000 acres and committed natural gas. Phase one is a 486 MW multi-technology energy solution, targeting commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028. A grid connection of up to 800 MW could follow as early as 2029, subject to development, permitting, construction, ERCOT’s Batch Zero study, and cost-allocation rules the Public Utility Commission will be implementing. The three companies anticipate investing about $2.3 billion for the first phase. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, in an islanded configuration. Helix’s own description in the release: formed by KKR, with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra. A Development Framework Agreement covers potential later expansion on the 30,000-acre ranch. No operating date is stated as achieved.",
+  "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
+  "src": "Vistra release, 2026-12-02 (no clock; company announcement, not operating power)"
+ },
+ {
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T04:00:00-05:00",
+  "layer": "racks",
+  "headline": "AMD and HPE: HPE to ship Helios; Helion agent rack in Q2 2027; ProLiant Gen13 claimed at 6x performance per watt versus Gen10 (company)",
+  "detail": "Company announcement at HPE Discover Barcelona. AMD IR, 2 Dec 2026, 4:00 a.m. EST: HPE is becoming one of the first OEMs to ship the AMD Helios rack-scale solution. The companies are working on an AMD Helion agentic AI rack using 6th Gen EPYC, four new HPE ProLiant Gen13 servers on those CPUs, Alletra Storage MP X10000 for Helios, a Schneider Electric liquid-cooling reference design, and AMD MEXT software that moves less-active memory pages to NVMe. HPE’s release the same day, no clock printed, adds availability: the validated Helios design with the Juniper QFX5252 switch tray is available today; the Schneider reference design is available today; Project Andiamo, Alletra X10000 enhancements, and networking agentic AIOps are Q1 2027; Helion is Q2 2027; MEXT support and the DL325, DL345, DL365 and DL385 Gen13 servers are the first half of 2027. HPE says Alletra MP X10000 with Kioxia LC9 245 TB SSDs delivers nearly 100 PB in two racks. HPE says ProLiant Gen13 delivers 6x the performance per watt and 82% power savings versus older servers. Footnote 1, estimates as of 15 Nov 2026 from SPEC CPU 2026: a Gen10 at 0.267 performance per watt and a Gen13 at 1.684. Footnote 3: one Gen13 at 673.98 performance and 400 W TDP, compared with 12.27 Gen10 servers at 205 W TDP. Those are HPE’s comparisons, not an independent measurement. HPE: https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+  "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+  "src": "AMD IR, 2026-12-02 4:00 a.m. EST; HPE newsroom, 2026-12-02 (no clock; company claims, with HPE’s Gen10 comparison footnotes)"
+ },
+ {
+  "date": "2026-12-02",
+  "layer": "semis",
+  "headline": "About Amazon: AWS AI Factories now deliver Claude models on-premises through Bedrock (company; no capacity figure)",
+  "detail": "Company post. About Amazon’s re:Invent briefing, updated 2 Dec 2026, no clock printed: “AWS AI Factories now delivers Claude models on-premises through Amazon Bedrock, with inference running inside customers’ own data centers for the first time.” The same paragraph says AWS and Anthropic are introducing Claude Managed Agents for Amazon Bedrock. The paragraph does not give a chip count, a megawatt figure, or a start date. A separate paragraph on the same page says AWS and OpenAI are offering up to $25 million in AWS credits for eligible customers to use GPT-6 Cyber on Bedrock. That is a credit cap in the post, not a spending guide. The 1 Dec Trainium3SR post is a separate item and did not announce on-premises Claude.",
+  "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+  "src": "About Amazon re:Invent briefing, updated 2026-12-02 (no clock; company; no capacity figure in the paragraph)"
+ },
  {
   "date": "2026-12-01",
   "published_at": "2026-12-01T17:03:00-05:00",
   "layer": "semis",
   "headline": "CNBC: Sen. Kennedy says Commerce Secretary Lutnick is no longer willing to appear next week (reported; not a committee cancellation)",
-  "detail": "Reported remarks, not a finding and not a docketed cancellation. CNBC, Kevin Breuninger, published 1 Dec 2026, 5:03 p.m. EST: Sen. John Kennedy, a member of the Senate Banking Committee, told reporters, “I understand that the secretary of commerce was supposed to appear next week, and that he is no longer willing to appear,” and said he would vote to subpoena Howard Lutnick. CNBC says Chair Tim Scott invited Lutnick in November to a 10 Dec hearing “regarding recent public reports about NVIDIA and the Department of Commerce’s role that raises national security concerns,” and that a Commerce spokeswoman had said, shortly after that invitation, that Lutnick had agreed to appear voluntarily. CNBC says Huang is scheduled to testify before the committee on Thursday. The committee’s own hearing page, opened for this check, lists one hearing: Thursday 3 Dec 2026, 10:00 a.m., Dirksen 106, witness Jensen Huang only. It does not list a 10 Dec hearing or Lutnick. That page is in Coming up. CNBC says Commerce, Scott’s office, the committee majority, and Sen. Elizabeth Warren’s office did not immediately comment on Kennedy’s remarks.",
+  "detail": "Reported remarks, not a finding and not a docketed cancellation. CNBC, Kevin Breuninger, published 1 Dec 2026, 5:03 p.m. EST: Sen. John Kennedy, a member of the Senate Banking Committee, told reporters, “I understand that the secretary of commerce was supposed to appear next week, and that he is no longer willing to appear,” and said he would vote to subpoena Howard Lutnick. CNBC says Chair Tim Scott invited Lutnick in November to a 10 Dec hearing “regarding recent public reports about NVIDIA and the Department of Commerce’s role that raises national security concerns,” and that a Commerce spokeswoman had said, shortly after that invitation, that Lutnick had agreed to appear voluntarily. CNBC says Huang is scheduled to testify before the committee on Thursday. The committee’s own hearing page, opened for the 2 Dec check, lists one hearing: Thursday 3 Dec 2026, 10:00 a.m., Dirksen 106, witness Jensen Huang only. It does not list a 10 Dec hearing or Lutnick. A reopening on 3 Dec lists Hart 216. That page is in Coming up. The later report that Lutnick agreed to 17 Dec is a separate item. CNBC says Commerce, Scott’s office, the committee majority, and Sen. Elizabeth Warren’s office did not immediately comment on Kennedy’s remarks.",
   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
   "src": "CNBC, 2026-12-01 5:03 p.m. EST (reported); Senate Banking Committee hearing page (no 10 Dec hearing listed)"
  },
@@ -351,6 +435,14 @@ whatsNewThisWeek: [
   "detail": "Chosun Biz, 1 Dec 2026, 08:04 KST: KB Securities research head Kim Dong-won says major customers show no sign of scaling back AI data-center investment or memory demand; memory inventories at a record low of under 10 days; supply meets 50–60% of DRAM and 60–70% of NAND demand; DRAM bit-shipment growth at most 20% in 2027 vs 26% demand growth. Chosun also says Samsung has completed 2027 HBM4 price talks with prices ‘understood to be’ 150% higher — an unconfirmed industry figure, not Samsung guidance. Broker opinion and forecast, not company guidance.",
   "url": "https://biz.chosun.com/en/en-finance/2026/12/01/XWAFKAHOZ5HAZMBFJBSG2BFZ24/",
   "src": "Chosun Biz, 2026-12-01 08:04 KST (KB Securities view; reported)"
+ },
+ {
+  "date": "2026-12-01",
+  "layer": "memory",
+  "headline": "TrendForce: DRAM industry revenue above $192.6 billion in Q3 2026; Q4 contract prices seen up 15–20% including HBM (research; Q4 is a forecast)",
+  "detail": "Research house, not company results. TrendForce, 1 Dec 2026, no clock printed: global DRAM industry revenue rose 24.5% quarter over quarter to more than US$192.6 billion in the third quarter of 2026. It says that after multi-year long-term agreements, North American cloud providers placed additional RDIMM orders and were the quarter’s primary driver of contract-price increases. The Q4 pricing lines are a forecast: conventional DRAM contract prices are projected to rise 10–15% quarter over quarter, and overall DRAM contract prices, including HBM, 15–20%. Supplier revenue in the note is TrendForce’s tally: Samsung $72.8 billion, up 19.4%, share 37.8%; SK hynix nearly $55.34 billion, up 43.4%, share 28.7%; Micron $39.75 billion, up 10.4%, share 20.6%. A separate 2 Dec Korean report of a 122% rise in next year’s HBM average selling price was not on this page and is not used.",
+  "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+  "src": "TrendForce, 2026-12-01 (no clock; Q3 research tally; Q4 price figures are a forecast)"
  },
  {
   "date": "2026-11-30",
@@ -486,68 +578,6 @@ whatsNewThisWeek: [
   "url": "https://stockanalysis.com/stocks/nvda/history/",
   "src": "StockAnalysis (S&P Global Market Intelligence), last updated 2026-11-27; TECHi, 2026-11-28 5:08 a.m. EST (market data, not company guidance)"
  },
- {
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T12:03:00-08:00",
-  "layer": "semis",
-  "headline": "FT and the Journal, as Reuters and TechCrunch report them: Nvidia told Dell and Super Micro to pause server shipments to four Southeast Asian countries (reported)",
-  "detail": "Reported. It is not an Nvidia, Dell, or Super Micro release. This is a later account than the 21 Nov Nikkei item, which is now outside this window. That report said at least two unnamed server partners had suspended Southeast Asia shipments. It did not say Nvidia had instructed Dell and Super Micro. TechCrunch, Connie Loizos, 26 Nov 2026, 12:03 p.m. PST, citing The Wall Street Journal, says Nvidia has told manufacturing partners, including Dell and Super Micro, to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia for an unspecified period while it assesses whether regional partners meet US export requirements. TechCrunch says the Journal notes that the Institute for Progress estimates remote data centers like these supply about 24% of China’s AI computing power. That percentage is TechCrunch’s account of the Journal. Reuters, via Investing.com, published 27 Nov 2026, 9:15 a.m., updated 9:18 a.m., zone not printed, carries a 26 Nov dateline and says the Financial Times reported on Thursday that Nvidia has told manufacturing partners to stop shipping servers containing its chips to those four countries. Reuters says Dell and Supermicro told buyers Nvidia would not allow their orders to be shipped, that it was unclear whether the halt would be temporary, and that the newspaper cited three people familiar with the matter. Reuters says Nvidia, Dell and Supermicro did not immediately respond outside regular business hours. Quartz, updated 27 Nov 2026, no clock printed, citing The Wall Street Journal, says the pause has no set length and that there is a mechanism under which held shipments can be cleared later. The four country names are the reports’. Brazil, which is in the earlier Commerce rule, is not added by these halt reports. Reuters copy: https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574. Quartz: https://qz.com/nvidia-pauses-server-shipments-southeast-asia-export-controls-112726",
-  "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "src": "TechCrunch, 2026-11-26 12:03 p.m. PST, citing The Wall Street Journal (reported); Reuters via Investing.com, published 2026-11-27 9:15 a.m. (zone not printed; 26 Nov dateline), citing the Financial Times; Quartz, updated 2026-11-27 (no clock), citing The Wall Street Journal"
- },
- {
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T19:20:00+09:00",
-  "layer": "memory",
-  "headline": "Yonhap, citing the WSJ: Lee asked what more Musk could offer beyond a long-term memory purchase and a plant financing guarantee (reported)",
-  "detail": "Reported. Not a Samsung release, and not a new offer dated this week. Yonhap, filed 26 Nov 2026, 19:20, says The Wall Street Journal on the 25th, local time, described a scramble for memory chips, and that Elon Musk proposed a long-term purchase contract to Samsung and was met with Lee Jae-yong asking what more he could offer. Yonhap says Carl Kawaja, a portfolio manager at Capital Group, told a conference in June that he had discussed Tesla’s memory-chip problem with Musk. In that conversation, as Yonhap recounts it, Musk offered Samsung a long-term chip-purchase contract and then a financing guarantee for a new semiconductor-plant project, and Lee’s reply both times was that others were already making the same offer. The June conference is when Yonhap says the anecdote was told. It is not a November negotiation. Yonhap does not name HBM or DRAM as the product in that offer. A photograph caption on the page shows HBM4. That caption is not the offer. Yonhap, citing Citi analyst Peter Lee via the Journal, says suppliers and customers want binding contracts of up to five years, and that customers may have to prepay 25–30% or share the cost of a new plant. Those terms are Yonhap’s account of Citi, not Samsung guidance. The WSJ page was not opened. Asia Today’s English article, 27 Nov 2026, 10:54 a.m., zone not printed, says the WSJ reported on 27 Nov. That date is not used. Yonhap’s “25th, local time” is the date used for the Journal. Asia Today: https://en.asiatoday.co.kr/view.php?key=20261127001050563",
-  "url": "https://www.yna.co.kr/view/AKR20261126188000009",
-  "src": "Yonhap, filed 2026-11-26 19:20, citing The Wall Street Journal on the 25th local time (reported; the anecdote is from a June conference; the WSJ page was not opened)"
- },
- {
-  "date": "2026-11-26",
-  "published_clock": "2026-11-26T06:35:00",
-  "layer": "semis",
-  "headline": "Reuters: the Dutch trade minister says the Netherlands will ask Washington not to enforce the MATCH Act if it becomes law (bill, not law)",
-  "detail": "A bill, not a law, and not an ASML guidance cut. Reuters, Toby Sterling and Bart H. Meijer, Amsterdam dateline 26 Nov, via Investing.com, published 26 Nov 2026, 6:35 a.m., updated 8:12 p.m. The zone on those timestamps is not printed. Trade minister Sjoerd Sjoerdsma, in a parliamentary debate on Thursday, said: “We will not simply be told what to do. If the act is adopted, our message to the US administration will be to not enforce it.” Reuters says Congress is negotiating whether to adopt the bipartisan Multilateral Alignment of Technology Controls on Hardware, or MATCH Act, next month as part of the annual defence spending bill. It says the legislation would force allies including the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment, including ASML’s immersion deep ultraviolet lithography tools. It says the Netherlands has opposed the MATCH Act on sovereignty grounds, and that Sjoerdsma is working with the European Commission, Germany and France to prevent its passage. It says ASML expects China to account for about 20% of this year’s sales and declined to comment on Thursday. A warning Reuters attributes to chief executive Christophe Fouquet is described as last week, before this item. Nothing in the story says the bill has been enacted.",
-  "url": "https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431",
-  "src": "Reuters via Investing.com, published 2026-11-26 6:35 a.m., updated 8:12 p.m. (zone not printed; bill, not law)"
- },
- {
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T08:22:43Z",
-  "layer": "semis",
-  "headline": "SemiAnalysis: Trainium and TPU are on InferenceX/AgentX, at 1.2x to 2.5x NVIDIA’s performance per dollar (third-party benchmark)",
-  "detail": "SemiAnalysis, post dated 26 Nov 2026, 08:22:43 UTC. Third-party benchmark, not an AWS or Google result release, and not company guidance. The post says both Trainium and TPU are now on InferenceX/AgentX, and that “Trainium & TPU deliver anywhere from 1.2x to 2.5x the performance per dollar of NVIDIA GPUs.” A separate SemiAnalysis post, 25 Nov 2026, 18:31:43 UTC, says Amazon’s first Trainium3 UltraServer submission to the agentic benchmark “demonstrated 2.28x better perf per dollar than even GB300 NVL72, B300, and MI355.” SemiAnalysis repeated the 2.28x comparison with the GB300 NVL72 on 26 Nov 2026, 20:50:15 UTC, and linked a results page. That results page was not opened, so no figure that appears only there is used. OfficeChai, 26 Nov 2026, no clock printed, reports the same 1.2x to 2.5x range and the 2.28x, and says SemiAnalysis labeled the Trainium3 numbers an “official preview” that may change as validation continues. OfficeChai also prints hourly ownership costs it attributes to SemiAnalysis, at hyperscaler volume: GB300 $2.31, B300 $2.26, GB200 $1.86, MI355X $1.50, and Trainium3 $1.05 per chip per hour. Those dollar rates are not in the posts opened here. OfficeChai says they are estimates of what a hyperscaler pays to own the chip, not rental prices. The 1.2x to 2.5x and the 2.28x are SemiAnalysis’s. They are not a finding that NVIDIA lost a customer. Mirror of the posts: https://x.latent.space/SemiAnalysis_. OfficeChai: https://officechai.com/ai/7-months-after-jensen-huang-said-tpu-and-trainium-would-never-show-up-on-inferencemax-both-are-beating-nvidia-on-it/",
-  "url": "https://x.latent.space/SemiAnalysis_",
-  "src": "SemiAnalysis, 2026-11-26 08:22:43 UTC, and 2026-11-25 18:31:43 UTC (third-party benchmark); OfficeChai, 2026-11-26 (no clock; cost rates not in the posts opened here)"
- },
- {
-  "date": "2026-11-26",
-  "layer": "memory",
-  "headline": "TrendForce and Data Phoenix: Huawei is scheduled to present a custom HBM design, 64 channels and a 4,096-bit interface, at ISSCC on 16 Feb 2027 (reported)",
-  "detail": "Reported. The IEEE program was not opened. TrendForce, 26 Nov 2026, no clock printed, citing STAR Market Daily citing the preliminary ISSCC 2027 agenda, says Huawei will present a custom HBM design with 64 channels, a 4096-bit interface, twice the 2048-bit width of the HBM4 standard, and five-layer wafer-to-wafer hybrid bonding, and that the design integrates memory controllers with stacked memory. Data Phoenix, 26 Nov 2026, no clock printed, citing the ISSCC draft program, says the talk is on 16 Feb 2027 in San Francisco, lists 64 channels and a data interface labeled “4096-DQ,” memory controllers, and a five-layer stack joined by wafer-on-wafer hybrid bonding. Data Phoenix says that program entry gives no per-line transfer rate and no measured bandwidth, and that it puts paper 22.6 in the “SRAM, HBM and DRAM” session at 4 p.m. Pacific time, at the San Francisco Marriott Marquis. TrendForce, citing EE Times China, says the conference runs 14 to 18 Feb 2027 in San Francisco and that all four Huawei presentations are on 16 Feb. Those dates are the two reports’ account of the agenda. TrendForce also relays STAR Market Daily figures for the Ascend 950PR and 950DT. Those capacities and bandwidths are not in Data Phoenix’s account of the program entry, so they are not used. This is a conference listing, not a shipment. Data Phoenix: https://dataphoenix.info/news/huawei-isscc-2027-custom-hbm-preview",
-  "url": "https://www.trendforce.com/news/2026/11/26/news-huawei-reportedly-set-to-unveil-custom-hbm-architecture-with-twice-hbm4s-interface-width-and-hybrid-bonding/",
-  "src": "TrendForce, 2026-11-26 (no clock), citing STAR Market Daily; Data Phoenix, 2026-11-26 (no clock). Reported. The IEEE program was not opened."
- },
- {
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T08:42:00-05:00",
-  "layer": "capex",
-  "headline": "Semafor: Citi and JPMorgan are marketing AI-loan portfolios, in some cases via synthetic risk transfer (reported)",
-  "detail": "Semafor, Ellen DiMauro, 26 Nov 2026, 8:42 a.m. EST. Reported, people familiar with the deals. It is not a Citi or JPMorgan release, and the article does not quote either bank confirming a sale. Semafor says banks including Citi and JPMorgan are marketing portfolios of AI-related loans, to manage risk or, in some cases, to take on more. In some instances, it says, banks are pitching structures that keep the loans on their balance sheets while shifting the risk of losses to investors, a tool it names synthetic risk transfer. The article prints no deal size, no borrower, and no buyer. It does not describe the separate CoreWeave loan sale. That sale is a different report.",
-  "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-  "src": "Semafor, 2026-11-26 8:42 a.m. EST (reported; people familiar; no deal size printed)"
- },
- {
-  "date": "2026-11-26",
-  "layer": "capex",
-  "headline": "Bloomberg: Morgan Stanley and MUFG are preparing a $4.5 billion CoreWeave loan sale secured by GPUs for a Meta data center (reported)",
-  "detail": "The Business Times, published 26 Nov 2026, 7:58 a.m., zone not printed, carrying a Bloomberg story with a New York dateline. Reported, people with knowledge of the matter. It is not a completed sale, and it is not a synthetic risk transfer. The story says CoreWeave\u2019s bankers at Morgan Stanley and Mitsubishi UFJ Financial Group are preparing a US$4.5 billion loan sale for as soon as next week, secured by graphics processing units for Meta Platforms. It says CoreWeave can draw the proceeds from an escrow account that will fund GPUs for a data centre in Dalton, Georgia, and that the debt is expected to be paid down over the life of the loan. It says details and timing are still being finalised and could change. It says representatives for CoreWeave and Morgan Stanley declined to comment, and spokespeople for MUFG and Meta did not immediately respond. This is not the Semafor report on Citi and JPMorgan. An Investing.com copy citing Bloomberg is timestamped 25 Nov 2026, 1:00 p.m., zone not printed. The date used here is the Business Times page that was opened. Other market prices in that story are not restated.",
-  "url": "https://www.businesstimes.com.sg/companies-markets/coreweaves-banks-sell-us4-5-billion-meta-tied-loan-next-week",
-  "src": "Bloomberg via The Business Times, published 2026-11-26 7:58 a.m. (zone not printed; reported); Investing.com citing Bloomberg, published 2026-11-25 1:00 p.m. (zone not printed)"
- },
-
 ],
 };
 // ===== Product catalog: Level -1 layer → -2 family → -3 product (qualitative; no invented $ figures) =====
