@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-03",
-updated_sgt: "3 Dec 2026, 8:26 AM SGT",
+updated: "2026-12-04",
+updated_sgt: "4 Dec 2026, 8:31 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,39 +99,12 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-11-27",
-whatsNewUpdated: "2026-12-03 8:26 AM SGT",
+whatsNewWeekOf: "2026-11-28",
+whatsNewUpdated: "2026-12-04 8:31 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
- {
-  "date": "2026-12-03",
-  "time": "Through 3 Dec, Fira Barcelona Gran Via",
-  "event": "HPE Discover Barcelona 2026",
-  "status": "Confirmed",
-  "note": "HPE’s event page still covers 2–3 Dec at Fira Barcelona Gran Via. Antonio Neri’s keynote was listed for Wednesday 2 Dec 2026, 9:30–10:30 CET, and that session is in the past relative to this check. The AMD and HPE rack announcements from that day are in What’s new. This entry is the rest of the conference, not an earnings release, and the page does not give a new capex figure.",
-  "src": "HPE Discover Barcelona",
-  "url": "https://www.hpe.com/us/en/discover/barcelona.html"
- },
- {
-  "date": "2026-12-03",
-  "time": "8:30–10:00 a.m. (~00:30–02:00 4 Dec SGT)",
-  "event": "AWS re:Invent 2026 Technical Innovations keynote",
-  "status": "Confirmed",
-  "note": "The AWS keynotes page, opened for this check, lists the Technical Innovations keynote for Thursday 3 Dec, 8:30 a.m. to 10:00 a.m. It does not print a zone on that line. The event is in Las Vegas, so the clock is Pacific. Speakers listed include Matt Wood, Amy Herzog, Colm MacCárthaigh, Ron Diamant, and Oliver Cameron. The same page lists the CEO keynote for Tuesday 1 Dec (already in What’s new), the Data and AI keynote for Wednesday 2 Dec, 8:30 a.m. to 10:00 a.m., and the Partner keynote for Wednesday 2 Dec, 3:00 p.m. to 4:00 p.m. Those Wednesday sessions are before this check. The conference page says re:Invent runs through 4 Dec.",
-  "src": "AWS re:Invent keynotes page",
-  "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
-},
- {
-  "date": "2026-12-03",
-  "time": "10:00 a.m., Hart Senate Office Building 216",
-  "event": "Senate Banking hearing on export controls; witness Jensen Huang",
-  "status": "Confirmed",
-  "note": "Senate Banking hearings index and the hearing page, opened for this check: open session, hybrid, Thursday 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216, titled “Protecting America’s AI Advantage: Oversight of U.S. Export Controls.” The only witness listed is Jensen Huang, NVIDIA president and CEO. The page does not print a time zone. The hearings index lists this hearing and no other December hearing. It does not list a 10 Dec hearing or a 17 Dec Lutnick appearance. An earlier check of this hearing had listed Dirksen 106. Later 2 Dec reporting on Lutnick is a separate What’s new item and a separate Coming up line, and it is not a posting on this page.",
-  "src": "Senate Banking Committee hearing page and hearings index, opened 2026-12-03",
-  "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-},
- {
+{
   "date": "2026-12-03",
   "time": "5:30–7:00 p.m. local time",
   "event": "Arizona attorney general’s town hall on the proposed SpaceX Cochise campus",
@@ -140,7 +113,15 @@ comingUp: [
   "src": "Arizona Attorney General’s Office, 2026-11-19",
   "url": "https://www.azag.gov/press-release/attorney-general-mayes-urges-cochise-county-delay-vote-proposed-spacex-data-center"
  },
- {
+{
+  "date": "2026-12-04",
+  "event": "AWS re:Invent 2026 ends",
+  "status": "Confirmed",
+  "note": "The AWS re:Invent page, opened for this check, says the conference is Nov. 30 – Dec. 4 in Las Vegas. A line on that page says sessions and labs stream until 5:30 p.m. PT. The Technical Innovations keynote was Thursday 3 Dec, 8:30 a.m. to 10:00 a.m. Pacific, and that session is in the past. Trainium3SR, Trainium4, Graviton5 and Nitro v7 are already in What’s new from the 1 Dec About Amazon post. A transcript of the 3 Dec keynote is a separate What’s new item. This line is the last day of the conference, not an earnings release, and the page does not give a new capex figure.",
+  "src": "AWS re:Invent event page, opened 2026-12-04",
+  "url": "https://aws.amazon.com/events/reinvent/"
+ },
+{
   "date": "2026-12-04",
   "event": "TSMC Arizona phase-5 groundbreaking; President Trump to speak (reported)",
   "status": "Reported",
@@ -148,7 +129,7 @@ comingUp: [
   "src": "Associated Press, updated 2026-11-26 6:32 a.m. MST; Arizona Republic, updated 2026-11-25 5:06 p.m. MT; The Hill, 2026-11-27 1:49 p.m. ET (reported)",
   "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85"
  },
- {
+{
   "date": "2026-12-08",
   "event": "Requested deadline for answers to the House Democratic ranking members’ letter on Huang",
   "status": "Requested",
@@ -156,16 +137,16 @@ comingUp: [
   "src": "House Democratic ranking members’ letter, 2026-11-24",
   "url": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/2026.11.24-multi-committee-letter-to-president-trump-re-jensen-huang.pdf"
  },
- {
+{
   "date": "2026-12-09",
   "time": "After the US close; call 2:00 p.m. PT / 5:00 p.m. ET (~06:00 10 Dec SGT)",
   "event": "Broadcom Q4 and FY26 results",
   "status": "Confirmed",
-  "note": "Broadcom news release dated 9 Nov 2026, reopened 3 Dec 2026. Fiscal fourth quarter and full-year results and business outlook on Wednesday 9 Dec 2026, after the U.S. close. The call is 2:00 p.m. Pacific / 5:00 p.m. Eastern.",
+  "note": "Broadcom news release dated 9 Nov 2026, reopened 4 Dec 2026. Fiscal fourth quarter and full-year results and business outlook on Wednesday 9 Dec 2026, after the U.S. close. The call is 2:00 p.m. Pacific / 5:00 p.m. Eastern. The page still shows that date.",
   "src": "Broadcom news release",
   "url": "https://www.broadcom.com/company/news/financial-releases/64841"
  },
- {
+{
   "date": "2026-12-09",
   "event": "Starbase city commission to consider a SpaceX tax abatement (reported)",
   "status": "Reported",
@@ -173,7 +154,7 @@ comingUp: [
   "src": "Fortune, 2026-11-22",
   "url": "https://www.fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
  },
- {
+{
   "date": "2026-12-09",
   "event": "Cochise County Planning and Zoning vote on the SpaceX campus (reported)",
   "status": "Reported",
@@ -181,7 +162,7 @@ comingUp: [
   "src": "Fortune, 2026-11-22",
   "url": "https://www.fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
  },
- {
+{
   "date": "2026-12-09",
   "event": "House Intelligence closed-door hearing with Jensen Huang (reported; committee page not opened)",
   "status": "Reported",
@@ -189,7 +170,7 @@ comingUp: [
   "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported; committee page not opened)",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  },
- {
+{
   "date": "2026-12-10",
   "time": "Before the US open; webcast 8:30 a.m. ET (~9:30 p.m. 10 Dec SGT)",
   "event": "Ciena fiscal Q4 and year-end 2026 results",
@@ -198,24 +179,24 @@ comingUp: [
   "src": "Ciena IR, 2026-11-12",
   "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx"
  },
- {
+{
   "date": "2026-12-10",
   "time": "13:30 Taipei (13:30 SGT)",
   "event": "TSMC November 2026 monthly sales",
   "status": "Confirmed",
-  "note": "TSMC investor-relations financial calendar, reopened 3 Dec 2026. November 2026 monthly sales are listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change.",
+  "note": "TSMC investor-relations financial calendar, reopened 4 Dec 2026. November 2026 monthly sales are listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change. The same page lists December 2026 monthly sales for 8 Jan 2027. That later date is not a separate line here.",
   "src": "TSMC IR financial calendar",
   "url": "https://investor.tsmc.com/english/financial-calendar"
  },
- {
+{
   "date": "2026-12-10",
   "event": "Requested appearance by Commerce undersecretary Jeffrey Kessler on export controls",
   "status": "Requested",
-  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, opened for this check, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
+  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, reopened 4 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (requested, not a posted hearing)",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  },
- {
+{
   "date": "2026-12-11",
   "time": "After the US close, on the methodology calendar",
   "event": "Nasdaq-100 annual reconstitution announcement",
@@ -224,44 +205,136 @@ comingUp: [
   "src": "Nasdaq-100 methodology, effective 2026-05-01; Investor’s Business Daily, updated 2026-11-29 9:02 a.m. ET (reported risk, not a deletion)",
   "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
  },
- {
-  "date": "2026-12-14",
-  "event": "Oracle fiscal Q2 2027 results",
-  "status": "Unconfirmed",
-  "note": "No Oracle investor-news release setting a Q2 FY27 date was opened. The Q1 FY27 results release of 10 Sep 2026, which was opened, does not print a December date. A third-party transcript of that call, on roic.ai, quotes Ken Bond: “we expect our Q2 fiscal year 2027 earnings results will be announced on December 14th of 2027, 2026,” and “Any change to the date will be publicly announced.” The year in that sentence is printed twice. This line uses 14 Dec only as the day named in that transcript. It is not a company date notice.",
-  "src": "roic.ai transcript of the Oracle Q1 FY27 call, 2026-09-10 (third party; not an IR date notice)",
-  "url": "https://www.roic.ai/quote/XETR-ORC/transcripts"
- },
- {
+{
   "date": "2026-12-17",
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026, reopened 3 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call.",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 4 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date.",
   "src": "Micron IR, 2026-11-19",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  },
- {
+{
   "date": "2026-12-17",
   "event": "Commerce Secretary Lutnick before Senate Banking on Nvidia export controls (reported; not on the hearings index)",
   "status": "Reported",
-  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index opened for this check does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
+  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index, reopened 4 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (reported; hearings index has no 17 Dec listing)",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  }
 ],
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (27 Nov–3 Dec 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (28 Nov–4 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
- {
+{
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T16:00:00-06:00",
+  "layer": "semis",
+  "headline": "Senate Banking: Huang’s written statement says Nvidia has not sold restricted chips to any customer it believed would divert them; AP says he acknowledged smuggled computers (testimony, not a finding)",
+  "detail": "Testimony, not a committee finding and not a charging document. The written statement posted by the Senate Banking Committee, dated 3 Dec 2026, no clock, is Jensen Huang’s: “It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China.” He writes that he did not believe Megaspeed was diverting chips to China, that Nvidia will keep investigating and will cooperate with government inquiries, and that “no company alone can stop smuggling.” The statement says Nvidia has created a chief compliance officer and a vice president of global intelligence, that the board has established a National Security and Export Control Oversight Committee, and that Fleet Intelligence has been deployed. On Alice Huang he writes that he never provided sensitive or confidential information to her, that he did not believe she was a Chinese intelligence asset, and that he never received a defensive intelligence briefing about her. The statement also says he was unfaithful to his wife. That is his account of personal conduct. It is not a finding about a shipment. Associated Press, Eric Tucker and Christopher Rugaber, updated 4:00 p.m. GMT-6 on 3 Dec 2026: Huang insisted Nvidia has complied with U.S. export-control laws and did not knowingly divert chips to China, and he acknowledged that computers with Nvidia chips have been smuggled into China through a supply chain in which chips from multiple companies are assembled and sold to data centers. AP quotes him: “It’s somewhere down the road, from our customers’ customers’ customer.” The hearings index, reopened for this check, still lists only this 3 Dec hearing for December. It does not list 10 Dec or 17 Dec. The hearing is no longer in Coming up. Written statement: https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+  "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df",
+  "src": "Huang written statement, Senate Banking Committee, 2026-12-03 (no clock); Associated Press, updated 2026-12-03 4:00 p.m. GMT-6 (testimony, not a finding)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "semis",
+  "headline": "AWS technical-innovations keynote, as transcribed: Trainium4 also doubles NeuronLink bandwidth and scales past 1,000 chips (transcript; 10x compute was already in the 1 Dec post)",
+  "detail": "A transcript of remarks, not a new AWS blog and not a capex guide. Stock Analysis’s transcript of the re:Invent 2026 Technical Innovations keynote, dated 3 Dec 2026, no clock printed. The speaker says Trainium4 “will be available to you in the second half of next year.” Relative to Trainium3, “Trainium4 delivers 10x the compute performance, 5x the memory bandwidth, twice the memory capacity, and twice the NeuronLink bandwidth.” The 10x compute, 5x memory bandwidth and 2x memory capacity were already in the 1 Dec About Amazon post. The twice-NeuronLink line is this transcript’s. The same passage says last year’s goal was 6x the compute of Trainium3, and that Trainium4 “expands the scale-up domain to support more than 1,000 tightly connected chips in a single system.” On the network, the transcript describes a design called Resilient Network Graphs and a passive device called a ShuffleBox: “it uses no power. It’s 100% passive.” Those are the speaker’s words in the transcript. This feed did not open an AWS page that prints the NeuronLink multiple or the 1,000-chip line. The 1 Dec post remains the company write-up of Trainium3SR, Graviton5 and Nitro v7.",
+  "url": "https://stockanalysis.com/stocks/amzn/transcripts/819940-aws-re-invent-2026-technical-innovations-keynote/",
+  "src": "Stock Analysis transcript of the re:Invent Technical Innovations keynote, 2026-12-03 (no clock; transcript, not an AWS release)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "net",
+  "headline": "HPE: Marvis adds data-center actions for faulty optics and cabling mismatches (company; no new capex figure)",
+  "detail": "Company announcement at HPE Discover Barcelona, not a spending guide. HPE newsroom, 3 Dec 2026, no clock printed: new native HPE Marvis actions in the data center include dynamic packet capture, automated remediation for unstable interfaces, faulty optics and cabling mismatches, switch crash analysis, and AI-powered identification of application performance issues. The release says these build on existing actions for routing inconsistencies and configuration mismatches. It also calls the HPE Networking CX7300 “the industry’s first agentic access switch.” That “first” is HPE’s claim. A 0% financing offer on eligible CX and EX switches, in 33 countries, on five-year contracts through 31 Oct 2027, is a promotional offer in the release. It is not a capex figure. The 2 Dec Helios and ProLiant announcements are a separate item.",
+  "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations.html",
+  "src": "HPE newsroom, 2026-12-03 (no clock; company; no new capex figure)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "power",
+  "headline": "NVIDIA at GTC: Barkley says curtailing data centers 0.5% of the time could open about 100 GW; Eos was offered 9 MW to 11 MW (session remarks)",
+  "detail": "Session remarks, not a grid study and not a new power contract. NVIDIA blog, Brian Caulfield, 3 Dec 2026, no clock printed, on a GTC Washington, D.C. spotlight with Warren Barkley and Vladimir Troy. Barkley said about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power 0.5% of the time, about 44 hours a year. Troy compared that with about 50 Hoover Dams, or 100 nuclear plants. Those comparisons are Troy’s. Barkley said that after Eos in Santa Clara showed it could reduce demand on request, Silicon Valley Power offered to raise its capacity by 25%, from about 9 megawatts to 11 megawatts, through its FLIP program, and that 1,000 GPUs there had been idle for lack of power. He also said that at a 100-megawatt site only about 60 megawatts is left for computing after overhead and losses. Troy said systems designed for 45°C coolant can use dry coolers instead of evaporation, and that Switch is already deploying data centers that no longer use evaporative cooling. The blog says GE Vernova completed a simulated test in which its systems and NVIDIA DSX exchanged signals. It names Nebius, Nscale and Verrus, and energy providers including Constellation, ENGIE, Silicon Valley Power and TotalEnergies, as collaborators. No dollar capex figure is in the post. A 1 Dec NVIDIA newsroom note on the same DSX idea is not restated as a second announcement.",
+  "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "src": "NVIDIA blog, Brian Caulfield, 2026-12-03 (no clock; session remarks, not a measured grid study)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "power",
+  "headline": "El Paso Electric: Texas regulators approved the 366 MW McCloud plant for Meta; about $500 million is the newspaper’s account (company, and reported)",
+  "detail": "A regulatory approval, then a newspaper account of cost and timing. El Paso Electric, 3 Dec 2026, no clock: the Public Utility Commission of Texas approved the 366-megawatt McCloud Generation Facility. The release says the plant will serve Meta’s data center in Northeast El Paso, that Meta is responsible for the full cost of the plant and the infrastructure needed to serve the data center, and that existing customers will not pay the costs of building or operating McCloud. It says the plant will be built next to the data center and is expected to begin operating in 2027. It does not print a dollar cost, a June date, or a megawatt figure other than 366. The commission’s 3 Dec 2026 open-meeting agenda lists Docket No. 59076, the application to amend the certificate for a 366 MW natural-gas facility, as a final order. The order text was not opened. El Paso Matters, Diego Mendoza-Moyers, 3 Dec 2026, no clock: El Paso Electric estimated McCloud would cost about $500 million to build. The paper says the 366-megawatt plant will supply 225 megawatts to the data center while the utility builds out the grid, will use 813 small gas generators from ERock, will operate separately from the regional grid and supply Meta exclusively for up to five years, and is expected to begin supplying electricity by June 2027. The $500 million, 225 megawatts, 813 generators, five years and June 2027 are the paper’s account. They are not in the company release opened here. The paper’s “more than $10 billion” for the Meta campus is its account of an earlier Meta announcement, not a 3 Dec figure. Agenda: https://ftp.puc.texas.gov/public/puct-info/agency/om/120326Final.pdf",
+  "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+  "src": "El Paso Electric, 2026-12-03 (no clock; company); PUC open-meeting agenda, 2026-12-03 (order text not opened); El Paso Matters, 2026-12-03 (no clock; reported cost and June timing)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "semis",
+  "headline": "DCD, citing The Information: OpenAI is in talks with SB Energy for about 300 MW of Jalapeño chips at Freebird (reported; not a signed deployment)",
+  "detail": "Reported talks, not a contract and not a chip that is installed. Data Center Dynamics, Charlotte Trueman, 3 Dec 2026, no clock, citing The Information: OpenAI is in talks with SoftBank subsidiary SB Energy to deploy around 300 MW of its Jalapeño accelerator at the Freebird data center in Milam County, Texas, which DCD describes as a 1.2 GW Stargate site that SB Energy is building and operating. DCD says SB Energy is in discussions with lenders to borrow billions of dollars, with interest rates thought to be in the high teens and still being finalized. Reuters, as Investing.com carries it, published 1 Dec 2026, 8:41 p.m., zone not printed: OpenAI is in talks to install about 300 megawatts of Jalapeño chips in a data center it will lease from SB Energy, lenders were discussing a rate in the high teens, and Reuters could not immediately verify the report. Reuters says OpenAI, SB Energy and SoftBank did not immediately comment. The Information page was not opened. DCD’s account of an April Texas filing, a $470 million phase-one cost, and an expected 15 Oct completion are earlier filings, not terms of these talks, and DCD says no official announcement has confirmed the facility’s status. No deployment is treated as signed or operating. Reuters via Investing.com: https://www.investing.com/news/stock-market-news/openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips-the-information-reports-5060157",
+  "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+  "src": "Data Center Dynamics, 2026-12-03 (no clock), citing The Information (reported; The Information page was not opened); Reuters via Investing.com, published 2026-12-01 8:41 p.m. (zone not printed)"
+ },
+{
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T00:00:00-05:00",
+  "layer": "power",
+  "headline": "Guardian and Investigate Europe: planned European data centers could add 116 million tonnes of emissions a year if built (investigation; not a forecast that all will be built)",
+  "detail": "An investigation’s estimate of announced plans, not a forecast that every site will be built and not company guidance. The Guardian, Ajit Niranjan, Nico Schmidt and Ella Joyner, published 3 Dec 2026, 00:00 EST, last modified 02:05 EST: if developers build almost 800 planned facilities, carbon pollution from data centers could increase eightfold, with an extra 116 million tonnes a year. Existing data centers emit an estimated 17 million tonnes a year, and annual emissions could jump to about 130 million tonnes if the planned projects are built at full capacity. The analysis, led by Investigate Europe with the Guardian and other partners, examined about 2,900 active and planned data centers across 32 countries. The Guardian says it is unlikely that every announced project will be built. Electricity use could rise from an estimated 77 terawatt-hours a year to as much as 733 terawatt-hours if all planned projects are fully built. The analysis does not deduct renewable-energy contracts. Google, as the Guardian quotes a spokesperson, said “its clean energy procurements are not accounted for in this report’s analysis.” The Journal’s methodology note, 2 Dec 2026, 4:57 p.m., says the figures are not forecasts: they assume planned sites are completed and, depending on type, run at 57 to 80 percent of capacity, using 2025 grid factors. A sentence in the Guardian about U.S. midterm data-center ballots was not checked against election results and is not used. The 28 Nov Farciennes stop-work is a separate item. Methodology: https://www.thejournal.ie/data-centre-investigation-methodology-7245767-Dec2026/",
+  "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+  "src": "The Guardian, published 2026-12-03 00:00 EST, modified 02:05 EST, on an Investigate Europe analysis; The Journal methodology, 2026-12-02 4:57 p.m. (figures are the investigation’s, and are not a build forecast)"
+ },
+{
+  "date": "2026-12-03",
+  "published_clock": "2026-12-03T03:44:00",
+  "layer": "memory",
+  "headline": "Money Today: TrendForce sees 2027 HBM average prices up 122%; Samsung’s rise is put at about 150% (reported forecast, not company guidance)",
+  "detail": "A newspaper account of a research forecast, not a Samsung or SK hynix price list. Money Today, Kim Ah-young, input 3 Dec 2026, 03:44, zone not printed on the page. The headline says next year’s HBM price jumps twofold. The body says next year’s HBM average selling price will exceed double this year’s, and, citing TrendForce as of the 2nd, that next year’s HBM average selling price looks set to rise 122% from this year, with HBM4’s share of shipments rising from 31% this year to 51% next year. It says Samsung is understood to have finished price talks for next year’s HBM4, and that Samsung’s HBM average-price rise next year is known to be on the order of 150%. That 150% is the paper’s “known to be,” not a Samsung disclosure. A TrendForce press note dated 29 Sep 2026 said blended HBM ASP was projected to jump 121% year over year. That note is outside this window. This feed did not open a 2 Dec TrendForce page stating 122%. The 122% is Money Today’s account of TrendForce. The 1 Dec TrendForce DRAM-revenue note in this feed said a 122% HBM line was not on that page and was not used. This item is that separate Korean report.",
+  "url": "https://www.mt.co.kr/industry/2026/12/03/2026120219324029871",
+  "src": "Money Today, input 2026-12-03 03:44 (zone not printed; reported forecast, not company guidance)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "power",
+  "headline": "Capacity: Hydro Data’s Johnny Lee says Thailand has a power gap of around 10 GW (reported remarks, not an official figure)",
+  "detail": "A conference speaker’s remark, not an EGAT or government statistic, and not a project cancellation. Capacity, Saf Malik, 3 Dec 2026, no clock beyond the date: at ITW Asia 2026 in Singapore, Johnny Lee, CEO and chairman of Hydro Data, said Thailand alone has a power gap of around 10 GW, and that developers have to build their own generation because national grids lack the capacity. Lee said Thai law does not allow private transmission lines, so the company plans 2 to 3 GW of solar 300 to 400 km away, pays EGAT to use its high-voltage network, and builds its own substations, batteries and gas generation near the site, plus hydrogen fuel cells for 2N+1 redundancy. Those are his plans as Capacity reports them, not an approved plant. He also said large gas-turbine orders from GE, Siemens and Mitsubishi face waits of five to six years. That wait is his claim. Moderator Virat Patel said none of the paused projects he was describing has been cancelled yet. No project is treated here as cancelled or delayed because of that remark. A $3.7 billion SoftBank figure in the same article was not checked at a company filing and is not used.",
+  "url": "https://capacityglobal.com/news/thailands-10gw-power-gap-pushes-ai-data-centres-off-grid/",
+  "src": "Capacity, 2026-12-03 (no clock; reported remarks, not an official power-gap figure)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "capex",
+  "headline": "S&P Global estimates six hyperscalers could spend more than $1.4 trillion on data centers and AI capex in 2027 (forecast)",
+  "detail": "An S&P Global estimate, not company guidance. S&P Global, Martina L. Cheung, president and CEO, 3 Dec 2026, no clock: the six largest hyperscalers could invest more than $1.4 trillion in data centers and AI-related capital expenditure in 2027, and more than $8 trillion cumulatively between 2025 and 2030. Meeting expected data-center buildout demand could require $2.4 trillion in global construction investment between 2026 and 2030, with annual spending climbing to roughly $600 billion by the early 2030s. Data centers are expected to represent 7% of global power consumption by 2035. S&P Global projects data-center copper demand to double to 1.6 million tons by 2035. Those are estimates. They are not the 29 Nov J.P. Morgan figures, which were global AI capex and a Big Five cash-capex total. A sentence in the essay that, after the U.S. midterm elections, more than half of 223 GW of announced but not-yet-under-construction capacity could be subject to new rules is not used. It is not a cited election result, and it is not an enacted rule. No site is treated as cancelled or delayed because of it.",
+  "url": "https://www.spglobal.com/en/research-insights/articles/ai-and-the-new-economics-of-innovation",
+  "src": "S&P Global, Martina L. Cheung, 2026-12-03 (no clock; forecast, not company guidance)"
+ },
+{
+  "date": "2026-12-02",
+  "layer": "capex",
+  "headline": "Google: $17 billion for a new data-center campus in Columbia County, Georgia (company)",
+  "detail": "Company announcement, not power that is operating. Google blog, 2 Dec 2026, no clock printed: a $17 billion investment to develop a new data center campus in Columbia County, Georgia, with thousands of construction jobs and 450 long-term operational roles. The same post says Google is expanding energy-impact funding in Georgia to $15 million, and providing $1 million to support every IBEW/NECA apprenticeship training center statewide, with a goal of helping train more than 2,700 new apprentices by 2030 and boosting Georgia’s projected pipeline of new electricians by more than 120%. The post does not give a megawatt figure, a building count, or an in-service date. A county fiscal study that models later phases was not used. The blog does not say those later phases are committed. CNBC, published 2 Dec 2026, 2:58 p.m. EST, reports the same $17 billion campus and about 450 long-term jobs. The dollar figures used here are the blog’s.",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+  "src": "Google blog, 2026-12-02 (no clock; company). CNBC, published 2026-12-02 2:58 p.m. EST, reports the same campus figure."
+ },
+{
+  "date": "2026-12-02",
+  "published_clock": "2026-12-02T15:06:01",
+  "layer": "memory",
+  "headline": "Seoul Economic Daily: KB Securities sees inventories under 10 days and Samsung’s 2027 HBM price up 150% (broker forecast, reported)",
+  "detail": "A newspaper account of a 1 Dec broker note, not a Samsung price. Seoul Economic Daily, Seo Jong-gap, published 2026.12.02 15:06:01, zone not printed. It says memory inventories are at a record low of less than 10 days, and that Samsung’s average HBM selling price is projected to rise to 2.5 times this year’s level. Citing a KB Securities report released 1 Dec, it says DRAM supply meets 50–60% of demand and NAND 60–70%, that Samsung signed next year’s HBM4 at the highest prices among the three memory makers, and that Samsung’s overall average HBM selling price is forecast to rise 150% next year. The 150% and the 2.5 times are the same forecast as the paper states it: a 150% rise is 2.5 times the prior price. They are KB’s forecast, as SED reports it, not Samsung guidance. The 1 Dec Chosun Biz item in this feed already carried Kim Dong-won’s under-10-day inventory line and an unconfirmed 150% HBM4 figure from that same note. This item is SED’s 2 Dec write-up of that note. It is not a second, independent company figure.",
+  "url": "https://en.sedaily.com/business/2026/12/02/memory-inventories-fall-below-10-days-samsung-hbm-prices",
+  "src": "Seoul Economic Daily, published 2026-12-02 15:06:01 (zone not printed; KB Securities forecast, reported, not Samsung guidance)"
+ },
+{
   "date": "2026-12-02",
   "published_at": "2026-12-02T11:33:00-05:00",
   "layer": "semis",
   "headline": "CNBC: Lutnick says he will appear publicly on 17 Dec; the Banking hearings page still lists only Huang on 3 Dec (reported; not a posted hearing)",
-  "detail": "Reported scheduling, not a hearing on the committee calendar. CNBC, Luke Fountain, published 2 Dec 2026, 11:33 a.m. EST: Commerce Secretary Howard Lutnick plans to testify publicly before the Senate Banking Committee on 17 Dec, and a Commerce spokesperson confirmed he intends to testify publicly. CNBC quotes a post it attributes to Lutnick: “You guys want a public hearing? I have nothing to hide. See you on the 17th!” CNBC says the committee had initially said Wednesday that Lutnick would sit for a sworn, transcribed interview behind closed doors, rather than a 10 Dec public hearing, and quotes a committee spokesperson: “The American people will get the answers they deserve.” Axios the same day, no clock printed on the portion opened, says a Banking Committee spokesperson said Lutnick will appear under oath on 17 Dec and that the appearance will be a sworn transcribed interview rather than the public hearing Chair Tim Scott had requested. Those two accounts disagree on public versus closed-door. This feed did not open Lutnick’s post or a committee press release. The committee hearings index, opened for this check, lists one December hearing: 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216. It does not list 10 Dec or 17 Dec. CNBC also says Scott on Tuesday requested that Jeffrey Kessler, undersecretary for industry and security, testify on 10 Dec, and that House Intelligence Chairman Rick Crawford invited Jensen Huang to a closed-door hearing on 9 Dec, which “the committee announced.” The Intelligence Committee page was not opened. Axios: https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+  "detail": "Reported scheduling, not a hearing on the committee calendar. CNBC, Luke Fountain, published 2 Dec 2026, 11:33 a.m. EST: Commerce Secretary Howard Lutnick plans to testify publicly before the Senate Banking Committee on 17 Dec, and a Commerce spokesperson confirmed he intends to testify publicly. CNBC quotes a post it attributes to Lutnick: “You guys want a public hearing? I have nothing to hide. See you on the 17th!” CNBC says the committee had initially said Wednesday that Lutnick would sit for a sworn, transcribed interview behind closed doors, rather than a 10 Dec public hearing, and quotes a committee spokesperson: “The American people will get the answers they deserve.” Axios the same day, no clock printed on the portion opened, says a Banking Committee spokesperson said Lutnick will appear under oath on 17 Dec and that the appearance will be a sworn transcribed interview rather than the public hearing Chair Tim Scott had requested. Those two accounts disagree on public versus closed-door. This feed did not open Lutnick’s post or a committee press release. The committee hearings index, opened for this check, lists one December hearing: 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216. It does not list 10 Dec or 17 Dec. CNBC also says Scott on Tuesday requested that Jeffrey Kessler, undersecretary for industry and security, testify on 10 Dec, and that House Intelligence Chairman Rick Crawford invited Jensen Huang to a closed-door hearing on 9 Dec, which “the committee announced.” The Intelligence Committee page was not opened. Axios: https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia The hearings index, reopened 4 Dec 2026, still lists only the 3 Dec hearing. It still does not list 10 Dec or 17 Dec.",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported); Axios, 2026-12-02 (no clock printed; closed-door account); Senate Banking hearings index (no 10 Dec or 17 Dec listing)"
  },
- {
+{
   "date": "2026-12-02",
   "published_at": "2026-12-02T08:05:00-06:00",
   "layer": "semis",
@@ -270,7 +343,7 @@ whatsNewThisWeek: [
   "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
   "src": "AMD newsroom, published 2026-12-02 8:05 a.m. CST"
  },
- {
+{
   "date": "2026-12-02",
   "published_at": "2026-12-02T05:11:00-05:00",
   "layer": "semis",
@@ -279,7 +352,7 @@ whatsNewThisWeek: [
   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
   "src": "CNBC, published 2026-12-02 5:11 a.m. EST, updated 12:48 p.m. EST; Meeks statement dated 2026-12-01 (no clock); ABC News, 2026-12-02 7:39 a.m. (zone not printed). Not a transcript."
  },
- {
+{
   "date": "2026-12-02",
   "layer": "power",
   "headline": "Vistra, Diamondback and Helix: 486 MW gas bridge and a 15-year PPA for phase one at Bryant Ranch; about $2.3 billion (company)",
@@ -287,7 +360,7 @@ whatsNewThisWeek: [
   "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
   "src": "Vistra release, 2026-12-02 (no clock; company announcement, not operating power)"
  },
- {
+{
   "date": "2026-12-02",
   "published_at": "2026-12-02T04:00:00-05:00",
   "layer": "racks",
@@ -296,7 +369,7 @@ whatsNewThisWeek: [
   "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
   "src": "AMD IR, 2026-12-02 4:00 a.m. EST; HPE newsroom, 2026-12-02 (no clock; company claims, with HPE’s Gen10 comparison footnotes)"
  },
- {
+{
   "date": "2026-12-02",
   "layer": "semis",
   "headline": "About Amazon: AWS AI Factories now deliver Claude models on-premises through Bedrock (company; no capacity figure)",
@@ -304,7 +377,7 @@ whatsNewThisWeek: [
   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
   "src": "About Amazon re:Invent briefing, updated 2026-12-02 (no clock; company; no capacity figure in the paragraph)"
  },
- {
+{
   "date": "2026-12-01",
   "published_at": "2026-12-01T17:03:00-05:00",
   "layer": "semis",
@@ -313,7 +386,7 @@ whatsNewThisWeek: [
   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
   "src": "CNBC, 2026-12-01 5:03 p.m. EST (reported); Senate Banking Committee hearing page (no 10 Dec hearing listed)"
  },
- {
+{
   "date": "2026-12-01",
   "published_clock": "2026-12-01T17:53:00",
   "layer": "power",
@@ -322,7 +395,7 @@ whatsNewThisWeek: [
   "url": "https://clerk.house.gov/votes/2026332",
   "src": "Office of the Clerk, roll call 332, 2026-12-01 5:53 p.m. (no zone printed); House Rules Committee; House Energy and Commerce, 2026-12-01 (not signed)"
  },
- {
+{
   "date": "2026-12-01",
   "published_at": "2026-12-01T11:26:00-05:00",
   "layer": "capex",
@@ -331,7 +404,7 @@ whatsNewThisWeek: [
   "url": "https://finance.yahoo.com/technology/articles/samsung-heavy-eyes-floating-data-162626987.html",
   "src": "CRE Daily via Yahoo Finance, 2026-12-01 11:26 a.m. EST, citing Bloomberg (reported; no build order)"
  },
- {
+{
   "date": "2026-12-01",
   "published_at": "2026-12-01T10:00:00-05:00",
   "layer": "capex",
@@ -340,7 +413,7 @@ whatsNewThisWeek: [
   "url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
   "src": "U.S. Census Bureau, private construction put in place, released 2026-12-01 10:00 a.m. EST (October 2026, preliminary, seasonally adjusted annual rate)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "memory",
   "headline": "SK hynix tells the SEC it has not decided to start an Ohio DRAM fab in 2026 (company denial)",
@@ -348,7 +421,7 @@ whatsNewThisWeek: [
   "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm",
   "src": "SK hynix Form 6-K, dated 2026-12-01 (SEC)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "semis",
   "headline": "New York Times, as the Honolulu Star-Advertiser carries it: nearly 400 servers with Nvidia chips at three Chinese firms tied to Alice Huang (reported; not a finding)",
@@ -356,7 +429,7 @@ whatsNewThisWeek: [
   "url": "https://www.staradvertiser.com/2026/12/01/breaking-news/chinese-firms-tied-to-alice-huang-obtained-restricted-nvidia-chips/",
   "src": "The New York Times, as carried by the Honolulu Star-Advertiser, 2026-12-01 (last updated 12:50 p.m., zone not printed; reported, not a finding). The nytimes.com page was not opened."
  },
- {
+{
   "date": "2026-12-01",
   "layer": "semis",
   "headline": "Jensen Huang’s opening statement to the closed-door House interview, as CBS News reports it (testimony, not a finding)",
@@ -364,7 +437,7 @@ whatsNewThisWeek: [
   "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
   "src": "CBS News live updates, 2026-12-01 (no clock on the statement entry; testimony, not a finding); New York Times via Honolulu Star-Advertiser, 2026-12-01"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "semis",
   "headline": "Marvell Q3 FY27: revenue $3.155 billion, data center $2.650 billion; Q4 guide $3.900 billion (results and outlook)",
@@ -372,7 +445,7 @@ whatsNewThisWeek: [
   "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
   "src": "Marvell IR press release and Q3 FY27 results presentation, 2026-12-01 (results, plus outlook and targets)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "net",
   "headline": "Credo FQ2 FY27: revenue $540.2 million; Q3 revenue guide $645–655 million, non-GAAP gross margin 65–67% (results and outlook)",
@@ -380,7 +453,7 @@ whatsNewThisWeek: [
   "url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
   "src": "Credo IR, 2026-12-01 (results, plus Q3 outlook)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "capex",
   "headline": "Colette Kress at UBS: hyperscalers’ cloud agreements are more than $2.5 trillion to execute, up from about $2 trillion (management commentary)",
@@ -388,7 +461,7 @@ whatsNewThisWeek: [
   "url": "https://www.investing.com/news/transcripts/nvidia-at-ubs-tech-conference-demand-stays-strong-despite-scrutiny-93CH-5059073",
   "src": "Investing.com transcript, published 2026-12-01 10:13 a.m. (zone not printed; management commentary). Seeking Alpha lists her as EVP and CFO."
  },
- {
+{
   "date": "2026-12-01",
   "layer": "semis",
   "headline": "NVIDIA: Kyber Galaxy, with SpaceX, connects 72 Rubin GPUs and 36 Vera CPUs; the blog says launching in 2027",
@@ -396,7 +469,7 @@ whatsNewThisWeek: [
   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
   "src": "NVIDIA newsroom, 2026-12-01; NVIDIA blog, Brian Caulfield, 2026-12-01 (2027 is the blog’s account of Buck)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "capex",
   "headline": "NVIDIA and partners plan to produce up to $500 billion of advanced computing infrastructure in the U.S. (company plan; no 2029 date in the release)",
@@ -404,15 +477,15 @@ whatsNewThisWeek: [
   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Expand-US-Manufacturing-Create-Jobs-and-Invest-in-American-Workers/default.aspx",
   "src": "NVIDIA investor newsroom, 2026-12-01 (company plan)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "semis",
-  "headline": "Amazon at re:Invent: Trainium3SR in limited preview, Trainium4 aimed at the second half of 2027, Nitro v7 (company)",
-  "detail": "Company post, About Amazon, Amazon Staff, published 1 Dec 2026. Trainium3SR, a Trainium3 system plus a new SRAM-based decode chip, is in limited preview. On Trainium3 alone, Amazon’s Ergo model is described at more than 400 output tokens per second; on Trainium3 and Trainium3SR together, up to 2,200. Trainium4 “is now on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3,” and “will be available in the second half of 2027.” In Amazon’s testing, CPTC cut the KV cache by 3.5x. Nitro v7 “delivers up to 1.6 terabits per second of bandwidth per card, 4x the previous generation, with 10x the message rate.” The post also says Claude models run on more than 1 million Trainium2 chips and that OpenAI has committed to 2 gigawatts of Trainium capacity starting in 2027. It does not announce Claude on-premises. A separate AWS what’s-new post the same day says P7-VeraRubin UltraServers (72 Rubin GPUs, 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300) and P7-Rubin instances (8 Rubin GPUs, 2.6x the compute and 2x the memory bandwidth of P6-B300) are generally available, including in AWS AI Factories. What’s new: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+  "headline": "Amazon at re:Invent: Trainium3SR in limited preview, Trainium4 aimed at the second half of 2027, Graviton5 and Nitro v7 (company)",
+  "detail": "Company post, About Amazon, Amazon Staff, published 1 Dec 2026. Trainium3SR, a Trainium3 system plus a new SRAM-based decode chip, is in limited preview. On Trainium3 alone, Amazon’s Ergo model is described at more than 400 output tokens per second; on Trainium3 and Trainium3SR together, up to 2,200. Trainium4 “is now on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3,” and “will be available in the second half of 2027.” In Amazon’s testing, CPTC cut the KV cache by 3.5x. Nitro v7 “delivers up to 1.6 terabits per second of bandwidth per card, 4x the previous generation, with 10x the message rate.” The post also says Claude models run on more than 1 million Trainium2 chips and that OpenAI has committed to 2 gigawatts of Trainium capacity starting in 2027. The same 1 Dec post says Amazon is launching six new Graviton5 instances. C9gn pairs Graviton5 with Nitro v7 for up to 600 Gbps of networking. Other new instances offer up to 120 TB of local storage or up to 3 TB of memory. It says the custom-silicon portfolio, spanning Trainium, Graviton and Nitro, exceeded a $25 billion annual revenue run rate in the second quarter of 2026. Those figures are in the 1 Dec post. They are not a separate 3 Dec release. It does not announce Claude on-premises. A separate AWS what’s-new post the same day says P7-VeraRubin UltraServers (72 Rubin GPUs, 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300) and P7-Rubin instances (8 Rubin GPUs, 2.6x the compute and 2x the memory bandwidth of P6-B300) are generally available, including in AWS AI Factories. What’s new: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
   "src": "About Amazon, published 2026-12-01; AWS what’s new, posted 2026-12-01 (company)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "capex",
   "headline": "Matt Garman at re:Invent: on-premises server costs up nearly 3x, and CPU and memory are unavailable to buy (keynote commentary)",
@@ -420,7 +493,7 @@ whatsNewThisWeek: [
   "url": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-the-agentic-cloud-93CH-5059875",
   "src": "Investing.com transcript of the re:Invent CEO keynote, 2026-12-01 (commentary); About Amazon, published 2026-12-01 (rack sentence)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "memory",
   "headline": "South Korea’s November exports hit a record $121.6 billion; chip exports up 265% to $62.98 billion (official data)",
@@ -428,7 +501,7 @@ whatsNewThisWeek: [
   "url": "https://en.yna.co.kr/view/AEN20261201002800320",
   "src": "Yonhap, 2026-12-01 09:05 KST, citing MOTIR (official data)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "memory",
   "headline": "KB Securities: memory shortage to worsen in 2027; DRAM supply meeting only 50–60% of demand (broker view, reported)",
@@ -436,7 +509,7 @@ whatsNewThisWeek: [
   "url": "https://biz.chosun.com/en/en-finance/2026/12/01/XWAFKAHOZ5HAZMBFJBSG2BFZ24/",
   "src": "Chosun Biz, 2026-12-01 08:04 KST (KB Securities view; reported)"
  },
- {
+{
   "date": "2026-12-01",
   "layer": "memory",
   "headline": "TrendForce: DRAM industry revenue above $192.6 billion in Q3 2026; Q4 contract prices seen up 15–20% including HBM (research; Q4 is a forecast)",
@@ -444,7 +517,7 @@ whatsNewThisWeek: [
   "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
   "src": "TrendForce, 2026-12-01 (no clock; Q3 research tally; Q4 price figures are a forecast)"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "semis",
   "headline": "NVIDIA: Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 NVIDIA GPUs in Israel through 2030 (company)",
@@ -452,7 +525,7 @@ whatsNewThisWeek: [
   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
   "src": "NVIDIA newsroom, 2026-11-30"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "semis",
   "headline": "NVIDIA expands export-control compliance: Fleet Intelligence location verification required for non-US neoclouds; new chief compliance officer role (company)",
@@ -460,7 +533,7 @@ whatsNewThisWeek: [
   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
   "src": "NVIDIA newsroom, 2026-11-30"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "capex",
   "headline": "Queensland pauses the council decision on the Anthropic-anchored 1.44 GW Western Downs Digital Park for 60 business days (pause, not a rejection)",
@@ -468,7 +541,7 @@ whatsNewThisWeek: [
   "url": "https://www.investing.com/news/stock-market-news/australian-state-pauses-anthropics-big-data-centre-application-until-2027-5055105",
   "src": "Reuters (via Investing.com), 2026-11-30; ABC News, 2026-12-01; Forbes Australia, 2026-11-30"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "power",
   "headline": "Ontario proposes a top ‘Class C’ electricity rate for data centres above 1 MW and new grid surcharges (proposed, not law)",
@@ -476,7 +549,7 @@ whatsNewThisWeek: [
   "url": "https://news.ontario.ca/en/release/1008339/ontario_unveils_its_ai_industrial_strategy_and_data_centre_playbook",
   "src": "Ontario Newsroom, 2026-11-30; CBC News, 2026-11-30 (proposed)"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "power",
   "headline": "Bloomberg: SpaceX’s Texas air-permit request lists about 4.3 GW of Bloom Energy fuel cells for its $24 billion Starbase compute facility (permit filing, reported)",
@@ -484,7 +557,7 @@ whatsNewThisWeek: [
   "url": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1",
   "src": "Bloomberg Law, 2026-11-30 (reported; permit filing)"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "capex",
   "headline": "Bloomberg: CoreWeave launches a $4.3 billion six-year loan backed by its Meta contract to buy Nvidia chips for Dalton, Georgia (reported)",
@@ -492,7 +565,7 @@ whatsNewThisWeek: [
   "url": "https://www.ajupress.com/view/20261201075900691",
   "src": "Bloomberg, 2026-11-30, via Aju Press 2026-12-01 (reported)"
  },
- {
+{
   "date": "2026-11-30",
   "layer": "capex",
   "headline": "Edo Teraone secures project financing and starts building a 50 MW (32 MW IT) AI data center in Incheon; KT Cloud main tenant",
@@ -500,7 +573,7 @@ whatsNewThisWeek: [
   "url": "https://biz.chosun.com/en/en-realestate/2026/11/30/HS2H43QYE5DNLACA32VDFA73MY/",
   "src": "Chosun Biz, 2026-11-30"
  },
- {
+{
   "date": "2026-11-29",
   "layer": "semis",
   "headline": "Bloomberg: Amazon is testing Trainium in data centers it doesn’t run, ahead of ready-to-use system sales from late 2027 (reported)",
@@ -508,7 +581,7 @@ whatsNewThisWeek: [
   "url": "https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/",
   "src": "Bloomberg, 2026-11-29, via TrendForce 2026-11-30 (reported)"
  },
- {
+{
   "date": "2026-11-29",
   "layer": "capex",
   "headline": "J.P. Morgan: global AI capex to nearly double to almost $1.4 trillion in 2027; Big Five cash capex $1.27 trillion (bank forecast)",
@@ -516,7 +589,7 @@ whatsNewThisWeek: [
   "url": "https://www.investing.com/news/stock-market-news/why-jpmorgan-says-2027-will-be-a-big-and-strange-year-in-ai-capex-5054648",
   "src": "Investing.com, 2026-11-29 (J.P. Morgan forecast)"
  },
- {
+{
   "date": "2026-11-29",
   "published_at": "2026-11-29T18:32:41.000Z",
   "layer": "power",
@@ -525,7 +598,7 @@ whatsNewThisWeek: [
   "url": "https://x.com/elonmusk/status/2127108500866126131",
   "src": "Elon Musk, @elonmusk, 2026-11-29 18:32:41 UTC (reported; not a TVA or MLGW figure); Voltgrid, 2026-11-29 4:38 p.m. ET"
  },
- {
+{
   "date": "2026-11-28",
   "layer": "capex",
   "headline": "Google halts works at its Farciennes, Belgium data-center site after Wallonia says a building went up without a valid permit",
@@ -533,7 +606,7 @@ whatsNewThisWeek: [
   "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
   "src": "Brussels Times/Belga, 2026-11-28; Politico Europe, 2026-11-29; The Guardian, 2026-11-27"
  },
- {
+{
   "date": "2026-11-28",
   "published_at": "2026-11-28T11:00:00+09:00",
   "layer": "memory",
@@ -541,43 +614,7 @@ whatsNewThisWeek: [
   "detail": "Nikkei, 28 Nov 2026, 11:00, member-limited after the opening. Reported interview, not a Micron release. Kota Nosaka, representative director of Micron Memory Japan, told Nikkei that his outlook for DRAM supply and demand in 2027\u201328 is that it will be even tighter than in 2026. He said strong demand, centered on AI, is continuing, and that customers, as of 2026, have been able to procure only about 50% of the volumes they want. The paper\u2019s headline says the DRAM shortage will tighten further in 2027. The rest of the article, 901 characters, did not load. The opening does not say that 2027 supply is sold out. That wording is not used.",
   "url": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
   "src": "Nikkei, 2026-11-28 11:00 (member-limited after the opening; reported)"
- },
- {
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T13:00:00-05:00",
-  "layer": "memory",
-  "headline": "SanDisk closed up 15.96% and Micron up 7.60% on 27 Nov (market data)",
-  "detail": "Market data, not company guidance, and not a finding that NAND or DRAM demand changed. Yahoo Finance’s history page for SanDisk shows the 27 Nov 2026 close at $85.36, up $11.75, or 15.96%, at 1:00:00 p.m. EST. After-hours on that page is $85.40 at 4:59:58 p.m. EST. The table prints an open of $79.92, a high of $85.44, a low of $77.10, and volume of 97,928,204. The table that loaded then jumps to 19 Nov and does not print 21–26 Nov, so the prior session is not named from that table. The $11.75 change is Yahoo’s. The Motley Fool, 27 Nov 2026, 4:48 p.m. EST, prints the same close, $85.36, up $11.75, or 15.96%, as of 1:00 p.m. ET, and says memory stocks rebounded from an AI-driven sell-off. On the same page the Fool says Western Digital closed at $292.11, up 7.22%, and Seagate at $509.66, up 7.90%. Those are the Fool’s closes. Yahoo Finance’s history page for Micron shows the 27 Nov 2026 close at $646.95, up $45.70, or 7.60%, at 1:00:01 p.m. EST. After-hours on that page is $645.66. The Micron table prints the 25 Nov close at $601.25. $646.95 minus $601.25 is $45.70, which matches Yahoo’s change line. The 23 Nov close in that table is $707.70, the same print already in the 23 Nov Micron item. No SanDisk or Micron demand statement dated 27 Nov was opened. Micron history: https://finance.yahoo.com/quote/MU/history/. The Motley Fool: https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-sandisk-surges-16-as-memory-stocks-rebound-from-ai-driven-selloff/",
-  "url": "https://finance.yahoo.com/quote/SNDK/history/",
-  "src": "Yahoo Finance close, 2026-11-27 1:00:00 p.m. EST (SanDisk) and 1:00:01 p.m. EST (Micron); The Motley Fool, 2026-11-27 4:48 p.m. EST (market data, not company guidance)"
- },
- {
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T06:45:00-05:00",
-  "layer": "semis",
-  "headline": "Bloomberg: a GB300 NVL72 at Shanghai’s Yangtze River Delta Project was pledged for a 96 million yuan loan (reported)",
-  "detail": "Bloomberg, Andy Lin, Mackenzie Hawkins, and Kari Soo Lindberg, 27 Nov 2026, 6:45 a.m. EST, updated 2:18 p.m. EST. Reported. The page that loaded is the opening of the article. It says a pair of Chinese firms installed Nvidia’s Blackwell semiconductors in a Shanghai data center linked to Alice Huang. It says the gear at the Yangtze River Delta Project included a GB300 NVL72 rack, among Nvidia’s most powerful products, according to a serial number in documents submitted to Chinese regulators in November. It says Shanghai Shuoyao offered the hardware as collateral for a 96 million yuan ($14 million) loan from Shanghai Innovation Bank, according to filings from the lender that Bloomberg reviewed. The rest of the Bloomberg article did not load. Engadget, Igor Bonifacic, 27 Nov 2026, 2:45 p.m. EST, citing Bloomberg, says the documents also mention a GB200 at the same project, that Bloomberg traced the GB300 serial through a public warranty database to Gigabyte Technology, and that Gigabyte declined to name the original buyer. Engadget quotes Gigabyte: it “conducts all business in compliance with applicable laws and regulations,” and “all transactions are subject to our internal compliance requirements and the relevant laws and regulations in effect at the time.” Engadget says Shanghai Shuoyao described its relationship with Megaspeed as “limited to ordinary commercial cooperation,” that Bloomberg notes it does not have evidence Megaspeed directly diverted the chips, that the company denies wrongdoing, and that Nvidia did not immediately respond to Engadget. Those sentences are Engadget’s account of Bloomberg. They are not a finding that a named shipment violated a license. GuruFocus, on Yahoo Finance, 27 Nov 2026, 11:52 a.m. EST, citing Bloomberg, says Shanghai Kezhan listed a GB200 server at the site in paperwork for a 90 million yuan loan it received in late 2025, from a leasing firm owned by a Shanghai government agency. That yuan figure is not in the Bloomberg opening that loaded, so it is GuruFocus’s account. The same day’s Nvidia close is a separate print. Yahoo Finance’s history page shows the 27 Nov close at $150.49, up $1.19, or 0.80%, at 1:00:00 p.m. EST. The same table prints the 25 Nov close at $149.30. $150.49 minus $149.30 is $1.19, which matches Yahoo’s change line. The table’s 27 Nov range is $145.39 to $151.98. After-hours on that page was $149.80. Investor’s Business Daily, Patrick Seitz, 27 Nov 2026, 1:21 p.m. ET, says Nvidia rose 0.8% to close at 150.49, reversing earlier losses, and ties that session to curtailed sales in Southeast Asia and Huang’s coming testimony. The IBD text that loaded does not mention the Shanghai collateral. The 0.80% is not stated here as the effect of the Bloomberg report. Engadget: https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/. GuruFocus via Yahoo: https://finance.yahoo.com/technology/articles/nvidia-fans-just-got-worrying-165257509.html. NVDA history: https://finance.yahoo.com/quote/NVDA/history/. IBD: https://www.investors.com/news/technology/nvidia-stock-jensen-huang-testimony/",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-  "src": "Bloomberg, 2026-11-27 6:45 a.m. EST, updated 2:18 p.m. EST (opening loaded; reported); Engadget, 2026-11-27 2:45 p.m. EST, citing Bloomberg; Yahoo Finance NVDA close, 2026-11-27 1:00:00 p.m. EST; Investor’s Business Daily, 2026-11-27 1:21 p.m. ET (does not mention the Shanghai collateral)"
- },
- {
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T05:00:00+09:00",
-  "layer": "power",
-  "headline": "Nikkei and Reuters: JERA is in talks with Anthropic, Meta, Amazon, Microsoft and Google on plant-side data centers near Tokyo (reported)",
-  "detail": "Reported talks, not a signed lease and not a new spending guide. Nikkei, 27 Nov 2026, 5:00, the portion that loaded before the paywall, says it had become known by the 27th that JERA is negotiating with Anthropic, Meta and other major US technology companies to attract them to data centers JERA is developing in the greater Tokyo area, aiming to reach agreement by using plant-integrated sites where power can be used directly. The same opening says JERA has also entered talks with Amazon, Microsoft and Google, and names Yukio Kani as chairman and global CEO before the text cuts off. Reuters, via Deccan Herald, published 27 Nov 2026, 6:07 IST, says Nikkei reported on Friday that JERA has entered talks with Anthropic, Meta and other US tech giants to build data centers near power plants in the Tokyo area, and that Kani said in a recent interview that the group is also in discussions with Amazon, Microsoft and Google. Reuters says JERA, Anthropic, Meta, Amazon, Microsoft and Google did not immediately respond to requests for comment. The $15 billion hyperscale data centre in Chiba that Reuters mentions is the October partnership with Dell Technologies and RHAELM, which is before this window. Data Center Dynamics, 27 Nov 2026, no clock printed, says the potential agreements would likely follow that October script: a behind-the-meter data center at the Chiba Thermal Power Station, planned at 400 MW, expected to commence operations in 2028, with an estimated $15 billion across all phases. Those capacity, year, and dollar figures are DCD’s account of the October project, not terms of the 27 Nov talks. DCD quotes Kani: “We'll develop standard models capable of supporting a wide range of applications by clients and deploy them at multiple thermal power plants.” The 27 Nov stories that loaded do not print an 8-to-10-year grid wait. No project is treated as approved or delayed. Deccan Herald: https://www.deccanherald.com/business/japans-jera-in-talks-with-us-tech-giants-to-build-data-centres-near-tokyo-power-plants-4232950. DCD: https://www.datacenterdynamics.com/en/news/japans-jera-in-talks-with-us-hyperscalers-to-colocate-data-centers-at-thermal-power-plants-in-japan/",
-  "url": "https://www.nikkei.com/article/DGXZQOUC218DJ0R21C26A0000000/",
-  "src": "Nikkei, 2026-11-27 5:00 (paywalled after the opening; reported); Reuters via Deccan Herald, published 2026-11-27 6:07 IST; Data Center Dynamics, 2026-11-27 (no clock; October Chiba figures are not the 27 Nov terms)"
- },
- {
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T13:00:00-05:00",
-  "layer": "semis",
-  "headline": "Nvidia closed at $150.49 on 27 Nov, down 26.46% from the 30 Oct close of $204.64 (market data)",
-  "detail": "Market data, not company guidance, and not a finding that demand changed. StockAnalysis, citing S&P Global Market Intelligence, last updated 27 Nov 2026, shows the 30 Oct 2026 close at $204.64 and the 27 Nov 2026 close at $150.49. The page\u2019s quote line times that 27 Nov close at 1:00 p.m. EST. $204.64 minus $150.49 is $54.15. $54.15 divided by $204.64 is 26.46%. TECHi, published 28 Nov 2026, 5:08 a.m. EST, prints the same two closes and the same 26.46%, and its headline rounds that to 26.5%. This is the change from the 30 Oct close to the 27 Nov close. It is not a 30 Nov close. The StockAnalysis history page, last checked 29 Nov 2026, still showed 27 Nov as the latest session. The same table\u2019s 27 Nov close of $150.49 is the print already in the Bloomberg item. No Nvidia statement on the month\u2019s move was opened.",
-  "url": "https://stockanalysis.com/stocks/nvda/history/",
-  "src": "StockAnalysis (S&P Global Market Intelligence), last updated 2026-11-27; TECHi, 2026-11-28 5:08 a.m. EST (market data, not company guidance)"
- },
+ }
 ],
 };
 // ===== Product catalog: Level -1 layer → -2 family → -3 product (qualitative; no invented $ figures) =====
