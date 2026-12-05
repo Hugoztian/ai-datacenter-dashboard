@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-04",
-updated_sgt: "4 Dec 2026, 8:31 AM SGT",
+updated: "2026-12-05",
+updated_sgt: "5 Dec 2026, 8:32 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,36 +99,11 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-11-28",
-whatsNewUpdated: "2026-12-04 8:31 AM SGT",
+whatsNewWeekOf: "2026-11-29",
+whatsNewUpdated: "2026-12-05 8:32 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
-{
-  "date": "2026-12-03",
-  "time": "5:30–7:00 p.m. local time",
-  "event": "Arizona attorney general’s town hall on the proposed SpaceX Cochise campus",
-  "status": "Confirmed",
-  "note": "Arizona Attorney General’s Office, press release 19 Nov 2026, and the office’s events page. Attorney General Kris Mayes will host the town hall at the Cochise Elementary School gymnasium, 5025 North Bowie Avenue, Cochise. It is a public meeting of her office. It is not the county permit vote. The 9 Dec Planning and Zoning date is a separate item. The release says the campus could consume up to 6 gigawatts, “nearly 20 percent of Arizona’s current power-generating capacity.” That comparison is the office’s.",
-  "src": "Arizona Attorney General’s Office, 2026-11-19",
-  "url": "https://www.azag.gov/press-release/attorney-general-mayes-urges-cochise-county-delay-vote-proposed-spacex-data-center"
- },
-{
-  "date": "2026-12-04",
-  "event": "AWS re:Invent 2026 ends",
-  "status": "Confirmed",
-  "note": "The AWS re:Invent page, opened for this check, says the conference is Nov. 30 – Dec. 4 in Las Vegas. A line on that page says sessions and labs stream until 5:30 p.m. PT. The Technical Innovations keynote was Thursday 3 Dec, 8:30 a.m. to 10:00 a.m. Pacific, and that session is in the past. Trainium3SR, Trainium4, Graviton5 and Nitro v7 are already in What’s new from the 1 Dec About Amazon post. A transcript of the 3 Dec keynote is a separate What’s new item. This line is the last day of the conference, not an earnings release, and the page does not give a new capex figure.",
-  "src": "AWS re:Invent event page, opened 2026-12-04",
-  "url": "https://aws.amazon.com/events/reinvent/"
- },
-{
-  "date": "2026-12-04",
-  "event": "TSMC Arizona phase-5 groundbreaking; President Trump to speak (reported)",
-  "status": "Reported",
-  "note": "Associated Press, Josh Boak, updated 6:32 a.m. MST on 26 Nov 2026, says Trump will travel to Arizona on 4 Dec to speak at the groundbreaking for a new TSMC foundry, according to both the White House and the company. The Arizona Republic, updated 25 Nov 2026, 5:06 p.m. MT, says TSMC spokesperson Christine Dotts said the president will be the special guest at a TSMC event on 4 Dec, and that the White House says he will speak at the groundbreaking. The Hill, 27 Nov 2026, 1:49 p.m. ET, says a White House official said the ceremony will celebrate TSMC Arizona’s phase-5 expansion and the launch of its South Campus Project, and that a TSMC spokesperson confirmed the visit. No TSMC newsroom release and no White House schedule page were opened. Not a new capex figure.",
-  "src": "Associated Press, updated 2026-11-26 6:32 a.m. MST; Arizona Republic, updated 2026-11-25 5:06 p.m. MT; The Hill, 2026-11-27 1:49 p.m. ET (reported)",
-  "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85"
- },
 {
   "date": "2026-12-08",
   "event": "Requested deadline for answers to the House Democratic ranking members’ letter on Huang",
@@ -142,7 +117,7 @@ comingUp: [
   "time": "After the US close; call 2:00 p.m. PT / 5:00 p.m. ET (~06:00 10 Dec SGT)",
   "event": "Broadcom Q4 and FY26 results",
   "status": "Confirmed",
-  "note": "Broadcom news release dated 9 Nov 2026, reopened 4 Dec 2026. Fiscal fourth quarter and full-year results and business outlook on Wednesday 9 Dec 2026, after the U.S. close. The call is 2:00 p.m. Pacific / 5:00 p.m. Eastern. The page still shows that date.",
+  "note": "Broadcom news release dated 9 Nov 2026, reopened 5 Dec 2026. Fiscal fourth quarter and full-year results and business outlook on Wednesday 9 Dec 2026, after the U.S. close. The call is 2:00 p.m. Pacific / 5:00 p.m. Eastern. The page still shows that date.",
   "src": "Broadcom news release",
   "url": "https://www.broadcom.com/company/news/financial-releases/64841"
  },
@@ -184,7 +159,7 @@ comingUp: [
   "time": "13:30 Taipei (13:30 SGT)",
   "event": "TSMC November 2026 monthly sales",
   "status": "Confirmed",
-  "note": "TSMC investor-relations financial calendar, reopened 4 Dec 2026. November 2026 monthly sales are listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change. The same page lists December 2026 monthly sales for 8 Jan 2027. That later date is not a separate line here.",
+  "note": "TSMC investor-relations financial calendar, reopened 5 Dec 2026. November 2026 monthly sales are listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change. The same page lists December 2026 monthly sales for 8 Jan 2027. That later date is not a separate line here.",
   "src": "TSMC IR financial calendar",
   "url": "https://investor.tsmc.com/english/financial-calendar"
  },
@@ -192,7 +167,7 @@ comingUp: [
   "date": "2026-12-10",
   "event": "Requested appearance by Commerce undersecretary Jeffrey Kessler on export controls",
   "status": "Requested",
-  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, reopened 4 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
+  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, reopened 5 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (requested, not a posted hearing)",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  },
@@ -206,11 +181,19 @@ comingUp: [
   "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
  },
 {
+  "date": "2026-12-14",
+  "event": "Oracle Q2 FY27 results",
+  "status": "Expected",
+  "note": "Not a date posted on Oracle’s IR events page. That page, opened 5 Dec 2026, says there are no events scheduled. No “sets the date” release for Q2 FY27 was opened. On the Q1 FY27 call, Ken Bond, head of investor relations, said: “For next quarter, we expect our Q2 fiscal year 2027 earnings results will be announced on December 14, 2026, excuse me. Any change to the date will be publicly announced.” That sentence does not say after the close. After-the-close is how Oracle’s earlier date-set releases were worded, and how outside calendars describe 14 Dec. It is not used here as an Oracle confirmation for this quarter.",
+  "src": "Ken Bond, Oracle Q1 FY27 earnings call, 2026-09-10; Oracle IR events page, opened 2026-12-05 (no event listed)",
+  "url": "https://investor.oracle.com/events-and-presentations/default.aspx"
+ },
+{
   "date": "2026-12-17",
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026, reopened 4 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date.",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 5 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date.",
   "src": "Micron IR, 2026-11-19",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  },
@@ -218,13 +201,73 @@ comingUp: [
   "date": "2026-12-17",
   "event": "Commerce Secretary Lutnick before Senate Banking on Nvidia export controls (reported; not on the hearings index)",
   "status": "Reported",
-  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index, reopened 4 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
+  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index, reopened 5 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (reported; hearings index has no 17 Dec listing)",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
  }
 ],
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (28 Nov–4 Dec 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (29 Nov–5 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+{
+  "date": "2026-12-05",
+  "layer": "capex",
+  "headline": "DealStreetAsia: Danantara’s CEO says a consortium signed an MoU to invest $16.5 billion in Batam data centres, with no Danantara capital (reported remarks)",
+  "detail": "Reported remarks, not a Danantara release and not a project this account says is under construction. DealStreetAsia, Marsya Nabila, 5 December 2026, no clock printed: Indonesia’s sovereign wealth fund Danantara has signed a memorandum of understanding with a consortium of investors planning to invest $16.5 billion in data centre infrastructure in Batam, according to chief executive Rosan Roeslani. He spoke to reporters on the sidelines of the New Asia Forum in Bali on Friday. The quotation is: “They are investing $16.5 billion in Batam, and we have already signed an MoU with them.” He said the consortium would fund the investment, with no capital contribution from Danantara, and that the investors would develop the facilities. The article does not name the consortium members in that account. A later passage says Firmus Technologies is also developing a 360 MW campus in Batam. That passage is not stated as this MoU, so its megawatts and offtake figures are not used as terms of the $16.5 billion. Pahala Mansury’s figure of about $194 billion is a forum pipeline of MoUs and letters of interest, not this data-centre investment. No Danantara release was opened.",
+  "url": "https://www.dealstreetasia.com/stories/blackstone-data-centre-investment-batam-503149",
+  "src": "DealStreetAsia, 2026-12-05 (no clock; reported remarks, not a Danantara release)"
+ },
+{
+  "date": "2026-12-04",
+  "published_clock": "2026-12-04T10:48:00",
+  "layer": "capex",
+  "headline": "Digitimes and DCD: AWS says a data-center site can be ready in about 12 months, down from about 30 (keynote remarks, reported)",
+  "detail": "Keynote remarks as reported, not an AWS press release. Digitimes, Sherri Wang, Taipei, 4 Dec 2026, 10:48, zone not printed on the timestamp. The sentence that loaded says AWS “has shortened the time needed to prepare a data center site to about 12 months after signing a lease through modular construction and factory-based assembly.” The rest of the Digitimes article did not load. Data Center Dynamics, Georgia Butler, 4 Dec 2026, no clock: AWS claims to have reduced the time to build and get data center capacity online from 30 months to 12 months, and to have squeezed out a further 750 MW a year from existing data centers and servers. DCD attributes the account to Matt Wood, chief AI and technology officer, in the re:Invent technical-innovations keynote. Wood said about 50 percent of electrical and mechanical work now happens in factories while the buildings are built, and that rooms come online like software point releases. DCD says AWS claims that in any given week in 2026 it brought online 20 data center rooms, with tens of thousands of AI accelerators, tens of thousands of servers, and hundreds of thousands of optical components. Wood said a 15 percent reduction in EC2 instance-placement fragmentation means more efficient use of capacity without building more servers. Prasad Kalyanaraman, VP of infrastructure services, told DCD the footprint at the end of 2026 will be double the end of 2024. Those are company claims as the two outlets report them. This feed did not open an AWS page that prints the 12-month line or the 750 MW line. The 3 Dec transcript item is the Trainium4 and network passage. It does not include this timeline. DCD: https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+  "url": "https://www.digitimes.com/news/a20261204VL217/aws-data-center-capacity-revenue.html",
+  "src": "Digitimes, 2026-12-04 10:48 (zone not printed; Taipei byline); Data Center Dynamics, 2026-12-04 (no clock). Keynote remarks, reported, not an AWS release"
+ },
+{
+  "date": "2026-12-04",
+  "published_clock": "2026-12-04T05:58:00",
+  "layer": "capex",
+  "headline": "Reuters, citing the FT: TeraWulf looks to raise about $5 billion in bonds for Hawesville (reported; Reuters could not verify)",
+  "detail": "Reported, not a TeraWulf filing. The English reuters.com page returned 401 on a direct open. Boursorama’s page carrying Reuters, 4 Dec 2026, 05:58, zone not printed, is a machine translation, which Reuters says is not guaranteed. It matches the English excerpt retrieved in search. TeraWulf plans to raise about $5 billion through a bond sale to finance data-center projects in Kentucky, the Financial Times reported on Thursday. The high-yield sale is expected to start within days and is structured around Anthropic, which has a data-center lease commitment with TeraWulf, obtaining an investment-grade rating in the near term. Alongside about $1 billion of equity from TeraWulf, the debt would fund three data-center buildings and related power infrastructure on a 250-acre site in Hawesville, Kentucky, the FT said. Reuters could not verify the report. TeraWulf did not immediately respond to a request for comment. The same copy says TeraWulf signed a 20-year lease with Anthropic in July for an AI campus at Hawesville. That July lease is background in the wire. It is not a new contract dated this week, and this copy does not restate a megawatt total or a dollar value for the lease. The English wire’s dateline in the search excerpt was 3 Dec. The Financial Times page was not opened. A later sentence in the translation, about investor enthusiasm in the third quarter, was not used.",
+  "url": "https://www.boursorama.com/bourse/actualites/la-societe-terawulf-specialisee-dans-les-centres-de-donnees-pour-l-ia-envisage-de-lever-5-milliards-de-dollars-via-une-emission-obligataire-selon-le-financial-times-855dfbb94973b7265f584152f724b53e",
+  "src": "Reuters via Boursorama, 2026-12-04 05:58 (zone not printed; machine translation). Reuters says it could not verify the FT report. The English reuters.com page returned 401."
+ },
+{
+  "date": "2026-12-04",
+  "layer": "power",
+  "headline": "Solarvest: Amazon Data Services Malaysia is the offtaker on a 20-year, 114 MWac solar-and-storage PPA in Negeri Sembilan (company filing; not yet effective)",
+  "detail": "Company filing, not operating power and not a data-center megawatt figure. Solarvest’s Bursa announcement dated 2 Dec 2026: its indirect 51%-owned company, Vesfiel Angelim, signed a 20-year power purchase agreement that day with an unnamed U.S.-headquartered technology company. Vesfiel will design, construct, own, operate and maintain a 114 MWac solar facility and a battery energy storage system in Negeri Sembilan under Malaysia’s Corporate Renewable Energy Supply Scheme, and sell the energy and the environmental attributes. Brookfield CTF Vesfiel Holdings holds the other 49%. The 20-year term starts at the commercial operation date, expected by the end of 2029. The offtaker may extend it twice, for five years each. The agreement becomes effective only after the grid, dispatch, supply and backfeed agreements, a submitted CRESS application, and an unconditional verification letter from the Single Buyer. No dollar value and no battery megawatt-hour figure are in the filing. The reply dated 4 Dec 2026, to a Bursa query dated 3 Dec, names the offtaker as Amazon Data Services Malaysia Sdn. Bhd. It says the project value is not finalised because the engineering, procurement, construction and commissioning contract has not been awarded, that the CRESS application has been submitted, and that the other conditions are not announced as fulfilled. The project cost is to be funded mostly with debt at Vesfiel. Solarvest’s equity share would come from internal funds and debt. Data Center Dynamics, 4 Dec 2026, no clock, reports the same 114 MWac, 20-year term and end-2029 start. A later sentence on that page says the value and exact capacity have not been disclosed. The 114 MWac used here is the 2 Dec filing’s. DCD’s separate claims about an Amazon campus and a land purchase were not in the filings and are not used. The 2 Dec filing: https://www.klsescreener.com/v2/announcements/view/11714678 DCD: https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+  "url": "https://www.klsescreener.com/v2/announcements/view/11715400",
+  "src": "Solarvest Bursa reply, dated 2026-12-04 (no clock); Solarvest Bursa announcement, dated 2026-12-02. Data Center Dynamics, 2026-12-04 (no clock). Not yet effective"
+ },
+{
+  "date": "2026-12-03",
+  "published_clock": "2026-12-03T13:00:00",
+  "layer": "power",
+  "headline": "Svenska kraftnät: no new connection decisions for loads of 50 MW or more until 30 June 2027 (grid operator; not a data-center ban)",
+  "detail": "Official notice, not a statute and not a cancellation of signed connections. Svenska kraftnät, 3 Dec 2026, 13.00, zone not printed: while it changes the connection process, it will not give connection decisions to large electricity users, except those that create the conditions for new generation matching their use in the right area. The pause runs until 30 June 2027. It covers new preliminary decisions, connection decisions, and material changes to already offered connection agreements, for an individual withdrawal of 50 MW or more, in the whole country. The notice says a large share of applications comes from large data centers, and also from other power-intensive activities. It says the power need matters, not the industry. Studies continue. Signed agreements are not affected. Reserved capacity and a place in the queue are not affected. An applicant who already has a preliminary decision can continue, including a pre-design agreement, but waits if the connection decision itself would fall inside the pause. The operator’s estimate: about 2,750 MW of cases are directly affected, and about a further 6,900 MW may be affected by 30 June 2027. Capacity already allocated, 7,150 MW of new or expanded use planned in service through 2035, is not affected. The queue also holds requests for about 26,700 MW, which the notice says is more than Sweden’s current highest withdrawal of about 25,000 MW. Those megawatt figures are the notice’s. Asked whether this is meant to stop data centers from establishing in Sweden, the notice says no. A user that enables matching new generation can still be connected during the pause if the combined need has been studied. No named site is treated as cancelled.",
+  "url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen",
+  "src": "Svenska kraftnät, 2026-12-03 13.00 (zone not printed; grid-operator notice, not a data-center ban)"
+ },
+{
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T08:00:00-05:00",
+  "layer": "power",
+  "headline": "ERock: agreement to supply generators for the 486 MW Bryant Ranch load already announced with Vistra (company; not a second campus)",
+  "detail": "Company announcement, not a second 486 MW and not power that is operating. ERock, 3 Dec 2026, 8:00 a.m. EST: an agreement with the joint venture of Vistra, Diamondback and Helix Digital Infrastructure to deliver and install ERock generators to support 486 MW of load at the AI campus at Bryant Ranch near Midland, Texas. The agreement includes generators that were in the backlog at the end of the third quarter, and it is an incremental backlog addition for balance of plant and installation. The system will provide bridge power for phase one. If the campus later connects to the grid, the systems are expected to move to backup and dispatchable power. ERock expects to begin installation in mid-2027 and to finish by mid-2028. The 486 MW is to be covered by modular natural-gas RockBlock generators, with additional energy storage. The release says the generators meet the California Air Resources Board distributed-generation standard, with up to 99% lower emissions than diesel. That is the company’s product claim. No contract price is in the release. The 2 Dec Vistra, Diamondback and Helix item is the campus and the power purchase agreement. This item is the generator supply for that same load.",
+  "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+  "src": "ERock, 2026-12-03 8:00 a.m. EST (company; same Bryant Ranch load, not a second campus)"
+ },
+{
+  "date": "2026-12-03",
+  "layer": "semis",
+  "headline": "DCD, citing Bloomberg: Meta is negotiating a five-year lease of about 375 MW of TPU capacity from Crux AI (reported; not signed)",
+  "detail": "Reported talks, not a signed lease. Data Center Dynamics, Charlotte Trueman, 3 Dec 2026, no clock, citing Bloomberg: Meta is close to leasing approximately 375 MW of Google TPU capacity from Blackstone-backed Crux AI over five years. DCD says a separate, similar-sized Google Cloud capacity agreement is also in the works. Both deals are thought to be worth tens of billions of dollars. The terms are still being negotiated and are subject to change. Meta, Google and Blackstone declined to comment to Bloomberg. Crux did not reply. DCD says Crux launched in September 2026, is backed by $5 billion from Blackstone, plans to bring 500 MW online in 2027 and to scale to 2 GW, and, according to Bloomberg, has asked banks to raise a $22 billion loan to $29 billion. The Bloomberg page was not opened. No lease is treated as signed, and this account does not say the 375 MW is operating.",
+  "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+  "src": "Data Center Dynamics, 2026-12-03 (no clock), citing Bloomberg (reported; Bloomberg page not opened; not signed)"
+ },
 {
   "date": "2026-12-03",
   "published_at": "2026-12-03T16:00:00-06:00",
@@ -288,7 +331,7 @@ whatsNewThisWeek: [
   "published_clock": "2026-12-03T03:44:00",
   "layer": "memory",
   "headline": "Money Today: TrendForce sees 2027 HBM average prices up 122%; Samsung’s rise is put at about 150% (reported forecast, not company guidance)",
-  "detail": "A newspaper account of a research forecast, not a Samsung or SK hynix price list. Money Today, Kim Ah-young, input 3 Dec 2026, 03:44, zone not printed on the page. The headline says next year’s HBM price jumps twofold. The body says next year’s HBM average selling price will exceed double this year’s, and, citing TrendForce as of the 2nd, that next year’s HBM average selling price looks set to rise 122% from this year, with HBM4’s share of shipments rising from 31% this year to 51% next year. It says Samsung is understood to have finished price talks for next year’s HBM4, and that Samsung’s HBM average-price rise next year is known to be on the order of 150%. That 150% is the paper’s “known to be,” not a Samsung disclosure. A TrendForce press note dated 29 Sep 2026 said blended HBM ASP was projected to jump 121% year over year. That note is outside this window. This feed did not open a 2 Dec TrendForce page stating 122%. The 122% is Money Today’s account of TrendForce. The 1 Dec TrendForce DRAM-revenue note in this feed said a 122% HBM line was not on that page and was not used. This item is that separate Korean report.",
+  "detail": "A newspaper account of a research forecast, not a Samsung or SK hynix price list. Money Today, Kim Ah-young, input 3 Dec 2026, 03:44, zone not printed on the page. The headline says next year’s HBM price jumps twofold. The body says next year’s HBM average selling price will exceed double this year’s, and, citing TrendForce as of the 2nd, that next year’s HBM average selling price looks set to rise 122% from this year, with HBM4’s share of shipments rising from 31% this year to 51% next year. It says Samsung is understood to have finished price talks for next year’s HBM4, and that Samsung’s HBM average-price rise next year is known to be on the order of 150%. That 150% is the paper’s “known to be,” not a Samsung disclosure. A TrendForce press note dated 29 Sep 2026 said blended HBM ASP was projected to jump 121% year over year. That note is outside this window. The TrendForce product page “4Q26 HBM Market Dynamics and Forecast,” last modified 2026-12-02, was opened for this check. It does not print 122%, or any percentage. The 122% remains Money Today’s account of TrendForce. The public highlights on that page are a separate item. The 1 Dec TrendForce DRAM-revenue note in this feed said a 122% HBM line was not on that page and was not used. This item is that separate Korean report.",
   "url": "https://www.mt.co.kr/industry/2026/12/03/2026120219324029871",
   "src": "Money Today, input 2026-12-03 03:44 (zone not printed; reported forecast, not company guidance)"
  },
@@ -327,10 +370,18 @@ whatsNewThisWeek: [
  },
 {
   "date": "2026-12-02",
+  "layer": "memory",
+  "headline": "TrendForce public page: HBM4 goes mainstream in 2027 and tight supply lifts prices (product summary; no percentage printed)",
+  "detail": "A public product page, not the paid PDF and not a percentage. TrendForce, “4Q26 HBM Market Dynamics and Forecast,” last modified 2026-12-02, no clock. The page says: “AI chip demand sustains HBM growth; HBM4 goes mainstream in 2027 as tight supply lifts prices and revenue.” The highlights printed there: HBM bits grow strongly and HBM4 leads in 2027; “NVIDIA's Rubin bandwidth cut lifts HBM4 output”; inference and CSP ASICs such as TPU diversify demand; tight HBM4 supply lifts ASP and revenue for 2027; surging DRAM prices dilute HBM’s revenue share in 2026. No percentage, no dollar ASP, and no inventory-days figure is printed. The PDF was not opened. A separate “DRAM Market Bulletin - Dec. 2, 2026” public page is about process architecture, not a price. Its PDF was not opened, and those highlights are not used as a price forecast. The 122% line in the 3 Dec Money Today item is not on this page.",
+  "url": "https://www.trendforce.com/research/download/RP261202QY3",
+  "src": "TrendForce product page, last modified 2026-12-02 (no clock; public summary, PDF not opened, no percentage printed)"
+ },
+{
+  "date": "2026-12-02",
   "published_at": "2026-12-02T11:33:00-05:00",
   "layer": "semis",
   "headline": "CNBC: Lutnick says he will appear publicly on 17 Dec; the Banking hearings page still lists only Huang on 3 Dec (reported; not a posted hearing)",
-  "detail": "Reported scheduling, not a hearing on the committee calendar. CNBC, Luke Fountain, published 2 Dec 2026, 11:33 a.m. EST: Commerce Secretary Howard Lutnick plans to testify publicly before the Senate Banking Committee on 17 Dec, and a Commerce spokesperson confirmed he intends to testify publicly. CNBC quotes a post it attributes to Lutnick: “You guys want a public hearing? I have nothing to hide. See you on the 17th!” CNBC says the committee had initially said Wednesday that Lutnick would sit for a sworn, transcribed interview behind closed doors, rather than a 10 Dec public hearing, and quotes a committee spokesperson: “The American people will get the answers they deserve.” Axios the same day, no clock printed on the portion opened, says a Banking Committee spokesperson said Lutnick will appear under oath on 17 Dec and that the appearance will be a sworn transcribed interview rather than the public hearing Chair Tim Scott had requested. Those two accounts disagree on public versus closed-door. This feed did not open Lutnick’s post or a committee press release. The committee hearings index, opened for this check, lists one December hearing: 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216. It does not list 10 Dec or 17 Dec. CNBC also says Scott on Tuesday requested that Jeffrey Kessler, undersecretary for industry and security, testify on 10 Dec, and that House Intelligence Chairman Rick Crawford invited Jensen Huang to a closed-door hearing on 9 Dec, which “the committee announced.” The Intelligence Committee page was not opened. Axios: https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia The hearings index, reopened 4 Dec 2026, still lists only the 3 Dec hearing. It still does not list 10 Dec or 17 Dec.",
+  "detail": "Reported scheduling, not a hearing on the committee calendar. CNBC, Luke Fountain, published 2 Dec 2026, 11:33 a.m. EST: Commerce Secretary Howard Lutnick plans to testify publicly before the Senate Banking Committee on 17 Dec, and a Commerce spokesperson confirmed he intends to testify publicly. CNBC quotes a post it attributes to Lutnick: “You guys want a public hearing? I have nothing to hide. See you on the 17th!” CNBC says the committee had initially said Wednesday that Lutnick would sit for a sworn, transcribed interview behind closed doors, rather than a 10 Dec public hearing, and quotes a committee spokesperson: “The American people will get the answers they deserve.” Axios the same day, no clock printed on the portion opened, says a Banking Committee spokesperson said Lutnick will appear under oath on 17 Dec and that the appearance will be a sworn transcribed interview rather than the public hearing Chair Tim Scott had requested. Those two accounts disagree on public versus closed-door. This feed did not open Lutnick’s post or a committee press release. The committee hearings index, opened for this check, lists one December hearing: 3 Dec 2026, 10:00 a.m., Hart Senate Office Building 216. It does not list 10 Dec or 17 Dec. CNBC also says Scott on Tuesday requested that Jeffrey Kessler, undersecretary for industry and security, testify on 10 Dec, and that House Intelligence Chairman Rick Crawford invited Jensen Huang to a closed-door hearing on 9 Dec, which “the committee announced.” The Intelligence Committee page was not opened. Axios: https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia The hearings index, reopened 5 Dec 2026, still lists only the 3 Dec hearing. It still does not list 10 Dec or 17 Dec.",
   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
   "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported); Axios, 2026-12-02 (no clock printed; closed-door account); Senate Banking hearings index (no 10 Dec or 17 Dec listing)"
  },
@@ -356,7 +407,7 @@ whatsNewThisWeek: [
   "date": "2026-12-02",
   "layer": "power",
   "headline": "Vistra, Diamondback and Helix: 486 MW gas bridge and a 15-year PPA for phase one at Bryant Ranch; about $2.3 billion (company)",
-  "detail": "Company announcement, not power that is operating. Vistra, 2 Dec 2026, no clock printed: a joint venture with Diamondback Energy and Helix Digital Infrastructure for a data-center campus at Bryant Ranch near Midland, Texas. A leading frontier AI lab, not named, has executed definitive power agreements for phase one. Under a 15-year power purchase agreement, Vistra will develop and operate the power solution. Diamondback provided about 2,000 acres and committed natural gas. Phase one is a 486 MW multi-technology energy solution, targeting commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028. A grid connection of up to 800 MW could follow as early as 2029, subject to development, permitting, construction, ERCOT’s Batch Zero study, and cost-allocation rules the Public Utility Commission will be implementing. The three companies anticipate investing about $2.3 billion for the first phase. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, in an islanded configuration. Helix’s own description in the release: formed by KKR, with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra. A Development Framework Agreement covers potential later expansion on the 30,000-acre ranch. No operating date is stated as achieved.",
+  "detail": "Company announcement, not power that is operating. Vistra, 2 Dec 2026, no clock printed: a joint venture with Diamondback Energy and Helix Digital Infrastructure for a data-center campus at Bryant Ranch near Midland, Texas. A leading frontier AI lab, not named, has executed definitive power agreements for phase one. Under a 15-year power purchase agreement, Vistra will develop and operate the power solution. Diamondback provided about 2,000 acres and committed natural gas. Phase one is a 486 MW multi-technology energy solution, targeting commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028. A grid connection of up to 800 MW could follow as early as 2029, subject to development, permitting, construction, ERCOT’s Batch Zero study, and cost-allocation rules the Public Utility Commission will be implementing. The three companies anticipate investing about $2.3 billion for the first phase. The bridge-to-grid approach is expected to use 486 MW of modular natural gas generation, supported by additional energy storage, in an islanded configuration. Helix’s own description in the release: formed by KKR, with anchor investors including KKR, the Kuwait Investment Authority, NVIDIA, Samsung and Vistra. A Development Framework Agreement covers potential later expansion on the 30,000-acre ranch. No operating date is stated as achieved. Diamondback Energy’s investor site posts the same release, dated 2 Dec 2026. The figures match. It is not a second project. https://ir.diamondbackenergy.com/news-releases/news-release-details/vistra-diamondback-energy-and-helix-digital-infrastructure",
   "url": "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas",
   "src": "Vistra release, 2026-12-02 (no clock; company announcement, not operating power)"
  },
@@ -597,23 +648,6 @@ whatsNewThisWeek: [
   "detail": "Elon Musk, @elonmusk, 29 Nov 2026, 18:32:41 UTC. The post is the source of the claim. The text is: \u201cConnecting @SpaceX Colossus 2 to TVA at half a megavolt! This will provide almost a gigawatt of additional power.\u201d Half a megavolt is 500 kV. The almost one gigawatt is Musk\u2019s wording for additional power. The post says \u201cconnecting.\u201d It does not say the line is energized, and it does not give a date for full load. Voltgrid, 29 Nov 2026, 4:38 p.m. ET, says it found no TVA or MLGW statement on this link, so the 500 kV figure and the almost 1 GW rest on the post. This feed did not open a TVA or MLGW release dated 29 Nov. An August TVA board approval for a load above 100 MW is before this window and is not the same figure.",
   "url": "https://x.com/elonmusk/status/2127108500866126131",
   "src": "Elon Musk, @elonmusk, 2026-11-29 18:32:41 UTC (reported; not a TVA or MLGW figure); Voltgrid, 2026-11-29 4:38 p.m. ET"
- },
-{
-  "date": "2026-11-28",
-  "layer": "capex",
-  "headline": "Google halts works at its Farciennes, Belgium data-center site after Wallonia says a building went up without a valid permit",
-  "detail": "Brussels Times/Belga, 28 Nov 2026: Google confirmed the pause on Saturday, saying it halted activity in line with authorities’ instructions and holds other permits not in dispute. Politico Europe, 29 Nov 2026 3:08 p.m. CET, quotes spokesperson Michiel Sallaets: ‘We have halted works consistent with the direction from local authorities and pending additional guidance.’ The Guardian (27 Nov) and RTBF (26 Nov) report regional official Raphaël Stokis said a 30,000 m² building was almost finished although the amended permit (fewer buildings, River Sambre water cooling) had been refused; about 300 workers told to stop. Google’s Council of State appeal is to be heard 7 Jan 2027. A permit dispute stop-work, not a Google cancellation.",
-  "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
-  "src": "Brussels Times/Belga, 2026-11-28; Politico Europe, 2026-11-29; The Guardian, 2026-11-27"
- },
-{
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T11:00:00+09:00",
-  "layer": "memory",
-  "headline": "Nikkei: Micron Memory Japan president Kota Nosaka says 2027\u201328 DRAM supply-demand will be tighter than 2026 (reported)",
-  "detail": "Nikkei, 28 Nov 2026, 11:00, member-limited after the opening. Reported interview, not a Micron release. Kota Nosaka, representative director of Micron Memory Japan, told Nikkei that his outlook for DRAM supply and demand in 2027\u201328 is that it will be even tighter than in 2026. He said strong demand, centered on AI, is continuing, and that customers, as of 2026, have been able to procure only about 50% of the volumes they want. The paper\u2019s headline says the DRAM shortage will tighten further in 2027. The rest of the article, 901 characters, did not load. The opening does not say that 2027 supply is sold out. That wording is not used.",
-  "url": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
-  "src": "Nikkei, 2026-11-28 11:00 (member-limited after the opening; reported)"
  }
 ],
 };
