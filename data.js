@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-10",
-updated_sgt: "10 Dec 2026, 8:34 AM SGT",
+updated: "2026-12-11",
+updated_sgt: "11 Dec 2026, 8:34 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,67 +99,17 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-04",
-whatsNewUpdated: "10 Dec 2026, 8:34 AM SGT",
+whatsNewWeekOf: "2026-12-05",
+whatsNewUpdated: "11 Dec 2026, 8:34 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
-{
-  "date": "2026-12-09",
-  "event": "Starbase city commission to consider a SpaceX tax abatement (reported)",
-  "status": "Reported",
-  "note": "Fortune, 22 Nov 2026, 6:25 a.m. ET, says Starbase’s city commission is scheduled to consider a tax abatement that day. The city agenda was not opened. Not a confirmed hearing notice from the city. On the 10 Dec 2026 SGT morning check, still about 6:30 p.m. CT on 9 Dec, a posted meeting time of 7:00 p.m. CT had not arrived and no vote result was opened. The Washington-date rule used here is the local evening: the Texas date had not ended, so the item stays.",
-  "src": "Fortune, 2026-11-22",
-  "url": "https://www.fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
- },
-{
-  "date": "2026-12-09",
-  "event": "Cochise County Planning and Zoning vote on the SpaceX campus (reported)",
-  "status": "Reported",
-  "note": "Arizona Attorney General Kris Mayes, press release 19 Nov 2026, says a letter sent that day asked the Cochise County Planning and Zoning Commission to delay its scheduled 9 Dec 2026 vote on the SpaceX special-use permit. Fortune, 22 Nov 2026, 6:25 a.m. ET, reported the request. The commission agenda was not opened. The release does not say the vote was taken off the calendar. AZ Big Media, 25 Nov 2026, 9:45 a.m. MST, still describes the 9 Dec public meeting as scheduled. Not a confirmed hearing notice from the county. On the 10 Dec 2026 SGT morning check no vote result was opened. The scheduled afternoon in Arizona had passed. The calendar date had not ended there, and nothing was found to move into What’s new.",
-  "src": "Fortune, 2026-11-22",
-  "url": "https://www.fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/"
- },
-{
-  "date": "2026-12-09",
-  "event": "House Intelligence closed-door hearing with Jensen Huang (reported; committee page not opened)",
-  "status": "Reported",
-  "note": "CNBC, 2 Dec 2026, 11:33 a.m. EST, says House Intelligence Committee Chairman Rick Crawford invited Jensen Huang to testify at a closed-door hearing on 9 Dec, and that the committee announced it. The Intelligence Committee page was not opened. This is not a Senate Banking hearing, and it is not on the Banking hearings index opened for this check. On the 10 Dec 2026 SGT morning check, still the evening of 9 Dec in Washington, no public readout was opened. The date had not ended in Washington, so the item stays.",
-  "src": "CNBC, 2026-12-02 11:33 a.m. EST (reported; committee page not opened)",
-  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
- },
-{
-  "date": "2026-12-10",
-  "time": "Before the US open; webcast 8:30 a.m. ET (~9:30 p.m. 10 Dec SGT)",
-  "event": "Ciena fiscal Q4 and year-end 2026 results",
-  "status": "Confirmed",
-  "note": "Ciena IR release dated 12 Nov 2026. Results are expected on Thursday 10 Dec 2026, before the U.S. market opens. The live audio webcast begins at 8:30 a.m. Eastern.",
-  "src": "Ciena IR, 2026-11-12",
-  "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx"
- },
-{
-  "date": "2026-12-10",
-  "time": "13:30 Taipei (13:30 SGT)",
-  "event": "TSMC November 2026 monthly sales",
-  "status": "Confirmed",
-  "note": "TSMC investor-relations financial calendar, reopened 10 Dec 2026. November 2026 monthly sales are still listed for Thursday 10 Dec 2026 at 13:30 Asia/Taipei. The calendar says dates can change. The 2026 monthly-revenue table, opened the same morning, still left November blank. October remained NT$586,890 million. The November figure was not posted, so it is not in What’s new. The same calendar lists December 2026 monthly sales for 8 Jan 2027. That later date is not a separate line here.",
-  "src": "TSMC IR financial calendar",
-  "url": "https://investor.tsmc.com/english/financial-calendar"
- },
-{
-  "date": "2026-12-10",
-  "event": "Requested appearance by Commerce undersecretary Jeffrey Kessler on export controls",
-  "status": "Requested",
-  "note": "Not a hearing on the Banking calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST, says Chair Tim Scott on Tuesday requested that Jeffrey Kessler, undersecretary of commerce for industry and security, testify before the committee on 10 Dec. Axios the same day says Scott summoned Kessler to appear 10 Dec. The Senate Banking hearings index, reopened 5 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 10 Dec.",
-  "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (requested, not a posted hearing)",
-  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
- },
 {
   "date": "2026-12-11",
   "time": "After the US close, on the methodology calendar",
   "event": "Nasdaq-100 annual reconstitution announcement",
   "status": "Expected",
-  "note": "Nasdaq-100 methodology effective 1 May 2026. The annual reconstitution ranks eligible companies by full market capitalization on the last trading day of November, announces after the close on the sixth trading day before the effective date, and takes effect at the open on the first trading day after the third Friday in December. For 2026 that calendar is a 30 Nov reference date, an announcement after the close on 11 Dec, and an effective date of 21 Dec. The methodology does not name additions or deletions. Investor’s Business Daily, updated 29 Nov 2026, 9:02 a.m. ET, says CoreWeave and Nebius are likely to be removed and that the ranking uses 30 Nov closes, so that session can still change it. That is a reported risk, not a Nasdaq decision.",
+  "note": "Nasdaq-100 methodology effective 1 May 2026. The annual reconstitution ranks eligible companies by full market capitalization on the last trading day of November, announces after the close on the sixth trading day before the effective date, and takes effect at the open on the first trading day after the third Friday in December. For 2026 that calendar is a 30 Nov reference date, an announcement after the close on 11 Dec, and an effective date of 21 Dec. The methodology does not name additions or deletions. Investor’s Business Daily, updated 29 Nov 2026, 9:02 a.m. ET, says CoreWeave and Nebius are likely to be removed and that the ranking uses 30 Nov closes. That is a reported risk, not a Nasdaq decision. On the 11 Dec 2026 SGT morning check it was still the evening of 10 Dec in New York, so the announcement session had not started and no additions or deletions were available.",
   "src": "Nasdaq-100 methodology, effective 2026-05-01; Investor’s Business Daily, updated 2026-11-29 9:02 a.m. ET (reported risk, not a deletion)",
   "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
  },
@@ -168,8 +118,8 @@ comingUp: [
   "time": "After the US close; call 4:00 p.m. CT (~06:00 15 Dec SGT)",
   "event": "Oracle Q2 FY27 results",
   "status": "Confirmed",
-  "note": "Oracle Investor Relations release dated 7 Dec 2026, reopened 10 Dec 2026. Second-quarter fiscal 2027 results will be released on Monday 14 Dec 2026, after the close of the market. The conference call and live webcast are at 4:00 p.m. Central Time. The release still shows that date and that clock. The IR events page and the FAQ page were not reopened on 9 Dec. On 8 Dec the events page listed Q2 FY27 Earnings on 14 Dec 2026 at 4:00 p.m. CT, and the FAQ page returned a signup form. On the Q1 FY27 call, Ken Bond had said the results would be announced on 14 Dec 2026 and that any change would be publicly announced. This release is that announcement of the clock. It is not the results.",
-  "src": "Oracle IR release, 2026-12-07, reopened 2026-12-09",
+  "note": "Oracle Investor Relations release dated 7 Dec 2026, reopened 11 Dec 2026. Second-quarter fiscal 2027 results will be released on Monday 14 Dec 2026, after the close of the market. The conference call and live webcast are at 4:00 p.m. Central Time. The release still shows that date and that clock. It is not the results.",
+  "src": "Oracle IR release, 2026-12-07, reopened 2026-12-11",
   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
  },
 {
@@ -177,30 +127,126 @@ comingUp: [
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026, reopened 10 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
-  "src": "Micron IR, 2026-11-19",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 11 Dec 2026. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
+  "src": "Micron IR, 2026-11-19, reopened 2026-12-11",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  },
 {
   "date": "2026-12-17",
-  "event": "Commerce Secretary Lutnick before Senate Banking on Nvidia export controls (reported; not on the hearings index)",
-  "status": "Reported",
-  "note": "Not a hearing posted on the committee calendar. CNBC, 2 Dec 2026, 11:33 a.m. EST: Lutnick plans to testify publicly on 17 Dec, a Commerce spokesperson confirmed that, and CNBC quotes a post it attributes to him: “See you on the 17th.” CNBC also says the committee had initially described a sworn closed-door interview. Axios the same day says a Banking Committee spokesperson said the 17 Dec appearance will be a sworn transcribed interview, not the public hearing Chair Tim Scott had requested. The hearings index, reopened 5 Dec 2026, lists only the 3 Dec Huang hearing. It does not list 17 Dec. Public versus closed-door is not settled by a committee page.",
-  "src": "CNBC, 2026-12-02 11:33 a.m. EST; Axios, 2026-12-02 (reported; hearings index has no 17 Dec listing)",
-  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+  "time": "9:00 a.m. ET (~10:00 p.m. 17 Dec SGT)",
+  "event": "Commerce Secretary Lutnick before Senate Banking on export controls",
+  "status": "Confirmed",
+  "note": "Senate Banking hearings page, opened 11 Dec 2026. The committee lists an open, hybrid hearing titled “Oversight of U.S. Export Controls” on Thursday 17 Dec 2026 at 9:00 a.m., in Hart Senate Office Building 216. The witness listed is Howard Lutnick, Secretary of Commerce. The December calendar on that page has no hearing on 10 Dec. Earlier CNBC and Axios accounts, from 2 Dec, disagreed on whether a 17 Dec appearance would be public or a sworn transcribed interview. Those accounts are not the source of this listing. The hearing has not been held.",
+  "src": "Senate Banking hearings page, opened 2026-12-11 (open session listed; not yet held)",
+  "url": "https://www.banking.senate.gov/hearings"
  },
 {
   "date": "2026-12-22",
   "event": "Deadline the Korea Herald attributes to a further $7.6 billion U.S. capital call for the Encinal gas plant (reported; not approved)",
   "status": "Reported",
-  "note": "Not an approved transfer and not a plant the 8 Dec account says is under construction. The Korea Herald, published 8 Dec 2026, 16:00:00, zone not printed, says the United States asked on 15 Oct for a further $7.6 billion, with a 22 Dec deadline, and that the Korea-US Strategic Investment Committee is expected to decide later this month. A Finance Ministry official is quoted that the committee has the final decision. No U.S. capital-call document was opened. The same briefing is the What’s new item.",
-  "src": "The Korea Herald, published 2026-12-08 16:00:00 (zone not printed; reported deadline, not an approval)",
+  "note": "Not an approved transfer and not a plant this account says is under construction. The Korea Herald, reopened 11 Dec 2026, still shows published 8 Dec 2026, 16:00:00, updated 18:01:48, zone not printed. It says the United States made the request on 15 Oct, with a 22 Dec deadline, and that the Korea-US Strategic Investment Committee is expected to decide later this month. A Finance Ministry official is quoted that the committee has the final decision. No U.S. capital-call document was opened. The same briefing is the What’s new item.",
+  "src": "The Korea Herald, published 2026-12-08 16:00:00, reopened 2026-12-11 (zone not printed; reported deadline, not an approval)",
   "url": "https://www.koreaherald.com/article/10962810"
  }
 
 ],
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (4–10 Dec 2026). url stays null only when a link is not verified.
+
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (5–11 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T08:30:00-05:00",
+  "layer": "capex",
+  "headline": "Dell'Oro: worldwide data-center capex rose 95% year over year in the third quarter of 2026 (research; the 2027 line is a forecast)",
+  "detail": "A research firm’s measurement and forecast, not company guidance. Dell'Oro Group, PR Newswire, 10 Dec 2026, 08:30 ET. Worldwide data-center capital expenditures surged 95 percent year over year in the third quarter of 2026. Baron Fung, vice president of research, says spending remains concentrated on NVIDIA Blackwell Ultra, initial Vera Rubin deployments, and custom accelerators, and that agentic AI is driving additional demand for general-purpose compute, storage, and networking. The release says Dell'Oro forecasts worldwide data-center capex to maintain strong growth into 2027. It names three headwinds: power availability and regulatory hurdles, persistent memory and storage supply constraints, and greater scrutiny of investment returns and access to capital. The top four U.S. cloud providers increased data-center capex 85 percent year over year. Dell led server OEM revenue, followed by Supermicro and Lenovo, and Dell’s server average selling prices nearly tripled year over year. The release says AI model builders, “led by SpaceXSI,” are expected to accelerate infrastructure investments. That name is printed as SpaceXSI. It is not expanded here. Worldwide data-center IT load demand is projected to exceed 30 GW in 2026, with power availability increasingly limiting capex growth. That 30 GW figure is the firm’s projection. The underlying quarterly report is paid and was not opened. No company capex guide is restated from this release.",
+  "url": "https://www.prnewswire.com/news-releases/data-center-capex-surged-95-percent-in-3q-2026-as-ai-infrastructure-investments-broadened-according-to-delloro-group-302962652.html",
+  "src": "Dell'Oro Group via PR Newswire, 2026-12-10 08:30 ET. Research. The 2027 growth line and the 30 GW figure are forecasts. The paid quarterly report was not opened."
+ },
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T21:28:00Z",
+  "layer": "semis",
+  "headline": "The Verge: Huang’s prepared remarks for a closed House Intelligence hearing say Nvidia plans to keep ownership of systems it supplies to regional cloud providers (a plan, not a rule)",
+  "detail": "Prepared remarks for a closed hearing, not an enacted export-control rule and not a public transcript. The Verge, Emma Roth, 10 Dec 2026, 9:28 p.m. UTC, prints the prepared remarks and says they were for a closed-door House Intelligence Committee hearing. The Washington Post, Ian Duncan and Cat Zakrzewski, 10 Dec 2026, 2:55 p.m. EST, reports that Huang pitched lawmakers that day on supplying complete computers for artificial-intelligence data centers overseas rather than selling chips. The portion of the Post that loaded stops there. The remarks, as The Verge prints them, say: “That is why we are making a significant change in how we do business, to stop diversion and better protect our national security.” For regional cloud providers, Nvidia plans an end-to-end model under which it “will supply complete, integrated computer systems and retain ownership of them for their entire useful life.” The framework in the remarks includes periodic physical inspections, Nvidia Fleet Intelligence to verify GPU identity and location, end-user disclosure, and any required Commerce Department licenses. The remarks say Vera Rubin “is already in volume production” and that, “Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework.” That is a company plan stated to the committee. It is not a Commerce rule opened here. The 10 Dec Form 10-Q, filed the day before, said Huang “will be providing” that testimony. It did not contain these remarks. No committee transcript was posted on the pages opened here. The Verge: https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "url": "https://www.washingtonpost.com/technology/2026/12/10/lawmakers-probe-chinese-spying-secret-hearing-with-nvidia-ceo/",
+  "src": "The Washington Post, 2026-12-10 2:55 p.m. EST (lede; body after that did not load). The Verge, 2026-12-10 9:28 p.m. UTC (prepared remarks). A plan, not an enacted rule. No transcript was opened."
+ },
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T19:51:00Z",
+  "layer": "power",
+  "headline": "Bloomberg: Rowan is pausing work on the 400 MW Project Stampede data center in Temple until a Texas grid complaint is reviewed (reported; an earlier account said 300 MW)",
+  "detail": "Reported from a chief executive’s email, not a company release and not a finding that the campus is cancelled. Bloomberg Law, Naureen S. Malik, the corrected page dated 10 Dec 2026, 7:51 p.m. UTC. The headline reads “CORRECT: Rowan Pauses 400MW Texas Data Center Amid Grid Audit.” The body that loaded says Rowan is pausing work on a 400-megawatt data center project in Temple, Texas, amid a state power audit that will cause delays in connecting to the local grid, according to CEO Charley Daitch in an email. The company had begun construction on Project Stampede based on guidance from ERCOT “and has made substantial investments into the project,” Daitch is quoted as saying. The project will be paused until the Public Utility Commission of Texas reviews a complaint the company has filed. The same URL still contains “300-mw” in the path. StreetInsider, 10 Dec 2026, 12:55 p.m. EST, citing Bloomberg earlier that day, said 300 megawatts. This item uses the corrected 400-megawatt figure. A dollar figure and a separate “Project Temple” that appeared only in the StreetInsider copy were not in the corrected Bloomberg text that loaded, and they are not used. The October PUC complaint, control number 60396, was opened. It is the company’s complaint about ERCOT’s study treatment of Project Stampede. It is not the December pause. No megawatt is described as energized. StreetInsider: https://www.streetinsider.com/Corporate+News/Rowan+Digital+pauses+Texas+data+center+project+amid+power+audit/27461879.html",
+  "url": "https://news.bloomberglaw.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+  "src": "Bloomberg Law, corrected page 2026-12-10 7:51 p.m. UTC (reported CEO email; 400 MW). StreetInsider, 2026-12-10 12:55 p.m. EST, carried an earlier 300 MW account. Not a cancellation."
+ },
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T06:58:00-08:00",
+  "layer": "capex",
+  "headline": "Nscale: a managed ramp-down at the Monarch campus in Mason County, with work expected to pause while financing is unfinished (company statement; not a cancellation)",
+  "detail": "A company statement, not a cancelled campus and not a finding that an offtake was ended. TechCrunch, Tim De Chant, 10 Dec 2026, 6:58 a.m. PST, quotes the project Facebook page: “We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.” West Virginia Public Broadcasting, Chris Schulz, published 10 Dec 2026, 3:13 p.m., says Nscale announced Wednesday that work will pause on the approximately 2,250-acre site until financing can be secured. It quotes a spokesperson that construction “will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027,” and that “full financing for Monarch is not yet secured, and current market conditions are causing it to take more time.” The statement, as that page prints it, says work will pause in stages, there will not be an immediate sitewide stop, a holiday shutdown had already been planned, and critical crews remain active for safety and compliance. WV MetroNews, Jeff Jenkins, 9 Dec 2026, 5:00 p.m., zone not printed, carried the same statement that evening. TechCrunch’s headline says the data center is “on hold,” and its first sentence says Nscale is “putting its 8-gigawatt data center in West Virginia on ice.” That 8-gigawatt sentence is TechCrunch’s. West Virginia Public Broadcasting, describing a 12 Nov 2026 SEC filing that was not opened here, says the filing plans “an initial 2 GWs of gross power capacity (1.37 GWs of IT load power capacity) expected to be online by the first half of 2028, with expansion to approximately 8 GWs of gross capacity planned for 2031.” Those are the filing’s plan figures as the broadcaster states them, not a description of capacity that is operating and not a statement that an 8 GW campus has been cancelled. The same page says it was reported in August that Anthropic agreed to spend $45 billion over six years for computing capacity at the campus. TechCrunch says Anthropic “has said it would spend up to $45 billion.” Neither page says that agreement has been cancelled. The prospectus language the broadcaster quotes, that binding financing commitments were not in hand as of 12 Nov, is that filing’s risk language. It is not a new Anthropic notice. No election result is used. WV Public: https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/ MetroNews: https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+  "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+  "src": "Nscale statement, as carried by TechCrunch 2026-12-10 6:58 a.m. PST and West Virginia Public Broadcasting 2026-12-10 3:13 p.m.; WV MetroNews 2026-12-09 5:00 p.m. (zone not printed). Temporary pause while financing is unfinished. The 12 Nov filing was not opened. Not a cancellation."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "semis",
+  "headline": "CNBC: Nvidia closed at $125.57, four cents above the price just before Huang’s return, after a slide of more than 5% (market print)",
+  "detail": "A market print, not a new filing. CNBC, Kif Leswing and Ari Levy, published 10 Dec 2026, 1:45 p.m. EST. The page says it was updated, and the update clock is relative (“3 Hours Ago”), so it is not used as a publication time. CNBC says the shares slid more than 5% on Thursday afternoon to a low of $124.50, and closed at $125.57, four cents above where they were trading right before the board brought Jensen Huang back on 23 Nov. It says the shares are down about 45% in the fourth quarter and that Nvidia has lost over $2.7 trillion in value since a record in early October. The Motley Fool, Will Healy, 10 Dec 2026, 4:55 p.m. EST, prints the same close, $125.57, down $7.25, or 5.46%, as of 4:00 p.m. ET, with a day’s range of $125.08 to $132.89. That range does not include CNBC’s $124.50 low, so $124.50 is kept as CNBC’s figure and is not treated as the Fool’s low. The close the two pages share is $125.57. The Fool page was read from the search extract, not opened in full. No after-hours price is used.",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+  "src": "CNBC, published 2026-12-10 1:45 p.m. EST, later updated (update clock relative, not used). The Motley Fool, 2026-12-10 4:55 p.m. EST, prints the same $125.57 close; its day’s range was not reconciled with CNBC’s $124.50 low. Market print."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "capex",
+  "headline": "CoreWeave: intent to operate a 192.5 MW campus on the former Florida Steel site in Indiantown, known in filings as Project Growler (company plan; not approved)",
+  "detail": "A company plan, not an approval and not capacity that is operating. CoreWeave, published 10 Dec 2026, dateline Livingston, N.J., no clock: it announced its intent to establish an artificial-intelligence data-center campus in Indiantown, Florida, designed to deliver 192.5 megawatts of compute capacity, on the former Florida Steel mill property. Fontainebleau Digital and Warfield 18 LLC, the property owner, would be development partners on the 146-acre project. CoreWeave would be the future operator. The release says the proposal is known in Indiantown filings as Project Growler and “remains subject to required approvals, utility reviews and agreements.” The property is part of a federally designated Superfund site. The company says the EPA has designated it “Ready for Anticipated Use,” subject to environmental controls, while groundwater remediation and monitoring continue. Redevelopment would follow soil, stormwater and dewatering plans required by the EPA and the Florida Department of Environmental Protection. The release says the campus is expected to support about 1,200 building-trades workers at peak construction, and could support hundreds of longer-term roles, with the number and timing dependent on the final design. Florida Power & Light would serve the campus, subject to utility reviews and agreements. No construction date and no capital cost are in the release. No election result is used, and the plan is not treated as delayed or cancelled because of one. No megawatt is described as energized.",
+  "url": "https://www.coreweave.com/news/coreweave-joins-fontainebleau-digital-and-warfield-18-on-planned-development-in-indiantown-florida",
+  "src": "CoreWeave, published 2026-12-10 (no clock). Company plan. Subject to approvals. Not operating."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "net",
+  "headline": "Ciena: fiscal Q4 revenue $1,797.6 million, up 33%; fiscal 2026 revenue $6,466.5 million; FY27 revenue guide $8.60 billion plus or minus $200 million; buyback up to $5 billion (company)",
+  "detail": "Reported results, then the company’s outlook. Ciena’s release dated 10 Dec 2026 does not print a clock. The summary says fiscal fourth-quarter revenue was $1.80 billion, up 33% year over year, and fiscal 2026 revenue was $6.47 billion, up 36% year over year. The GAAP table, in millions, prints fourth-quarter revenue of $1,797.6 against $1,352.0 a year earlier, a change of 33.0%, and full-year revenue of $6,466.5 against $4,769.5, a change of 35.6%. The outlook is revenue of $8.60 billion plus or minus $200 million for fiscal 2027, which the summary calls a 33% increase at the midpoint, and $1.85 billion plus or minus $50 million for the first quarter of fiscal 2027. The board authorized a new program to repurchase up to $5.0 billion of common stock. The program may be modified, suspended or discontinued at any time. It is an authorization, not stock that this release says has been bought under it. A note says fourth-quarter and full-year gross margins were reduced by about 3.4 points and 1 point, primarily because of a larger than anticipated non-cash excess and obsolete inventory charge, mainly in Routing and Switching and the legacy 6500 portfolios. The narrative does not print a dollar amount for that charge. A figure of $128 million was not in the release and is not used. The cash-flow statement, in thousands, for the year ended 31 Oct 2026, prints a provision for inventory excess and obsolescence of 187,252. That is $187.252 million for the year. The line is not labeled as the quarter’s charge. The results are no longer in Coming up.",
+  "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
+  "src": "Ciena IR release, 10 Dec 2026 (no clock). Results and company guidance. The $128 million figure was not in the release."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "semis",
+  "headline": "TSMC: November 2026 revenue about NT$561.91 billion, down 4.3% from October and up 63.5% from a year earlier (company)",
+  "detail": "Company monthly revenue, not a quarterly earnings release and not a capex guide. TSMC, Hsinchu, 10 Dec 2026, release issued 2026/12/10, no clock on the page: consolidated net revenue for November 2026 was approximately NT$561.91 billion, a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025. Revenue for January through November 2026 totaled NT$5,047.52 billion, an increase of 45.3 percent from the same period in 2025. The investor-relations calendar had listed the release for 10 Dec at 13:30 Taipei. That clock is the calendar’s. It is not printed on this release, so it is not used as a publication time. The monthly figure is no longer in Coming up.",
+  "url": "https://pr.tsmc.com/english/news/3361",
+  "src": "TSMC, issued 2026/12/10 (no clock on the release). Company monthly revenue."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "capex",
+  "headline": "MyRGV: Starbase commissioners approved a SpaceX city tax abatement 2-0, with at least $5 billion of investment and $556 million of payments through 2051 (reported vote)",
+  "detail": "A city-commission vote as reported, not a Cameron County abatement and not a plant that is operating. MyRGV, Nadia Tamez-Robledo, 10 Dec 2026, no clock. City commissioners on Wednesday approved two deals that grant SpaceX a 10-year tax abatement on a data center. Mayor Bobby Peden and Commissioner Haley Ruvalcaba approved the measures in 2-0 votes. The paper says SpaceX will invest at least $5 billion and create 100 full-time jobs in the city by 2030, and will pay the city $556 million in 26 payments through 2051. It says SpaceX will give the city $15 million on signing, that payments will increase by 3% each year, and that the final payment will be $29.6 million in 2051. Commissioners also passed a resolution of their intention to eliminate municipal taxes next year. The paper says tax rates of other government entities, including the county, will not be affected. It says Cameron County commissioners last month voted 3-2 against scheduling a public hearing on a county abatement for the 444-acre property. That county vote is background. It is not this city vote. The paper says SpaceX has said the project will involve $24 billion in initial investments. That $24 billion is attributed to SpaceX, not calculated here. No megawatt is in the article, and none is treated as energized.",
+  "url": "https://myrgv.com/local-news/2026/12/10/starbase-approves-tax-abatement-deal-for-spacex-data-center/",
+  "src": "MyRGV, 2026-12-10 (no clock). Reported 2-0 city vote on Wednesday 9 Dec. Not a county abatement and not operating capacity."
+ },
+{
+  "date": "2026-12-09",
+  "published_clock": "2026-12-09T23:53:00",
+  "layer": "capex",
+  "headline": "Herald Review and Tucson Sentinel: Cochise County planning commissioners approved a SpaceX land-use permit 7-2 (reported; not a supervisors’ final approval)",
+  "detail": "A planning-commission vote as reported, not a Board of Supervisors approval and not a campus that is under construction. The Herald Review, Matt Hickman, 9 Dec 2026, no clock: the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed campus near the Apache Generating Station, after an almost 10-hour meeting. The readable portion says the approval adds net-zero water use and prohibits evaporative spray cooling and misting. A later block on that page was garbled and was not used. Tucson Sentinel, Paul Ingram, posted 9 Dec 2026, 11:53 p.m., zone not printed, says the zoning commission approved the proposed data center and describes “the 6-gigawatt facility.” That 6-gigawatt figure is the paper’s. The same article says Arizona Attorney General Kris Mayes’s letter asked how the company would source up to 6 gigawatts. It says commissioners John Benedict and Christine Zoumis were the no votes in the account of who opposed a continuance, and that the approval vote was 7-2. It says a motion to continue failed 3-6, and a motion for additional conditions also failed 3-6. The story ends with people preparing for a further fight, “including an appeal.” It does not say an appeal was filed, and it does not say the Board of Supervisors has approved the project. A county minutes page was not opened. No megawatt is described as energized. Herald Review: https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
+  "url": "https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote/",
+  "src": "Herald Review, 2026-12-09 (no clock); Tucson Sentinel, posted 2026-12-09 11:53 p.m. (zone not printed). Reported planning-commission vote. Not a Board of Supervisors approval. County minutes were not opened."
+ },
+{
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T16:41:29-05:00",
+  "layer": "semis",
+  "headline": "NVIDIA: the delayed Q3 FY27 10-Q discloses SEC, Justice and Commerce inquiries, a Megaspeed grand-jury subpoena, and a review of Taiwan deliveries to one customer (company filing)",
+  "detail": "The quarterly report, filed after the 4 Dec Form 12b-25. That late notice is outside this window and is not restated. NVIDIA Corporation, Form 10-Q for the quarter ended 25 Oct 2026. The EDGAR index says filing date 2026-12-09 and acceptance 2026-12-09 16:41:29, and it does not label the zone. CNBC’s story on the filing is timestamped 4:42 p.m. EST, so this feed reads the acceptance as 4:41 p.m. Eastern. In the contingencies note the company says that in December 2025 the U.S. Attorney’s Office for the Northern District of California served NVIDIA with a grand jury subpoena seeking information concerning Megaspeed and related entities and individuals, that NVIDIA has produced documents and is continuing to respond, including to follow-up requests. It says government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions, and actions, internal controls, the board’s decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or public disclosures. A separate paragraph says: “We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties.” The filing does not name that customer, a product, a unit count, or a fine. The same filing says supply and capacity commitments were $390 billion as of 25 Oct 2026. That figure is a commitment total in the filing. It is not a new capex guide.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+  "src": "NVIDIA Form 10-Q, quarter ended 2026-10-25. EDGAR index acceptance 2026-12-09 16:41:29 (zone not labeled; read as Eastern because CNBC timestamps the filing story 4:42 p.m. EST). Company filing."
+ },
 {
   "date": "2026-12-09",
   "published_at": "2026-12-09T16:17:56-05:00",
@@ -475,68 +521,7 @@ whatsNewThisWeek: [
   "detail": "Reported remarks, not a Danantara release and not a project this account says is under construction. DealStreetAsia, Marsya Nabila, 5 December 2026, no clock printed: Indonesia’s sovereign wealth fund Danantara has signed a memorandum of understanding with a consortium of investors planning to invest $16.5 billion in data centre infrastructure in Batam, according to chief executive Rosan Roeslani. He spoke to reporters on the sidelines of the New Asia Forum in Bali on Friday. The quotation is: “They are investing $16.5 billion in Batam, and we have already signed an MoU with them.” He said the consortium would fund the investment, with no capital contribution from Danantara, and that the investors would develop the facilities. The article does not name the consortium members in that account. A later passage says Firmus Technologies is also developing a 360 MW campus in Batam. That passage is not stated as this MoU, so its megawatts and offtake figures are not used as terms of the $16.5 billion. Pahala Mansury’s figure of about $194 billion is a forum pipeline of MoUs and letters of interest, not this data-centre investment. No Danantara release was opened.",
   "url": "https://www.dealstreetasia.com/stories/blackstone-data-centre-investment-batam-503149",
   "src": "DealStreetAsia, 2026-12-05 (no clock; reported remarks, not a Danantara release)"
- },
-{
-  "date": "2026-12-04",
-  "layer": "capex",
-  "headline": "AirTrunk: plans about US$20 billion of new Japan campuses, around 900 MW of IT capacity (company plan; not operating)",
-  "detail": "A company plan, not capacity that is operating. AirTrunk, posted 4 Dec 2026, no clock: plans to invest ~US$20 billion (~JP¥3 trillion) in new developments in Japan that together add around 900 MW of IT capacity. Osaka is ~US$4 billion (~JP¥600 billion) and more than 130 MW. Greater Tokyo is ~US$10 billion (~JP¥1.5 trillion) and 360 MW or more. Those two campuses are in planning, with initial capacity expected from 2029. A regional cluster with a local partner in a GX Strategic Region has a first phase of 400 MW and ~US$6 billion (~JP¥900 billion); the company says locations and partnerships will be announced later. Including these developments, the Japan platform is planned at more than seven campuses and more than 1.4 GW of IT capacity, and the new developments take stated Japan investment to more than US$29 billion as part of a ~US$30 billion roadmap. The tildes are the company’s. No campus in this release is described as energized.",
-  "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
-  "src": "AirTrunk, posted 2026-12-04 (no clock). Company plan, not operating capacity."
- },
-{
-  "date": "2026-12-04",
-  "published_at": "2026-12-04T21:45:13.000Z",
-  "layer": "semis",
-  "headline": "NVIDIA: Form 12b-25 says the Q3 FY27 10-Q is late; material weaknesses in financial-reporting controls, and a review of certain controlled-product shipments in Taiwan (company filing)",
-  "detail": "Company filing, not a completed 10-Q. NVIDIA Corporation, Form 12b-25, Notification of Late Filing, signed 4 Dec 2026 by Colette M. Kress, executive vice president and chief financial officer. SEC acceptance time 2026-12-04T21:45:13.000Z. The form says NVIDIA is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended 25 Oct 2026 by the prescribed due date without unreasonable effort or expense. Part II (b) is checked: the 10-Q will be filed on or before the fifth calendar day following the prescribed due date. The company’s recent EDGAR submissions list, opened for this check, shows this NT 10-Q and a Form 4 on 4 Dec 2026. It does not show a Form 8-K that day. The narrative says that on 8 Nov 2026, following media reports, the board commenced an independent investigation of president and chief executive Jen-Hsun Huang’s relationship with a former executive of Megaspeed International Pte. Ltd. and whether that relationship resulted in any violation of U.S. law or NVIDIA’s policies, including its Code of Conduct and Conflict of Interest Policy. The independent members of the board retained outside counsel. The investigation is ongoing. It also includes matters related to violations of NVIDIA’s policies by Mr. Huang related to relationships with NVIDIA employees, and by Ajay K. Puri, former executive vice president, worldwide field operations, related to a relationship with a former sales leader at Super Micro Computer, Inc. The investigation is also reviewing whether there have been violations of export control rules. In connection with those matters, NVIDIA identified material weaknesses in its internal control over financial reporting. The form says NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top, and that senior management failed to report relationships the code and the conflict-of-interest policy require them to self-report. It says the company did not design and maintain effective controls so that information about certain relationships reaches the personnel responsible for financial reporting, including senior financial and accounting executives and the Disclosure Committee, in time for them to evaluate accounting and disclosure implications, including whether related-party disclosures may be required. It also says controls over the evaluation and escalation of Speak Up Hotline reports were not effective: outcomes of prior reports involving the former executive officer were not escalated, and the policy did not specify when such matters must be escalated. The form says these material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements, and that they could result in a material misstatement of annual or interim statements that would not be prevented or detected on a timely basis. Following discussions with the audit committee, NVIDIA determined on 3 Dec 2026 that management’s conclusion on the effectiveness of internal control over financial reporting as of 25 Jan 2026, in Item 9A of the fiscal-2026 Form 10-K, should no longer be relied upon; that PricewaterhouseCoopers LLP’s report in that 10-K, insofar as it relates to the effectiveness of that control as of 25 Jan 2026, should no longer be relied upon; and that management’s conclusions on disclosure controls and procedures in that 10-K and in the Form 10-Qs for the quarters ended 26 Apr 2026 and 26 Jul 2026 should no longer be relied upon. NVIDIA says it has discussed these matters with PricewaterhouseCoopers LLP. Under Additional Reviews, the form says NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. It does not name a product, a unit count, a dollar value, or a finding that a shipment violated a rule. It also says NVIDIA is re-evaluating and reviewing its disclosures following recent hearings before U.S. congressional committees. Part IV answers yes to an anticipated significant change in results of operations from the year-ago quarter, and points to Exhibits 99.1, 99.2 and 99.3 of the Form 8-K furnished on 17 Nov 2026. Those exhibits were not reopened for this check, and their figures are not restated here. CNBC, Tobias Burns, published Sat 5 Dec 2026, 3:57 p.m. EST, updated 4:18 p.m. EST, says investors went into the weekend unsettled by the failure to file the 10-Q on time Friday. That article is investor and analyst comment. It is not the source of the control language or the Taiwan sentence. Nikkei Asia and AFP were not opened.",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-  "src": "NVIDIA Form 12b-25, signed 2026-12-04; SEC acceptance 2026-12-04T21:45:13.000Z. CNBC, 2026-12-05 3:57 p.m. EST, is investor reaction only. Nikkei Asia and AFP were not opened."
- },
-{
-  "date": "2026-12-04",
-  "published_clock": "2026-12-04T03:33:00",
-  "layer": "capex",
-  "headline": "Reuters: new US chip-licence rules prompt banks to scrutinise Asia AI data-centre loans, including an up-to-$3.1 billion Zankore facility (reported)",
-  "detail": "Reported, from people with knowledge of the matter, not a bank or borrower release. Reuters, Kane Wu, Yantoultra Ngui and Clare Jim, dateline Hong Kong, 4 Dec 2026, as carried by U.S. News, which prints 3:33 a.m. and does not label the zone. A Reuters image identifier on that page reads 2026-12-04T083301Z. The English reuters.com page was not opened. The rules, effective 19 Nov, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil. In some cases, firms in Asia that provide large amounts of computing power remotely to companies headquartered in China must also obtain licences. Four sources told Reuters that neocloud firms are scrambling to secure licences and that the operators of data centres that host them are seeking clarity. Reuters says the rules have prompted questions from lenders to Indonesian neocloud platform Zankore, which signed an up to $3.1 billion senior term loan facility in September to fund Nvidia-powered GPU and cloud-computing infrastructure. Lenders including Citigroup, ING, Natixis and United Overseas Bank are asking whether the chips can be legally shipped to and used in Indonesia, including for the remote provision of computing power, two of the people said, and are weighing the possibility that U.S. licences are delayed, denied or withdrawn. Reuters says loan syndication has stalled and that Zankore, which it describes as jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, has yet to draw on the facility. It says Zankore, Nvidia, ING and Indosat did not respond, and that representatives for Citi, UOB, Natixis and Nokia declined to comment. Two people said lenders are also questioning whether PaleBlueDot needs a U.S. licence for a South Korean site intended to serve Xiaohongshu. The about $600 million figure is a September Bloomberg report, as Reuters cites it, not a new PaleBlueDot disclosure. PaleBlueDot and Xiaohongshu did not respond, and Brookfield declined to comment, Reuters says. Manoj Purush, managing partner of Reed Smith’s Singapore office, told Reuters that lenders may require borrowers to show they have a U.S. licence before drawing funds to buy chips. Two of the people said lenders may lean toward cancelling a signed but undrawn facility if a neocloud borrower does not secure a licence. Reuters says the additional diligence does not mean lenders are retreating from Asian data-centre financing. It says Nvidia has offered financial guarantees, residual-value support and compute-rental commitments to help some AI labs and cloud and neocloud customers finance data centres and chip purchases. A Natixis report, as Reuters cites it, puts syndicated loans for Southeast Asian data centres at $48 billion since 2023, of which $3.6 billion is the exposure of Chinese and Southeast Asian banks to projects with Chinese owners and tenants. Dealogic, as Reuters cites it, shows borrowers in Asia Pacific raised $36.9 billion for data centres from the start of the year to 2 Dec, the highest annual total since 2021 and up 45% from 2025. Those totals are the cited datasets, not a count of cancelled loans.",
-  "url": "https://money.usnews.com/investing/news/articles/2026-12-04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing",
-  "src": "Reuters, dateline Hong Kong, 2026-12-04, as carried by U.S. News (3:33 a.m., zone not printed; Reuters image id 2026-12-04T083301Z). People familiar with the matter. The English reuters.com page was not opened."
- },
-{
-  "date": "2026-12-04",
-  "published_clock": "2026-12-04T10:48:00",
-  "layer": "capex",
-  "headline": "Digitimes and DCD: AWS says a data-center site can be ready in about 12 months, down from about 30 (keynote remarks, reported)",
-  "detail": "Keynote remarks as reported, not an AWS press release. Digitimes, Sherri Wang, Taipei, 4 Dec 2026, 10:48, zone not printed on the timestamp. The sentence that loaded says AWS “has shortened the time needed to prepare a data center site to about 12 months after signing a lease through modular construction and factory-based assembly.” The rest of the Digitimes article did not load. Data Center Dynamics, Georgia Butler, 4 Dec 2026, no clock: AWS claims to have reduced the time to build and get data center capacity online from 30 months to 12 months, and to have squeezed out a further 750 MW a year from existing data centers and servers. DCD attributes the account to Matt Wood, chief AI and technology officer, in the re:Invent technical-innovations keynote. Wood said about 50 percent of electrical and mechanical work now happens in factories while the buildings are built, and that rooms come online like software point releases. DCD says AWS claims that in any given week in 2026 it brought online 20 data center rooms, with tens of thousands of AI accelerators, tens of thousands of servers, and hundreds of thousands of optical components. Wood said a 15 percent reduction in EC2 instance-placement fragmentation means more efficient use of capacity without building more servers. Prasad Kalyanaraman, VP of infrastructure services, told DCD the footprint at the end of 2026 will be double the end of 2024. Those are company claims as the two outlets report them. This feed did not open an AWS page that prints the 12-month line or the 750 MW line. The 3 Dec transcript item is the Trainium4 and network passage. It does not include this timeline. DCD: https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
-  "url": "https://www.digitimes.com/news/a20261204VL217/aws-data-center-capacity-revenue.html",
-  "src": "Digitimes, 2026-12-04 10:48 (zone not printed; Taipei byline); Data Center Dynamics, 2026-12-04 (no clock). Keynote remarks, reported, not an AWS release"
- },
-{
-  "date": "2026-12-04",
-  "published_clock": "2026-12-04T05:58:00",
-  "layer": "capex",
-  "headline": "Reuters, citing the FT: TeraWulf looks to raise about $5 billion in bonds for Hawesville (reported; Reuters could not verify)",
-  "detail": "Reported, not a TeraWulf filing. The English reuters.com page returned 401 on a direct open. Boursorama’s page carrying Reuters, 4 Dec 2026, 05:58, zone not printed, is a machine translation, which Reuters says is not guaranteed. It matches the English excerpt retrieved in search. TeraWulf plans to raise about $5 billion through a bond sale to finance data-center projects in Kentucky, the Financial Times reported on Thursday. The high-yield sale is expected to start within days and is structured around Anthropic, which has a data-center lease commitment with TeraWulf, obtaining an investment-grade rating in the near term. Alongside about $1 billion of equity from TeraWulf, the debt would fund three data-center buildings and related power infrastructure on a 250-acre site in Hawesville, Kentucky, the FT said. Reuters could not verify the report. TeraWulf did not immediately respond to a request for comment. The same copy says TeraWulf signed a 20-year lease with Anthropic in July for an AI campus at Hawesville. That July lease is background in the wire. It is not a new contract dated this week, and this copy does not restate a megawatt total or a dollar value for the lease. The English wire’s dateline in the search excerpt was 3 Dec. The Financial Times page was not opened. A later sentence in the translation, about investor enthusiasm in the third quarter, was not used.",
-  "url": "https://www.boursorama.com/bourse/actualites/la-societe-terawulf-specialisee-dans-les-centres-de-donnees-pour-l-ia-envisage-de-lever-5-milliards-de-dollars-via-une-emission-obligataire-selon-le-financial-times-855dfbb94973b7265f584152f724b53e",
-  "src": "Reuters via Boursorama, 2026-12-04 05:58 (zone not printed; machine translation). Reuters says it could not verify the FT report. The English reuters.com page returned 401."
- },
-{
-  "date": "2026-12-04",
-  "layer": "power",
-  "headline": "Solarvest: Amazon Data Services Malaysia is the offtaker on a 20-year, 114 MWac solar-and-storage PPA in Negeri Sembilan (company filing; not yet effective)",
-  "detail": "Company filing, not operating power and not a data-center megawatt figure. Solarvest’s Bursa announcement dated 2 Dec 2026: its indirect 51%-owned company, Vesfiel Angelim, signed a 20-year power purchase agreement that day with an unnamed U.S.-headquartered technology company. Vesfiel will design, construct, own, operate and maintain a 114 MWac solar facility and a battery energy storage system in Negeri Sembilan under Malaysia’s Corporate Renewable Energy Supply Scheme, and sell the energy and the environmental attributes. Brookfield CTF Vesfiel Holdings holds the other 49%. The 20-year term starts at the commercial operation date, expected by the end of 2029. The offtaker may extend it twice, for five years each. The agreement becomes effective only after the grid, dispatch, supply and backfeed agreements, a submitted CRESS application, and an unconditional verification letter from the Single Buyer. No dollar value and no battery megawatt-hour figure are in the filing. The reply dated 4 Dec 2026, to a Bursa query dated 3 Dec, names the offtaker as Amazon Data Services Malaysia Sdn. Bhd. It says the project value is not finalised because the engineering, procurement, construction and commissioning contract has not been awarded, that the CRESS application has been submitted, and that the other conditions are not announced as fulfilled. The project cost is to be funded mostly with debt at Vesfiel. Solarvest’s equity share would come from internal funds and debt. Data Center Dynamics, 4 Dec 2026, no clock, reports the same 114 MWac, 20-year term and end-2029 start. A later sentence on that page says the value and exact capacity have not been disclosed. The 114 MWac used here is the 2 Dec filing’s. DCD’s separate claims about an Amazon campus and a land purchase were not in the filings and are not used. The 2 Dec filing: https://www.klsescreener.com/v2/announcements/view/11714678 DCD: https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
-  "url": "https://www.klsescreener.com/v2/announcements/view/11715400",
-  "src": "Solarvest Bursa reply, dated 2026-12-04 (no clock); Solarvest Bursa announcement, dated 2026-12-02. Data Center Dynamics, 2026-12-04 (no clock). Not yet effective"
- },
-{
-  "date": "2026-12-04",
-  "published_at": "2026-12-04T08:32:53.558Z",
-  "layer": "capex",
-  "headline": "Zawya: Centix says a framework JV covers the first 50 MW of a planned 200 MW Al Ain campus, indicative value about $6.8 billion over 20 years (company statement; not a contract value)",
-  "detail": "A company statement as reported, not contracted revenue and not capacity that is operating. Zawya Projects, article:published_time 2026-12-04T08:32:53.558Z. The visible article does not print a clock in the body. It says Centix Global AI announced on Friday that it signed a joint-venture framework with an undisclosed partner for the first 50 MW of a planned 200 MW sovereign AI campus at Al Ain International Airport in Abu Dhabi. The development is named Project Falcon. Zawya says the company statement puts the indicative value at approximately $6.8 billion over 20 years, covering development, construction, managed operations and IT infrastructure, and that Centix clarified the figure does not represent a contracted amount or a forecast of returns. Three stages of about 15 MW, 15 MW and 20 MW would deliver a combined computing load of around 40 MW. First power is targeted for mid-2027. The first capacity is scheduled to become operational in 2028. The campus is described as designed to Tier III, and a separate sovereign enclave of about 20 MW as designed to Tier IV. Centix plans the campus substation with TAQA. Each phase is to be confirmed with TAQA before construction. The company did not disclose construction cost or financing. Zawya says specifications and timelines remain design targets. A Centix release URL was not opened. The $6.8 billion figure is not treated as a contract value. No megawatt is described as energized.",
-  "url": "https://www.zawya.com/en/projects/uaes-centix-signs-jv-framework-for-50mw-sovereign-ai-project-in-al-ain-2784079",
-  "src": "Zawya Projects, published 2026-12-04T08:32:53.558Z, quoting a Centix statement (the statement URL was not opened). Indicative value, not contracted revenue. Not operating."
- },
+ }
 ],
 };
 // ===== Product catalog: Level -1 layer → -2 family → -3 product (qualitative; no invented $ figures) =====
