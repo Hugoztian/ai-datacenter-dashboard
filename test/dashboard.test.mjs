@@ -37,13 +37,13 @@ test("shared feeds keep the master-dashboard export shape", () => {
       assert.ok(["date", "headline", "detail", "url", "layer", "src", "published_at", "published_clock"].includes(key), key);
     }
   }
-  assert.equal(window.AIDC.updated_sgt, "11 Dec 2026, 8:34 AM SGT");
-  assert.equal(window.AIDC.whatsNewWeekOf, "2026-12-05");
-  assert.equal(window.AIDC.whatsNewUpdated, "11 Dec 2026, 8:34 AM SGT");
-  assert.equal(window.AIDC.updated, "2026-12-11");
+  assert.equal(window.AIDC.updated_sgt, "12 Dec 2026, 8:30 AM SGT");
+  assert.equal(window.AIDC.whatsNewWeekOf, "2026-12-06");
+  assert.equal(window.AIDC.whatsNewUpdated, "12 Dec 2026, 8:30 AM SGT");
+  assert.equal(window.AIDC.updated, "2026-12-12");
   const items = window.AIDC.whatsNewThisWeek;
-  assert.equal(items.length, 43);
-  assert.ok(items.every((item) => item.date >= "2026-12-05" && item.date <= "2026-12-11"));
+  assert.equal(items.length, 49);
+  assert.ok(items.every((item) => item.date >= "2026-12-06" && item.date <= "2026-12-12"));
   assert.equal(items.some((item) => item.date === "2026-12-04"), false);
   assert.equal(items.some((item) => item.date === "2026-12-03"), false);
   assert.equal(items.some((item) => item.date === "2026-12-01"), false);
@@ -186,14 +186,7 @@ test("shared feeds keep the master-dashboard export shape", () => {
   ]) {
     assert.equal(items.find((item) => item.headline.startsWith(prefix)), undefined, prefix);
   }
-  const danantara = items.find((item) => item.headline.startsWith("DealStreetAsia:"));
-  assert.equal(danantara.date, "2026-12-05");
-  assert.equal(danantara.published_at, undefined);
-  assert.match(danantara.detail, /\$16\.5 billion/);
-  assert.match(danantara.detail, /no capital contribution from Danantara/);
-  assert.match(danantara.detail, /does not name the consortium/);
-  assert.match(danantara.detail, /not stated as this MoU/);
-  assert.match(danantara.detail, /not this data-centre investment/);
+  assert.equal(items.find((item) => item.headline.startsWith("DealStreetAsia:")), undefined);
   assert.equal(items.find((item) => item.headline.startsWith("Digitimes and DCD:")), undefined);
   assert.equal(items.find((item) => item.headline.startsWith("Reuters, citing the FT:")), undefined);
   assert.equal(items.find((item) => item.headline.startsWith("Solarvest:")), undefined);
@@ -215,11 +208,8 @@ test("shared feeds keep the master-dashboard export shape", () => {
   assert.equal(items.filter((item) => item.headline.startsWith("Vistra, Diamondback and Helix:")).length, 0);
   assert.equal(items.filter((item) => item.headline.startsWith("Seoul Economic Daily:")).length, 0);
   assert.equal(items.find((item) => item.headline.startsWith("NVIDIA: Form 12b-25")), undefined);
-  const mega = items.find((item) => item.headline.startsWith("CNBC: House transcript"));
-  assert.equal(mega.date, "2026-12-05");
-  assert.equal(mega.published_at, "2026-12-05T08:50:00-05:00");
-  assert.match(mega.detail, /no evidence/);
-  assert.match(mega.detail, /transcript this feed opened/);
+  assert.equal(items.find((item) => item.headline.startsWith("CNBC: House transcript")), undefined);
+  assert.equal(items.some((item) => item.date === "2026-12-05"), false);
   assert.equal(items.find((item) => item.headline.startsWith("Reuters: new US chip-licence")), undefined);
   const calc = items.find((item) => item.headline.startsWith("Calcalist:"));
   assert.equal(calc.date, "2026-12-06");
@@ -233,7 +223,7 @@ test("shared feeds keep the master-dashboard export shape", () => {
 test("rolling seven SGT dates, newest first, no date-only 48h badge", () => {
   const { AIDC } = loadData();
   const shown = logic.selectWhatsNew(AIDC.whatsNewThisWeek, WINDOW);
-  assert.equal(shown.length, 12);
+  assert.equal(shown.length, 10);
   assert.equal(shown.some((item) => item.date === "2026-11-28"), false);
   assert.equal(shown.some((item) => item.date === "2026-11-26"), false);
   assert.ok(shown.every((item) => logic.inRolling7(item.date, WINDOW)));
@@ -245,9 +235,9 @@ test("rolling seven SGT dates, newest first, no date-only 48h badge", () => {
   assert.equal(logic.isFresh({ date: "2026-11-06", published_clock: "2026-11-06T05:30:00" }, NOW), true);
   assert.equal(logic.isFresh({ date: "2026-11-04", published_at: "2026-11-04T14:41:00-06:00" }, NOW), false);
   const fresh = shown.filter((item) => logic.isFresh(item, WINDOW));
-  assert.equal(fresh.length, 2);
+  assert.equal(fresh.length, 1);
   assert.ok(fresh.some((item) => item.headline.startsWith("Calcalist:")));
-  assert.ok(fresh.some((item) => item.headline.startsWith("CNBC: House transcript")));
+  assert.equal(fresh.some((item) => item.headline.startsWith("CNBC: House transcript")), false);
   assert.equal(fresh.some((item) => item.headline.startsWith("NVIDIA: Form 12b-25")), false);
   assert.equal(fresh.some((item) => item.headline.startsWith("Reuters: new US chip-licence")), false);
   assert.equal(fresh.some((item) => item.headline.startsWith("Hut 8:")), false);
@@ -333,16 +323,16 @@ test("rolling seven SGT dates, newest first, no date-only 48h badge", () => {
 });
 
 
-test("5–11 Dec window keeps verified in-range items and badges only real clocks", () => {
+test("6–12 Dec window keeps verified in-range items and badges only real clocks", () => {
   const { AIDC } = loadData();
   const now = Date.parse("2026-12-09T00:33:00Z");
   const items = AIDC.whatsNewThisWeek;
-  assert.equal(AIDC.whatsNewWeekOf, "2026-12-05");
-  assert.equal(items.length, 43);
-  assert.ok(items.every((item) => item.date >= "2026-12-05" && item.date <= "2026-12-11"));
-  assert.equal(items.some((item) => item.date < "2026-12-05"), false);
+  assert.equal(AIDC.whatsNewWeekOf, "2026-12-06");
+  assert.equal(items.length, 49);
+  assert.ok(items.every((item) => item.date >= "2026-12-06" && item.date <= "2026-12-12"));
+  assert.equal(items.some((item) => item.date < "2026-12-06"), false);
   const shown = logic.selectWhatsNew(items, now);
-  assert.equal(shown.length, 34);
+  assert.equal(shown.length, 35);
   assert.equal(logic.inRolling7("2026-12-02", now), false);
   assert.equal(logic.inRolling7("2026-12-03", now), true);
   assert.equal(logic.inRolling7("2026-12-09", now), true);
@@ -461,7 +451,7 @@ test("ballot and Texas items do not assert the removed claims", () => {
   assert.equal(coming.some((event) => event.includes("NVIDIA") && /earnings/i.test(event)), false);
   assert.equal(coming.some((event) => event.includes("Treasury")), false);
   assert.equal(coming.some((event) => event.includes("town hall")), false);
-  assert.equal(AIDC.comingUp.length, 5);
+  assert.equal(AIDC.comingUp.length, 7);
   for (let i = 1; i < AIDC.comingUp.length; i++) assert.ok(AIDC.comingUp[i - 1].date <= AIDC.comingUp[i].date);
   assert.equal(coming.some((event) => event.includes("HPE Discover")), false);
   assert.equal(coming.some((event) => event.includes("HPE") && event.includes("earnings")), false);
@@ -550,6 +540,78 @@ test("eight campuses, Abilene cluster, no cross-basis sizing, null is not zero",
   assert.match(s7.caveats.join(" "), /Prepare EIS/);
   assert.match(s7.caveats.join(" "), /not approval|Not an approval|not an approval/i);
   assert.equal(raw.sources["risk-uae"].access_caveat.includes("401") || raw.follow_up_recheck.uae.includes("401"), true);
+});
+
+test("12 Dec refresh keeps sourced additions and drops the 5 Dec rows", () => {
+  const { AIDC } = loadData();
+  const items = AIDC.whatsNewThisWeek;
+  assert.equal(items.some((item) => item.date < "2026-12-06"), false);
+  const ercot = items.find((item) => item.headline.startsWith("ERCOT:"));
+  assert.equal(ercot.date, "2026-12-10");
+  assert.equal(ercot.published_at, undefined);
+  assert.match(ercot.detail, /429 of the 433/);
+  assert.match(ercot.detail, /177\.4 GW/);
+  assert.match(ercot.detail, /not been independently verified by ERCOT/);
+  assert.match(ercot.detail, /155,555 MW/);
+  assert.match(ercot.detail, /166,798 MW/);
+  assert.match(ercot.detail, /18 are disqualified/);
+  assert.match(ercot.detail, /11,243 MW/);
+  assert.match(ercot.detail, /not a figure the release prints as 11\.2 GW/);
+  const bis = items.find((item) => item.headline.startsWith("BIS:"));
+  assert.equal(bis.date, "2026-12-11");
+  assert.equal(bis.published_at, undefined);
+  assert.match(bis.detail, /3D007/);
+  assert.match(bis.detail, /3E005/);
+  assert.match(bis.detail, /3A004/);
+  assert.match(bis.detail, /3D008/);
+  assert.match(bis.detail, /1,500 W/);
+  assert.match(bis.detail, /2026-12-15/);
+  assert.match(bis.detail, /not in force/i);
+  const amazon = items.find((item) => item.headline.startsWith("Amazon:"));
+  assert.match(amazon.detail, /\$3 billion/);
+  assert.match(amazon.detail, /does not print a megawatt/);
+  assert.match(amazon.detail, /Project Galaxy/);
+  const bedrock = items.find((item) => item.headline.startsWith("Bedrock:"));
+  assert.equal(bedrock.published_at, "2026-12-10T02:23:00-05:00");
+  assert.match(bedrock.detail, /2 GW/);
+  assert.match(bedrock.detail, /2,800 acres/);
+  const marvell = items.find((item) => item.headline.startsWith("Marvell:"));
+  assert.equal(marvell.published_at, undefined);
+  assert.match(marvell.detail, /9 meters at 800G and 6 meters at 1\.6T/);
+  assert.match(marvell.detail, /first quarter of 2027/);
+  const coherent = items.find((item) => item.headline.startsWith("Coherent"));
+  assert.equal(coherent.published_at, undefined);
+  assert.match(coherent.detail, /Multi-billion-dollar new design win/);
+  assert.match(coherent.detail, /no design-win release/);
+  assert.match(coherent.detail, /December quarter next year/);
+  const williams = items.find((item) => item.headline.startsWith("Williams,"));
+  assert.match(williams.detail, /not used as company guidance/);
+  assert.match(williams.detail, /Siemens/);
+  assert.match(williams.detail, /did not print \$7\.5 billion/);
+  const nscale = items.find((item) => item.headline.startsWith("CNBC: Nscale"));
+  assert.equal(nscale.published_at, "2026-12-11T06:56:00-05:00");
+  assert.match(nscale.detail, /\$105\.8 billion/);
+  assert.match(nscale.detail, /\$6\.4 billion/);
+  assert.match(nscale.detail, /not described as sold/);
+  const verge = items.find((item) => item.headline.startsWith("The Verge: Huang"));
+  assert.match(verge.detail, /cannot resell systems it does not own/);
+  assert.match(verge.detail, /did not find a separate company post/);
+  assert.match(verge.src, /No separate Nvidia newsroom post was found/);
+  assert.equal(items.filter((item) => item.headline.startsWith("The Verge: Huang")).length, 1);
+  const nasdaq = AIDC.comingUp.find((item) => item.event.includes("Nasdaq-100"));
+  assert.equal(nasdaq.status, "Expected");
+  assert.match(nasdaq.note, /No such release was on the list/);
+  const bisUp = AIDC.comingUp.find((item) => item.event.includes("BIS interim"));
+  assert.equal(bisUp.date, "2026-12-15");
+  assert.equal(bisUp.status, "Scheduled");
+  const ercotUp = AIDC.comingUp.find((item) => item.event.includes("ERCOT to discuss"));
+  assert.equal(ercotUp.date, "2026-12-17");
+  assert.equal(ercotUp.status, "Confirmed");
+  const check = Date.parse("2026-12-12T00:30:00Z");
+  assert.equal(logic.isFresh(nscale, check), true);
+  assert.equal(logic.isFresh(amazon, check), false);
+  assert.equal(logic.isFresh(bedrock, check), true);
+  assert.equal(logic.isFresh(bis, check), false);
 });
 
 test("page has exactly six tabs, model, map fallback, and publication note", () => {
