@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-14",
-updated_sgt: "14 Dec 2026, 8:27 AM SGT",
+updated: "2026-12-15",
+updated_sgt: "15 Dec 2026, 8:24 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,26 +99,17 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-08",
-whatsNewUpdated: "14 Dec 2026, 8:27 AM SGT",
+whatsNewWeekOf: "2026-12-09",
+whatsNewUpdated: "15 Dec 2026, 8:24 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
 {
-  "date": "2026-12-14",
-  "time": "After the US close; call 4:00 p.m. CT (~06:00 15 Dec SGT)",
-  "event": "Oracle Q2 FY27 results",
-  "status": "Confirmed",
-  "note": "Oracle Investor Relations release dated 7 Dec 2026, reopened 14 Dec 2026 SGT morning (still 13 Dec in the US). Second-quarter fiscal 2027 results will be released on Monday 14 Dec 2026, after the close of the market. The conference call and live webcast are at 4:00 p.m. Central Time. The release still shows that date and that clock. It is not the results; the results had not been released when this file was stamped.",
-  "src": "Oracle IR release, 2026-12-07, reopened 2026-12-14 SGT",
-  "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
- },
-{
   "date": "2026-12-15",
   "event": "BIS interim final rule scheduled for Federal Register publication",
   "status": "Scheduled",
-  "note": "Not in force. The Federal Register public-inspection page for document 2026-25447, “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies” (RIN 0694-AK17), opened 14 Dec 2026 SGT, says the document is unpublished and scheduled to be published on 12/15/2026. The unpublished PDF prints the same scheduled date. The rule text says it is effective on the date of publication; that date is still a placeholder in the DATES line. The same document is the What’s new item.",
-  "src": "Federal Register public-inspection page and unpublished PDF, opened 2026-12-14 SGT: scheduled publication 2026-12-15 (not yet published)",
+  "note": "Not in force. The Federal Register public-inspection page for document 2026-25447, “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies” (RIN 0694-AK17), says the document is scheduled to be published on 12/15/2026. Rechecked 15 Dec 2026 SGT morning (still 14 Dec in the US): the Federal Register public-inspection API shows it filed 11 Dec 2026, 2:00 p.m. ET, last public-inspection issue 14 Dec 2026, and the published-documents API does not yet return it. The rule text says it is effective on the date of publication. The same document is the What’s new item.",
+  "src": "Federal Register public-inspection page and API, rechecked 2026-12-15 SGT: scheduled publication 2026-12-15 (US); not yet published at stamp",
   "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
  },
 {
@@ -126,8 +117,8 @@ comingUp: [
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026, reopened 14 Dec 2026 SGT. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
-  "src": "Micron IR, 2026-11-19, reopened 2026-12-14 SGT",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 15 Dec 2026 SGT. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
+  "src": "Micron IR, 2026-11-19, reopened 2026-12-15 SGT",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  },
 {
@@ -135,8 +126,8 @@ comingUp: [
   "time": "9:00 a.m. ET (~10:00 p.m. 17 Dec SGT)",
   "event": "Commerce Secretary Lutnick before Senate Banking on export controls",
   "status": "Confirmed",
-  "note": "Senate Banking hearings page, reopened 14 Dec 2026 SGT. The committee lists an open, hybrid hearing titled “Oversight of U.S. Export Controls” on Thursday 17 Dec 2026 at 9:00 a.m., in Hart Senate Office Building 216. The witness listed is Howard Lutnick, Secretary of Commerce. The December calendar on that page has no hearing on 10 Dec. Earlier CNBC and Axios accounts, from 2 Dec, disagreed on whether a 17 Dec appearance would be public or a sworn transcribed interview. Those accounts are not the source of this listing. The hearing has not been held.",
-  "src": "Senate Banking hearings page, reopened 2026-12-14 SGT (open session listed; not yet held)",
+  "note": "Senate Banking hearings page, reopened 15 Dec 2026 SGT. The committee lists an open, hybrid hearing titled “Oversight of U.S. Export Controls” on Thursday 17 Dec 2026 at 9:00 a.m., in Hart Senate Office Building 216. The witness listed is Howard Lutnick, Secretary of Commerce. The December calendar on that page has no hearing on 10 Dec. A letter dated 14 Dec 2026 from Senators Warren, Kennedy, Banks and Kim asks him to commit in writing, before he appears, to actions including revoking or suspending active Nvidia export licences for China and Southeast Asian intermediaries; that letter is the What’s new item. The hearing has not been held.",
+  "src": "Senate Banking hearings page, reopened 2026-12-15 SGT (open session listed; not yet held)",
   "url": "https://www.banking.senate.gov/hearings"
  },
 {
@@ -160,15 +151,108 @@ comingUp: [
   "date": "2026-12-22",
   "event": "Deadline the Korea Herald attributes to a further $7.6 billion U.S. capital call for the Encinal gas plant (reported; not approved)",
   "status": "Reported",
-  "note": "Not an approved transfer and not a plant this account says is under construction. The Korea Herald, reopened 11 Dec 2026, still shows published 8 Dec 2026, 16:00:00, updated 18:01:48, zone not printed. It says the United States made the request on 15 Oct, with a 22 Dec deadline, and that the Korea-US Strategic Investment Committee is expected to decide later this month. A Finance Ministry official is quoted that the committee has the final decision. No U.S. capital-call document was opened. The same briefing is the What’s new item.",
+  "note": "Not an approved transfer and not a plant this account says is under construction. The Korea Herald, reopened 11 Dec 2026, still shows published 8 Dec 2026, 16:00:00, updated 18:01:48, zone not printed. It says the United States made the request on 15 Oct, with a 22 Dec deadline, and that the Korea-US Strategic Investment Committee is expected to decide later this month. A Finance Ministry official is quoted that the committee has the final decision. No U.S. capital-call document was opened. The briefing was a What’s new item (8 Dec) until it rolled out of the 7-day window on 15 Dec.",
   "src": "The Korea Herald, published 2026-12-08 16:00:00, reopened 2026-12-11 (zone not printed; reported deadline, not an approval)",
   "url": "https://www.koreaherald.com/article/10962810"
  }
 
 ],
 
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (8–14 Dec 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (9–15 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "Oracle Q2 FY27: capital expenditures $30.8 billion; RPO $638 billion, up $115 billion year on year; full-year FY27 capex guidance of $90–95 billion reaffirmed (company-reported results)",
+  "detail": "Company-reported results. Oracle Investor Relations release (PR Newswire), Austin, 14 Dec 2026, after the US close. Total revenues rose 38% to $22.1 billion; cloud revenues (IaaS + SaaS) rose 80% to $14.3 billion; Cloud Infrastructure (IaaS) rose 146% to $10.0 billion. GAAP EPS was $1.58 and non-GAAP EPS $2.04. The cash-flow table shows Q2 FY27 capital expenditures of $30,825 million (Q1 FY27: $28,499 million; first half $59,324 million) and net cash outlay for capital expenditures of $25,493 million; Q2 free cash flow was negative $24.4 billion. Oracle says early delivery of datacenter capacity brought capex forward, does not expect the timing shift to change full-year spending, and reaffirms FY27 capex guidance of $90 to $95 billion and net cash outlay of about $70 billion; it expects 2H FY27 free cash flow of about negative $5 billion. RPO ended the quarter at $638 billion, up $115 billion year on year; new Cloud Infrastructure contracts totalling $42 billion were signed with Google, Meta and other customers. Oracle also announced completion of its gigawatt-scale AI datacenter campus in Abilene, Texas. Q3 FY27 guidance: total revenue growth of 36% to 40% in USD (38% to 42% constant currency) and non-GAAP EPS of $2.03 to $2.11 in USD; FY27 total revenue still expected above $90 billion. CNBC (14 Dec) notes RPO was down about 4% from $664 billion a quarter earlier and below the StreetAccount consensus of $691.83 billion (analyst consensus, not company guidance); CNBC says the stock rose in extended trading. On the call, per a Benzinga transcript, management said certain contracts were removed from RPO “in accordance with new regulations” and that most of their value was replaced within the quarter; the regulation was not named in the portion read. The 10-Q was not opened.",
+  "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/",
+  "src": "Oracle IR release (PR Newswire), 2026-12-14 (company-reported; 10-Q not opened); CNBC, 2026-12-14 (prior-quarter RPO and consensus); Benzinga call transcript, 2026-12-14 (call remarks)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "semis",
+  "headline": "Four senators ask Commerce Secretary Lutnick to revoke or suspend active export licences for Nvidia AI chips and servers bound for China and for intermediaries in Malaysia, Thailand, Vietnam and Singapore, before his 17 Dec testimony (letter; not a policy action)",
+  "detail": "A request from legislators, not an enacted rule or a Commerce decision. Letter dated 14 Dec 2026 on the Senate Banking Committee site, signed by Elizabeth Warren (Ranking Member), John Kennedy, Jim Banks and Andy Kim. Ahead of Lutnick’s 17 Dec testimony, it asks Commerce to: immediately revoke or suspend all active export licences under 15 C.F.R. § 750.8 covering NVIDIA AI chips and server systems destined for China and for intermediaries in Malaysia, Thailand, Vietnam and Singapore; add all Megaspeed affiliates and other diversion entities to the Entity List; issue temporary denial orders; confirm that BIS will authorise no additional advanced-AI-chip licences until independent, in-person end-user verification is in place; and determine whether NVIDIA representations to federal officials were materially false or misleading. It asks Lutnick to commit in writing before he appears. The letter cites press reports for its account of delays; those reports were not re-opened. No Commerce response was found.",
+  "url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+  "src": "Senate Banking Committee letter to Commerce, dated 2026-12-14 (request; not policy)"
+ },
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-15T07:32:06+09:00",
+  "layer": "semis",
+  "headline": "Financial News: Nvidia closed at $123.60 on 14 Dec, down 3.1%, its lowest close since May 2025; Nasdaq fell 1.18% (market print)",
+  "detail": "Closing prices as reported, not a company event. The Financial News (Korea), English edition, input 15 Dec 2026, 07:32:06 (Seoul). It says Nvidia shares fell $3.90, or 3.1%, to close at $123.60 on 14 Dec, the lowest level since May last year, and that market value fell below $3 trillion. It links the move to the senators’ letter on export licences and to views that AI-infrastructure investment may peak; those are the paper’s attributions. Seoul Economic Daily, 15 Dec 2026, 08:40:46, says the Nasdaq composite closed at 23,308.75, down 1.18%, with Nvidia down 3.07%, Intel down 5.11% and Qualcomm down 4.69%, and that analysts tied the declines to Nscale’s halt of the Anthropic-linked campus and a Fed signal of possible further rate rises (analyst attribution). A 24/7 Wall St. card puts a new one-year low at $123.62; the small gap was not reconciled. Prices were not checked against an exchange feed.",
+  "url": "https://en.fnnews.com/news/202612150726209170",
+  "src": "The Financial News (Korea), 2026-12-15 07:32 KST; Seoul Economic Daily, 2026-12-15 08:40 KST (market print; attributions are the papers’)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "CoreWeave closes a $4.3 billion investment-grade delayed-draw term loan, priced at SOFR + 300 basis points and maturing in December 2032 (company)",
+  "detail": "Company announcement of a closed financing. CoreWeave investor release, 14 Dec 2026 (Business Wire). It says it closed a $4.3 billion investment-grade delayed draw term loan facility (“DDTL 4.5 Facility”) with an implied yield of 7.4%, rated A- by Fitch, Baa1 by Moody’s and A (low) by DBRS. It is backed by a long-term contract with an investment-grade customer (not named), is non-recourse, priced at SOFR + 300 basis points and matures in December 2032. CoreWeave says its weighted average cost of debt was 7.9% at the end of Q3 2026, down from 12.2% at its March 2025 IPO. It calls this its second non-recourse investment-grade facility and its eighth delayed draw term loan facility. No megawatt figure is given.",
+  "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4-3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx",
+  "src": "CoreWeave investor release, 2026-12-14 (company; facility closed)"
+ },
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T22:00:47+00:00",
+  "layer": "capex",
+  "headline": "Reuters: Nscale explored a reverse merger with Ionic Digital for a listing and cash, but the talks ended without a deal; Nscale says there were no direct discussions (reported, sources)",
+  "detail": "A sourced news report, partly disputed by the company. Reuters exclusive, published 14 Dec 2026, 22:00 UTC (15 Dec 06:00 SGT), carried by Euronext and AOL. Citing two people familiar with the matter, it says Nscale explored a merger with data-center partner Ionic Digital to gain a backdoor stock-market listing and fresh cash, and that the talks ended in recent days without a deal. An Nscale spokesperson is quoted: “This was simply an idea brought to us by bankers — no direct discussions were had with Ionic. We did not even sign their NDA.” Ionic did not respond. Reuters says Ionic’s Ward County, Texas, site is partly leased to Nscale for 126 months, with total contracted revenue of $1.95 billion per an Ionic filing, and that Ionic reported $561 million of cash and short-term investments and no debt last week. It repeats that Nscale delayed its IPO, put the West Virginia Monarch project on hold and dropped the $1.65 billion Anyscale deal; those earlier facts are already in this feed or were not re-verified.",
+  "url": "https://live.euronext.com/en/financial-news/exclusive-nscale-explored-ionic-digital-merger-recent-days-financial-pressures",
+  "src": "Reuters via Euronext, 2026-12-14 22:00 UTC (reported, unnamed sources; Nscale denies direct talks)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "AWS and Singapore’s EDB sign an MOU for a proposed allocation of 100 MW of additional data-centre capacity to AWS in Singapore (MOU; terms not final)",
+  "detail": "A memorandum of understanding, not a final allocation. Amazon press release, Singapore, 14 Dec 2026. AWS and the Singapore Economic Development Board signed an MOU for the proposed allocation of 100 megawatts of additional data-centre capacity to AWS and are working to finalise the terms. The release restates that Amazon invested S$11.5 billion in Singapore cloud infrastructure through 2023 and is investing a further S$12 billion from 2024 to 2028. It gives no site, cost for the new 100 MW, or completion date.",
+  "url": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+  "src": "Amazon press release, 2026-12-14 (MOU; allocation terms not final)"
+ },
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T11:11:00-05:00",
+  "layer": "capex",
+  "headline": "Omantel: consortium to develop a 150 MW AI data centre in Salalah with Brookfield’s Radiant, investment expected above $1.5 billion, first 50 MW phase targeted for the first half of 2028 (company plan)",
+  "detail": "A company plan, not an operating site. Omantel release, Salalah, 14 Dec 2026, 11:11 ET (GlobeNewswire). Omantel leads a consortium with OQ Alternative Energy (OQAE) and an Omani sovereign fund; Radiant, an AI infrastructure company in Brookfield’s portfolio, is envisaged as a strategic co-investor. The data centre is planned at 150 MW, with a first phase of 50 MW targeted to enter service in the first half of 2028, and total joint investment expected to exceed US$1.5 billion. The computing deployment is planned on NVIDIA Vera Rubin architecture. No customer is named.",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3421003/0/en/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman.html",
+  "src": "Omantel release (GlobeNewswire), 2026-12-14 11:11 ET (company plan; not operating)"
+ },
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T22:47:00+05:30",
+  "layer": "capex",
+  "headline": "L&T: Nvidia invested about ₹219 crore ($24 million) for a 14.04% stake in LTN Compute, L&T’s AI-infrastructure unit (company exchange filing, as reported)",
+  "detail": "An equity investment disclosed by L&T. Mint, 14 Dec 2026, 10:47 PM IST, and Reuters (via StreetInsider), 14 Dec, citing L&T’s exchange filing. Nvidia paid ₹218.6 crore for 2,186 shares of LTN Compute at ₹10 lakh each; L&T’s wholly owned Vyoma.AI invested ₹1,238.5 crore at the same price and holds the remaining 85.96%. Reuters converts the Nvidia amount to about $24 million and says LTN Compute develops data centres, high-performance computing facilities and cloud capacity in India, and won an order worth ₹25–50 billion for Nvidia GPU deployment in November. The filing itself was not opened. No megawatt figure is given.",
+  "url": "https://www.livemint.com/companies/news/nvidia-buys-stake-l-t-group-ai-data-centre-firm-ltn-compute-vyoma-ai-savills-11797262993072.html",
+  "src": "Mint, 2026-12-14 10:47 PM IST; Reuters via StreetInsider, 2026-12-14 (L&T filing as reported; filing not opened)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "Eastland County, Texas, commissioners approve a 10-year tax abatement for OpenAI’s proposed Project Primrose, at least $4 billion per data-center phase; OpenAI says it has not signed an agreement (county vote; project still a proposal)",
+  "detail": "A county approval of a tax agreement, not a signed project or construction start. Hoodline, 14 Dec 2026, citing Eastland County records, says the commissioners’ court approved the abatement agreement with East Prairie Ridge Holdings I, LLC on 14 Dec, covering at least two data centers and a minimum combined investment of $8 billion on a roughly 3,500-acre ranch, and quotes OpenAI’s project page that Project Primrose “is still a proposal, and we don’t have a signed agreement.” Semafor, 14 Dec 2026, 7:40 a.m. EST, says the draft provides 10-year property-tax waivers in exchange for $6 million a year per facility, each at least a $4 billion investment, that construction could start by next summer, and that OpenAI said it is too early to say who will power the site. KTXS, 14 Dec, reports residents packed the meeting. The county minutes were not opened.",
+  "url": "https://hoodline.com/2026/12/eastland-county-oks-tax-break-for-openai-s-8b-ranch-data-center-plan/",
+  "src": "Hoodline, 2026-12-14, citing county records; Semafor, 2026-12-14 7:40 a.m. EST; KTXS, 2026-12-14 (county vote reported; OpenAI says unsigned)"
+ },
+{
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T17:50:27+09:00",
+  "layer": "memory",
+  "headline": "Samsung HBM4E, via Seoul Economic Daily: Samsung has loaded about 100 wafers to produce HBM4E core dies and targets HBM4E mass production in March 2027, about three months earlier than planned (reported; industry sources)",
+  "detail": "A newspaper report citing industry sources, not a Samsung announcement. Seoul Economic Daily, 14 Dec 2026, 17:50:27 (Seoul). It says Samsung has entered full-scale mass-production preparations by loading about 100 wafers for HBM4E core dies, targeting Nvidia’s Vera Rubin Ultra, and plans to start HBM4E mass production in March next year. The paper estimates (its own arithmetic) that at 80% yield this is enough for more than 3,000 12-layer HBM4E units. It cites an industry expectation that Samsung’s HBM DRAM capacity rises from 200,000 wafers a month in Q4 2026 to about 300,000 in 2028, and a Goldman Sachs forecast (November) of Samsung’s HBM share rising from 33% this year to 43% next year; both are estimates or forecasts. Samsung is not quoted.",
+  "url": "https://en.sedaily.com/business/2026/12/14/samsung-pulls-hbm4e-launch-forward-by-three-months-to",
+  "src": "Seoul Economic Daily, 2026-12-14 17:50 KST (reported; industry sources; Samsung not quoted)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "semis",
+  "headline": "Yicai: Huawei rotating chairman Xu Zhijun says Ascend AI chip shipments exceeded one million units in 2026 and forecasts a ten-fold rise over five years (executive remarks, as reported)",
+  "detail": "Executive remarks as reported, not audited figures. Yicai Global, 14 Dec 2026, says Xu spoke at Huawei’s 2026 Global Core Supplier Partner Conference, in a speech later published on Huawei’s internal Xinsheng Community platform. It says Ascend shipments exceeded one million units this year, that Xu forecast a ten-fold increase in the next five years (forecast), and that Ascend will evolve about one generation a year with computing power doubling each generation. Xu projected operating revenue likely above CNY1 trillion this year (forecast) and named supply of materials and advanced manufacturing as a key constraint. Caixin Global, 14 Dec 2026, 6:21 p.m. GMT+8, carries the revenue expectation. The speech text itself was not opened.",
+  "url": "https://www.yicaiglobal.com/news/huawei-expects-ascend-ai-chip-shipments-to-surge-10-fold-in-next-five-years-rotating-chair-says",
+  "src": "Yicai Global, 2026-12-14; Caixin Global, 2026-12-14 6:21 p.m. GMT+8 (executive remarks as reported; speech not opened)"
+ },
 {
   "date": "2026-12-13",
   "published_at": "2026-12-13T15:38:00+09:00",
@@ -204,6 +288,15 @@ whatsNewThisWeek: [
   "detail": "A signing announced in a post, as reported, not capacity under construction on a named site. Oman Observer, Conrad M Prabhu, published 12 Dec 2026, 6:29 PM, zone not printed. It says Sweden-based Humagrid AI Infrastructure Company announced an agreement to establish three large-scale AI data centres in Oman, each with an initial capacity of 300 MW, 900 MW combined. Founder, CEO and chairman Mattias Kaneteg is quoted: “Each facility starts at 300 MW and is built to scale from there. The financing is in place and the work starts now.” The article does not name the counterparties, the sites, the amount of financing or an operating date. The 900 MW is planned initial capacity. The original post was not opened. No megawatt is described as energized.",
   "url": "https://www.omanobserver.om/article/1201030/business/swedish-firm-inks-pact-for-three-ai-data-centres-in-oman",
   "src": "Oman Observer, 2026-12-12 6:29 PM (zone not printed). CEO post as reported; counterparties, sites and amount not disclosed."
+ },
+{
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T07:30:00-05:00",
+  "layer": "capex",
+  "headline": "Soluna and Applied Digital close their Dorothy 3 joint venture; ChronoScale signs a 10-year lease for 52+ MW of planned critical IT near Silverton, Texas, about $1.053 billion in base rent (company; not operating)",
+  "detail": "A signed lease for a facility under construction, not an operating site. Soluna Holdings release, 11 Dec 2026, 07:30 ET (PR Newswire). The venture is owned 51% by Applied Digital and 49% by Soluna. A venture subsidiary signed a 10-year triple-net lease with a subsidiary of ChronoScale (majority-owned by Applied) for the planned 52+ MW critical IT data center near Silverton in Briscoe County, with total base rent of about $1.053 billion over the initial term; it replaces an October letter of intent. ChronoScale is expected to use the facility to serve a U.S. hyperscaler (not named) running NVIDIA systems. Soluna says crews broke ground in October and the first building’s shell is nearly complete, and that the site is powered in part by its 150 MW Briscoe Wind Farm. Added late: missed in the 12–14 Dec refreshes.",
+  "url": "https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html",
+  "src": "Soluna Holdings release (PR Newswire), 2026-12-11 07:30 ET (company; lease signed; facility under construction)"
  },
 {
   "date": "2026-12-11",
@@ -490,110 +583,6 @@ whatsNewThisWeek: [
   "detail": "A company release, not power that is operating and not a final-investment-decision statement in this release. Datagrid media release, dateline Invercargill, 9 December 2026, no clock: Datagrid and Transpower have signed a Transpower Development Agreement to build a new grid substation connecting the clean AI data-centre campus at Makarewa, Southland, to the national grid, with IT load capacity of 300 MW. The substation will supply the campus’s full power load of up to 350 MW. Datagrid has already paid in full for the major equipment, including four high-voltage power transformers, under a pre-purchase agreement the parties signed in July 2026, and is meeting the full cost of the further connection works. The new 220/33 kV substation will be built on the Makarewa site, connect to the existing 220 kV Invercargill–North Makarewa line, and be owned and operated by Transpower. It will have four 120 MVA transformers, commissioned in stages. A footnote on this release says 360 MVA (about 350 MW) is the N-1 capacity of those four transformers, and that 300 MW is the approximate total IT load, which will draw a maximum of up to 350 MW. Rémi Galasso is quoted that the agreement provides a 360 MVA connection. Transpower construction on site is due to start in early 2027. The first transformer is scheduled for commissioning in late 2027, and the full substation by 2028. The release says the campus will draw on a system it describes as 95 percent renewable, with South Island grid-connected generation 100 percent renewable. Those percentages are the company’s. NZ Herald, 8 Dec 2026, 10:15 p.m., zone not printed, and BusinessDesk, 8 Dec 2026, 9:18 p.m., zone not printed, reported the same agreement. Older posts on the same Datagrid page, including a Meridian stake and a cable project, are not this agreement, and their figures are not used. No megawatt is described as energized.",
   "url": "https://www.datagrid.nz/pr1-rc",
   "src": "Datagrid media release, dateline 2026-12-09 (no clock). NZ Herald, 2026-12-08 10:15 p.m. (zone not printed); BusinessDesk, 2026-12-08 9:18 p.m. (zone not printed). Not operating."
- },
-{
-  "date": "2026-12-08",
-  "layer": "wire",
-  "headline": "Marvell: 800G and 1.6T active electrical cables, sampling now, general availability expected in the first quarter of 2027 (company)",
-  "detail": "A product announcement, not shipments the release says have been delivered to a named customer. Marvell investor-relations release, 8 Dec 2026, no clock, dateline Santa Clara. The bullets say the cables deliver reach of up to 9 meters at 800G and 6 meters at 1.6T using 25 AWG cable, and that an optional Active Link Extension feature extends reach up to 12 meters at 800G and 9 meters at 1.6T. A later sentence says the longest reach is up to 12 meters over 25 AWG at 800 Gbps and up to 9 meters at 1.6 Tbps when using that optional feature. Bring-up is described as approximately 15 seconds. The cables are sampling now, with general availability expected in the first quarter of 2027. Cable partners named are Amphenol, Infraeo and Molex. A product-page pair that did not match the release’s 800G baseline was not used. The release does not name a hyperscaler customer or a dollar value.",
-  "url": "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure",
-  "src": "Marvell IR release, 2026-12-08 (no clock). Company product announcement. Sampling; general availability expected Q1 2027."
- },
-{
-  "date": "2026-12-08",
-  "layer": "power",
-  "headline": "Williams, at the Wells Fargo symposium: Project Argo’s first phase in the latter half of 2028, most of the 2.5 GW in 2030, Siemens simple-cycle units (company remarks; the $7.5 billion figure is the moderator’s)",
-  "detail": "Remarks that add detail to the 2 Dec release, not a new project and not a dollar figure the chief operating officer restated. Investing.com’s transcript of the 25th Annual Wells Fargo Energy and Power Symposium, header “Tuesday, 08 December 2026,” page published 8 Dec 2026, 04:28 p.m., zone not printed, so that clock is not used as a publication time. Larry Larsen, executive vice president and chief operating officer, said Project Argo “is 2.5 GW phased in, with the first phase coming in the latter half of 2028, and the majority of the capacity coming online in 2030.” He said the contract is “22 years basically from the first phase coming online, 20 full years from the time that the full power is online in 2030.” On equipment he said: “This project is all simple cycle units. We do have some batteries in the mix. We do have some RECIPs, but it’s really for kind of black start type of things, not for actually part of the power requirements on itself. All simple cycle units, Siemens units across the board.” The 2 Dec company release, opened on this check, already said 2.5 gigawatts, first power expected in the fourth quarter of 2028, ramping in phases through 2030, and a 20-year contractual term upon completion of the final phase in 2030. It did not print $7.5 billion, and it did not name the turbines. The moderator, not Larsen, said “Project Argo, it’s $7.5 billion.” Larsen did not restate that dollar figure in the transcript. It is not used as company guidance. He also said the company would not give updated guidance on another project this year. No megawatt is described as energized. The 2 Dec release: https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
-  "url": "https://www.investing.com/news/transcripts/williams-at-wells-fargo-symposium-argo-lifts-power-ambitions-93CH-5074727",
-  "src": "Investing.com transcript, Wells Fargo symposium, header 2026-12-08; page published 2026-12-08 04:28 p.m. (zone not printed, so no publication clock). Williams release, 2026-12-02, has the 2.5 GW and fourth-quarter 2028 first power and does not print $7.5 billion. The $7.5 billion figure is the moderator’s."
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T17:56:00-05:00",
-  "layer": "cool",
-  "headline": "Samsung agrees to acquire Modexus for $267.35 a share in cash, about $14.5 billion of equity (company; not closed)",
-  "detail": "A signed agreement, not a closed acquisition. Modexus Solutions and Samsung Electronics, press release via PR Newswire, 8 Dec 2026, 17:56 ET: Samsung will acquire Modexus for $267.35 per share in cash, representing an equity value of approximately $14.5 billion. Samsung expects to use cash on hand. The agreement is not subject to a financing condition. Both boards approved it unanimously. On closing, Modexus is to operate as a standalone subsidiary, keep its current management, and keep its headquarters in Southeast Wisconsin. The release describes Modexus as having positions in commercial HVAC and data-centre cooling. Closing needs approval by holders of at least two-thirds of the outstanding Modexus shares entitled to vote, expiry or termination of the Hart-Scott-Rodino waiting period, CFIUS clearance, and other customary conditions. The expected close is mid-calendar 2027. The release does not print a debt figure or a megawatt of cooling capacity. A debt figure seen only in a search snippet was not used.",
-  "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
-  "src": "Modexus and Samsung press release, PR Newswire, 2026-12-08 17:56 ET (company; not closed)"
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T16:17:00-05:00",
-  "layer": "semis",
-  "headline": "CNBC: S&P still has Nvidia’s AA rating on CreditWatch negative; the 2031 bond yields 5.684% and five-year CDS is 135.675 bp (market report)",
-  "detail": "A market report, not a new S&P action on 8 Dec and not a downgrade. CNBC, Michelle Fox, published 8 Dec 2026, 4:17 p.m. EST. CNBC says S&P Global Ratings put Nvidia’s AA rating on CreditWatch with negative implications in late November, on management and governance risk, and that the watch was still in place. The S&P research update was not reopened for a clock on this check. CNBC says the 4.5% bond due in 2031 was yielding 5.684%, and that the five-year CDS spread was 135.675 basis points, up nearly 7% from the week prior and more than 290% year to date, and down from a 146 close on 20 Nov. Those are CNBC’s prints for 8 Dec. CreditSights analyst Andy Li is quoted that the potential for a one-notch downgrade “is fairly high.” That is his view, not an S&P decision. Gavan Nolan of S&P Global Market Intelligence, which CNBC says is separate from the ratings agency, said a pullback in financing to AI companies would be mildly positive for Nvidia credit and that the larger effect would fall on more leveraged borrowers. J.P. Morgan credit analyst Erica Spear, in a note CNBC dates to Tuesday, is quoted that current spreads do not offer enough compensation for months of scrutiny. CNBC also says CoreWeave announced a $3 billion equity offering on Monday to be bought by Jane Street, expects more than $1.5 billion of additional prepayment from a new customer, and priced a $4.3 billion delayed-draw term loan, and that CoreWeave’s five-year CDS was around 1,155 on Tuesday after topping 1,400 in late November. Those CoreWeave figures are CNBC’s. The CoreWeave release was not opened. No rating is treated as cut.",
-  "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-  "src": "CNBC, published 2026-12-08 4:17 p.m. EST (market report; CreditWatch was placed in late November, not on this date). CoreWeave release not opened."
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T15:40:00+00:00",
-  "layer": "capex",
-  "headline": "Scottish Government: a draft framework is expected to “significantly limit” large data centres, and five live applications are called in (proposal, not an enacted cap)",
-  "detail": "A draft policy plus a call-in of live applications, not an enacted cap and not a refusal of any named site. Scottish Government news release, 8 Dec 2026, 15:40: ministers expect a definition of a green data centre to “significantly limit the number of large scale data centres” being built in Scotland. The release says all five live planning applications for large-scale data centres in the formal planning process have been called in for ministerial determination. A consultation on the draft policy and on a Scottish Public Benefits Framework is open. The release says the consultation runs until 8 June. The consultation page says it is open for 26 weeks and closes on 8 June 2027. The same page asks whether people agree with a draft requirement that proposals be designed for a power usage effectiveness of 1.3 or better, and whether a size threshold should be specified, for example those exceeding 50 MW. Those are consultation questions, not standards in force. A rates supplement on large properties, including large-scale data centres, is described as a consultation next year, not a tax now. The Scottish Parliament official report for 8 Dec 2026 records the minister’s draft tests: exclusive use of renewable or low-carbon energy, energy-efficient design, no prime agricultural land, greenfield land or flood-risk land, minimised water use, reuse of excess heat, and strong social and economic benefits. She said she does not expect decisions on large data centres until the consultation is complete and long-term guidance is in place. That is her expectation under the interim guidance, not a statute. No application is treated as refused, and no campus is treated as cancelled. Consultation: https://consult.gov.scot/planning-architecture/scotlands-national-data-centre-framework/ Parliament: https://www.parliament.scot/chamber-and-committees/official-report/search-what-was-said-in-parliament/meeting-of-parliament-08-12-2026?iob=227457&meeting=20391",
-  "url": "https://www.gov.scot/news/scotlands-national-data-centre-framework/",
-  "src": "Scottish Government, 2026-12-08 15:40 (draft and call-in, not an enacted cap); consultation page (closes 2027-06-08); Scottish Parliament official report, 2026-12-08"
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T14:10:00+00:00",
-  "layer": "capex",
-  "headline": "The Verge: Meta says it is ending NDAs that bound state and local officials on data-center sites (company statement, as reported)",
-  "detail": "A company statement as reported, not a list of sites and not a change to a permit. The Verge, Emma Roth, posted 8 Dec 2026, 2:10 p.m. UTC. Meta told The New York Times it is eliminating nondisclosure agreements it required government officials to sign for upcoming AI data centers. The quotation is: “Local officials should be able to openly share this information and answer questions from the people they represent. Over the past several weeks, we’ve taken steps to terminate active NDAs with state and local governments across our data center sites and will continue assessing existing NDAs moving forward.” The sentence says steps have been taken to terminate active agreements, and that existing NDAs will continue to be assessed. It does not say every agreement is already ended. The Verge says OpenAI, Microsoft and Amazon similarly ended NDA requirements. The New York Times page was not opened. No campus is named, and no project is treated as cancelled or delayed.",
-  "url": "https://www.theverge.com/tech/1051867/meta-drops-ndas-for-ai-data-center-projects",
-  "src": "The Verge, posted 2026-12-08 2:10 p.m. UTC, quoting Meta to The New York Times (Times page not opened)"
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T06:51:00-05:00",
-  "layer": "racks",
-  "headline": "CNBC: sellers are said to be steering two Nvidia B300 server orders of about $75 million each to U.S. data centers (reported)",
-  "detail": "Reported, from people familiar with the matter, not an Nvidia allocation and not a new export-control rule. CNBC, Kai Nicol-Schwarz, published 8 Dec 2026, 6:51 a.m. EST, updated 6:59 a.m. EST. Four people described sellers prioritizing U.S. deals. One said manufacturers “insisted” two orders of Nvidia’s B300 servers, worth around $75 million each, go to U.S. clients for deployment in American data centers. CNBC also says those two deals are worth about $150 million combined. That combined figure is the same two orders, not a third deal. Another person said they had seen five to 10 B300 deals in which the seller specified that it only wanted to ship to the United States. CNBC says Nvidia and the Bureau of Industry and Security did not respond. CNBC attributes the commercial pressure to BIS rules that took effect on 19 Nov, under which compliance can be more stringent for Nvidia chip shipments outside the United States. One person said an OEM suggested that shipping outside the United States required BIS authorization that could take months. That is the person’s account of an OEM’s suggestion, not a BIS page opened here. Nick Patience of The Futurum Group told CNBC that a rule exempts U.S.-parented companies in Indonesia, Malaysia, Singapore, Thailand and Brazil if the exporter files monthly reports. No order is treated as delivered, and Nvidia has not confirmed the $75 million figures here.",
-  "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-  "src": "CNBC, published 2026-12-08 6:51 a.m. EST, updated 6:59 a.m. EST (reported; Nvidia did not comment on the page)"
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T04:42:00-05:00",
-  "layer": "power",
-  "headline": "Reuters: Japan’s draft plan targets more than 20 GW of additional AI data-centre capacity by fiscal 2035 (draft, not enacted)",
-  "detail": "A draft government plan, not an enacted budget and not capacity that is operating. Reuters, Makiko Yamazaki and Mariko Katsumura, dateline Tokyo, 8 Dec. The English reuters.com page returned 401. StreetInsider’s Reuters copy prints 4:42 a.m. EST. Energy News, updated 8 Dec 2026, 5:27 a.m., zone not printed, carries the same copy and labels it Reuters. Japan aims to secure more than 20 gigawatts of additional AI-driven data-centre capacity by fiscal 2035 under a growth strategy announced Tuesday. The implementation plan is part of a 370-trillion-yen ($2.31 trillion) public-private investment initiative, including semiconductors and AI, by fiscal 2040. Under the draft plan, Japan would add more than 10 GW of data-centre capacity by fiscal 2031, up from the 3–4 GW currently, and aims to secure about 15 GW of supporting power infrastructure by 2031, rising to roughly 30 GW by fiscal 2035. Reuters says the final plan is due by year-end, and that public and private investment estimates are still being finalised. The Prime Minister’s Office, 8 Dec 2026 (Reiwa 8), no clock, posts the 11th Japan Growth Strategy Council. The prime minister’s remarks, as read on that page, instruct the minister responsible for power infrastructure to proceed with siting guidance and integrated development of new generation and the grid, on the premise of coexistence with local communities, and over the next five years to secure about 15 GW of power infrastructure, described as what is needed to realise, for the time being, more than 10 GW of AI data-centre investment demand. The same remarks say the growth-strategy action plan is to be compiled within the year. They do not print the more-than-20 GW figure or the roughly-30 GW figure. Those two figures are Reuters’s account of the draft. No project is treated as approved, and no site is treated as cancelled. Prime Minister’s Office: https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html Energy News: https://energynews.oedigital.com/energy-markets/2026/12/08/japan-targets-20-gw-of-new-ai-data-centre-capacity-by-2035-under-growth-plan",
-  "url": "https://www.streetinsider.com/Reuters/Japan+targets+20+GW+of+new+AI+data+centre+capacity+by+2035+under+growth+plan/27447148.html",
-  "src": "Reuters, 8 Dec 2026, StreetInsider copy timed 4:42 a.m. EST; Energy News updated 2026-12-08 5:27 a.m. (zone not printed). reuters.com returned 401. Prime Minister’s Office, 2026-12-08 (no clock). Draft plan, not enacted."
- },
-{
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T17:10:00+09:00",
-  "layer": "memory",
-  "headline": "Money Today: Bernstein sees NAND peaking within six months and DRAM within 12, with HBM’s average price up 2 to 2.2 times next year (forecast)",
-  "detail": "A newspaper account of a broker forecast, not a Samsung or SK hynix price. Money Today, Kim Nami, published 8 Dec 2026, 5:10 p.m. KST, updated 10:35 p.m. KST. It says Bernstein said NAND prices could peak within six months and DRAM prices within 12 months, with prices that peak next year gradually normalizing from 2028. The reasons it attributes to Bernstein are weaker demand as some PC and smartphone makers scale back production, and lower purchases by Chinese cloud providers under tighter U.S. export restrictions. On HBM, it says Bernstein expects next year’s prices to rise as suppliers sign new contracts, that HBM4 is expected to reach $4 to $5 per gigabit, nearly double this year’s level, that overall HBM average selling price is projected to rise by 2 to 2.2 times, and that HBM shipments by capacity are expected to grow about 50 percent. Those are Bernstein’s forecasts as Money Today states them. The Bernstein note was not opened. The article also says HSBC forecast an HBM average selling price of $2.2 per gigabit this year, $3.7 next year and $4.8 in 2028. That is HSBC as the paper states it. It says Samsung and SK hynix have effectively sold out next year’s HBM capacity. That line is the article’s, not a company disclosure. DRAMeXchange, as the article cites it, put the average spot price of a 16-gigabit DDR5 chip at $56.83 on 8 Dec, down 5.6 percent from a month earlier, and said the spot price of 512-gigabit TLC NAND had fallen more than 30 percent over the past month. Yonhap, filed 8 Dec 2026, 06:30, zone not printed, reports the same six-month and 12-month peak timing and says Mark Li cut Micron to market perform and the price target to $760 from $1,300, while Samsung and SK hynix kept an outperform view with lower targets. Those target changes are the broker’s, as Yonhap states them. Yonhap: https://www.yna.co.kr/view/AKR20261208011700009",
-  "url": "https://www.mt.co.kr/en/industry/2026/12/08/2026120816083047836",
-  "src": "Money Today, published 2026-12-08 5:10 p.m. KST, updated 10:35 p.m. KST (Bernstein and HSBC forecasts, reported). Yonhap, filed 2026-12-08 06:30 (zone not printed). The Bernstein note was not opened."
- },
-{
-  "date": "2026-12-08",
-  "published_clock": "2026-12-08T16:00:00",
-  "layer": "power",
-  "headline": "Seoul is reviewing a U.S. request for a further $7.6 billion for the Encinal, Texas, gas plant (Korea Herald; reported, not approved)",
-  "detail": "A ministry briefing as reported, not an approved transfer and not a plant this account says is under construction. The Korea Herald, Im Eun-byel, published 8 Dec 2026, 16:00:00, updated 18:01:48, zone not printed. It says Washington has asked Seoul to remit an additional $7.6 billion by the end of this year for a gas-fired plant in Texas. It says Korea transferred an initial $2.4 billion on 1 Oct for the Encinal project. It describes a $22.3 billion project to build a 6.5-gigawatt gas-fired plant in Encinal to supply nearby AI data centers, with construction scheduled to begin next year and all four phases targeted for 2031–32. The 6.5 gigawatts is the paper’s wording. Min Kyung-seol, director general for international economic affairs at the Finance Ministry, is quoted from a Tuesday briefing that the ministry has received materials on how the $7.6 billion would be used and is reviewing them. The paper says the additional money would cover construction of the first and second phases and major equipment, including gas turbines, for the third and fourth, and that if it is approved the year’s transfers would be $10 billion. It says the United States made the request on 15 Oct, with a 22 Dec deadline, and that the Korea-US Strategic Investment Committee is expected to decide later this month. Min is quoted that the committee has the final decision and that the government would not say in advance that it agrees. Related Companies and NextEra Energy are described as leading development. The paper says Korean companies’ participation is not final. No dollar beyond the $2.4 billion the paper says was transferred on 1 Oct is treated as paid. A Related announcement of the project, dated 30 Sep, was not reopened and is not the source of the $7.6 billion request.",
-  "url": "https://www.koreaherald.com/article/10962810",
-  "src": "The Korea Herald, published 2026-12-08 16:00:00, updated 18:01:48 (zone not printed). Reported review, not an approval."
- },
-{
-  "date": "2026-12-08",
-  "layer": "memory",
-  "headline": "ETNews: Samsung reportedly raised fourth-quarter DRAM prices by about 20% from the prior quarter (reported; contracts not disclosed)",
-  "detail": "Reported, from industry sources, not a Samsung price list. ETNews, Kwon Dong-joon, published 8 Dec 2026, no clock. The English page says the article was translated using AI and published after review by the reporter. Citing industry sources on 7 Dec, it says Samsung raised fourth-quarter DRAM prices by about 20% from the previous quarter and is supplying products after signing contracts with major customers. An industry official is quoted that increases vary by product, that prices of major products rose by 15% to more than 20%, and that the increases were particularly steep for HBM and server DRAM. A Samsung official is quoted: “We cannot disclose DRAM supply contract prices,” and “We expect AI-driven memory demand to continue for some time.” The about-20% figure is the sources’ account. Samsung did not confirm it on the page. The article says Samsung previously disclosed, in its third-quarter earnings announcement, that DRAM average selling price had increased by around 20%. That earlier figure is the company’s disclosure as the article describes it, not this quarter’s contract. The article’s figures for earlier 2026 quarters, about 100% in the first, 30% in the second and 20% in the third, are the paper’s account of price increases, not a filing opened here. It says prices of some older general-purpose DRAM, including DDR4, have shown signs of decline. A securities-firm range for fourth-quarter operating profit is an estimate in the article and is not used. TrendForce’s news page the same day, no clock, reports the same ETNews account and the 15% to over 20% range. TrendForce: https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/",
-  "url": "https://en.etnews.com/20261208200004",
-  "src": "ETNews, published 2026-12-08 (no clock; AI-translated English, reporter-reviewed). TrendForce news page, 2026-12-08 (no clock). Reported. Samsung did not disclose the contracts."
- },
-{
-  "date": "2026-12-08",
-  "layer": "capex",
-  "headline": "Bloomberg Intelligence: hyperscaler and neocloud capex growth could slow from about 40% in 2027 to high-single digits in 2028 (forecast)",
-  "detail": "A research forecast, not company guidance and not a decision that any campus is cancelled or delayed. Taipei Times, 8 Dec 2026 page, no clock, carrying Bloomberg: capital expenditures by neoclouds such as CoreWeave, Nebius, Nscale and Iren are expected to total US$754.8 billion from next year to 2030, down from a previous forecast of US$1.27 trillion. The same page says capital spending growth for both hyperscalers and neoclouds might slow from about 40 percent next year to “high-single digits” in 2028 because of infrastructure constraints and more challenging financing conditions. It says spending by the largest operators, including Microsoft and Amazon, is expected to come in 11 percent and 2 percent lower respectively, and it gives the election result as Bloomberg Intelligence’s reason for that part of the cut. That is the forecast’s stated assumption. It is not a finding here that a site was cancelled or delayed, and no campus is treated as cancelled or delayed because of an election. Vasu Kasibhotla is quoted: “Funding and delivery constraints are set to curb neocloud expansion through 2030,” with elevated Treasury yields, weaker high-yield credit and credit-default swaps, expensive parent-level unsecured debt, and projects that have slipped because of power, supplier and commissioning problems. Mandeep Singh is quoted that nearly every enabling condition has weakened since mid-2026, and that the outlook and consensus both point to sharply moderating growth after 2027. Data Center Dynamics, Barney Dixon, 7 Dec 2026, no clock, prints the same US$754.8 billion and US$1.27 trillion figures and calls the change roughly 40 percent, attributed to financing, permitting and building challenges. The DCD page opened here does not print the high-single-digit growth sentence. The Bloomberg video page dated 7 Dec was not opened. No figure in this item is a company capex guide.",
-  "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/08/2003869052",
-  "src": "Taipei Times, 8 Dec 2026 page (no clock), carrying Bloomberg Intelligence (forecast). Data Center Dynamics, 2026-12-07 (no clock), has the dollar revision. Not company guidance. No site is treated as cancelled or delayed."
  }
 ],
 };
