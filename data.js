@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-15",
-updated_sgt: "15 Dec 2026, 8:24 AM SGT",
+updated: "2026-12-16",
+updated_sgt: "16 Dec 2026, 8:32 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,26 +99,27 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-09",
-whatsNewUpdated: "15 Dec 2026, 8:24 AM SGT",
+whatsNewWeekOf: "2026-12-10",
+whatsNewUpdated: "16 Dec 2026, 8:32 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
 {
-  "date": "2026-12-15",
-  "event": "BIS interim final rule scheduled for Federal Register publication",
+  "date": "2026-12-16",
+  "time": "9:00 a.m. CT (~11:00 p.m. 16 Dec SGT)",
+  "event": "Louisiana PSC meeting with possible votes on Entergy Louisiana’s application for generation and transmission to serve Meta’s Richland Parish data center (Docket U-37882)",
   "status": "Scheduled",
-  "note": "Not in force. The Federal Register public-inspection page for document 2026-25447, “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies” (RIN 0694-AK17), says the document is scheduled to be published on 12/15/2026. Rechecked 15 Dec 2026 SGT morning (still 14 Dec in the US): the Federal Register public-inspection API shows it filed 11 Dec 2026, 2:00 p.m. ET, last public-inspection issue 14 Dec 2026, and the published-documents API does not yet return it. The rule text says it is effective on the date of publication. The same document is the What’s new item.",
-  "src": "Federal Register public-inspection page and API, rechecked 2026-12-15 SGT: scheduled publication 2026-12-15 (US); not yet published at stamp",
-  "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+  "note": "Louisiana Public Service Commission agenda for its business and executive session on 16 Dec 2026, 9:00 a.m., Shreveport Convention Center, opened 16 Dec 2026 SGT. Exhibit 7 is a possible vote on late intervention filed by the Louisiana Landowners Coalition and others, and Exhibit 8 is a possible vote on a motion for approval of a settlement, both in Docket U-37882 (Entergy Louisiana application for certification of generation and transmission resources). Exhibit 6 is a possible vote on Entergy’s acquisition of the Cottonwood plant (U-37801). Verite News, 15 Dec 2026, says the application covers seven 754 MW gas plants, about $15 billion of generation, transmission and other infrastructure, for the Hyperion data center, which it says is expected to use 4,500 MW, and that landowners asked a court for an injunction with a hearing set for the same day. These are the application’s and Verite’s figures. An agenda item is a possible vote, not a decision.",
+  "src": "Louisiana PSC agenda for 2026-12-16 (official; possible vote); Verite News, 2026-12-15 (context, as reported)",
+  "url": "https://lpsc.louisiana.gov/docs/agenda/Dec_16_2026_Agenda.pdf"
  },
 {
   "date": "2026-12-17",
   "time": "Call 2:30 p.m. Mountain time (~05:30 18 Dec SGT)",
   "event": "Micron fiscal Q1 2027 earnings call",
   "status": "Confirmed",
-  "note": "Micron IR release dated 19 Nov 2026, reopened 15 Dec 2026 SGT. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
-  "src": "Micron IR, 2026-11-19, reopened 2026-12-15 SGT",
+  "note": "Micron IR release dated 19 Nov 2026, reopened 16 Dec 2026 SGT. The call is Thursday 17 Dec 2026 at 2:30 p.m. Mountain time. The release announces the call. It does not say whether the results go out before the call. The page still shows that date and that clock.",
+  "src": "Micron IR, 2026-11-19, reopened 2026-12-16 SGT",
   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
  },
 {
@@ -126,17 +127,26 @@ comingUp: [
   "time": "9:00 a.m. ET (~10:00 p.m. 17 Dec SGT)",
   "event": "Commerce Secretary Lutnick before Senate Banking on export controls",
   "status": "Confirmed",
-  "note": "Senate Banking hearings page, reopened 15 Dec 2026 SGT. The committee lists an open, hybrid hearing titled “Oversight of U.S. Export Controls” on Thursday 17 Dec 2026 at 9:00 a.m., in Hart Senate Office Building 216. The witness listed is Howard Lutnick, Secretary of Commerce. The December calendar on that page has no hearing on 10 Dec. A letter dated 14 Dec 2026 from Senators Warren, Kennedy, Banks and Kim asks him to commit in writing, before he appears, to actions including revoking or suspending active Nvidia export licences for China and Southeast Asian intermediaries; that letter is the What’s new item. The hearing has not been held.",
-  "src": "Senate Banking hearings page, reopened 2026-12-15 SGT (open session listed; not yet held)",
+  "note": "Senate Banking hearings page, reopened 16 Dec 2026 SGT. The committee lists an open, hybrid hearing titled “Oversight of U.S. Export Controls” on Thursday 17 Dec 2026 at 9:00 a.m., in Hart Senate Office Building 216. The witness listed is Howard Lutnick, Secretary of Commerce. The December calendar on that page has no hearing on 10 Dec. A letter dated 14 Dec 2026 from Senators Warren, Kennedy, Banks and Kim asks him to commit in writing, before he appears, to actions including revoking or suspending active Nvidia export licences for China and Southeast Asian intermediaries; that letter is the What’s new item. The hearing has not been held.",
+  "src": "Senate Banking hearings page, reopened 2026-12-16 SGT (open session listed; not yet held)",
   "url": "https://www.banking.senate.gov/hearings"
  },
 {
   "date": "2026-12-17",
+  "time": "9:30 a.m. CT (~11:30 p.m. 17 Dec SGT)",
   "event": "ERCOT to discuss the data-center reports at the PUCT open meeting",
   "status": "Confirmed",
-  "note": "ERCOT’s 10 Dec 2026 release says it will discuss the reports with the PUCT at its December 17 open meeting, then resume the Batch Zero study in January. The release does not print a clock. The PUCT agenda page was not opened. The meeting has not been held. The reports themselves are the What’s new item.",
-  "src": "ERCOT release, 2026-12-10 (no clock; meeting not yet held)",
-  "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+  "note": "ERCOT’s 10 Dec 2026 release says it will discuss the reports with the PUCT at its December 17 open meeting, then resume the Batch Zero study in January. The PUCT final agenda for Thursday 17 Dec 2026, 9:30 a.m., Commissioners’ Hearing Room, Austin, opened 16 Dec 2026 SGT, lists Project No. 59142, Review of ERCOT’s Interconnection Process for Large Loads (discussion and possible action), and Project No. 58000, Rulemaking to Update Wholesale and IOU Retail Transmission Cost Recovery in the ERCOT Region (recommended adoption order). A listed item may be discussed without a decision. The meeting has not been held. The reports themselves are the What’s new item.",
+  "src": "ERCOT release, 2026-12-10; PUCT final open-meeting agenda for 2026-12-17, opened 2026-12-16 SGT (meeting not yet held)",
+  "url": "http://ftp.puc.texas.gov/public/puct-info/agency/om/121726Final.pdf"
+ },
+{
+  "date": "2026-12-17",
+  "event": "SK hynix re-disclosure to the Korea Exchange on the reported Japan production base",
+  "status": "Reported",
+  "note": "ChosunBiz, 15 Dec 2026, 15:14 KST, says SK hynix told the Korea Exchange on 18 Sep that nothing had been confirmed about a new plant in Japan and that it would re-announce when details were confirmed or within three months, and that the scheduled re-announcement date is the 17th. The Korea Exchange filing was not opened. The Nikkei report on a Miyagi back-end plant is the What’s new item. A re-disclosure may again say nothing is confirmed.",
+  "src": "ChosunBiz, 2026-12-15 15:14 KST (reported date; KRX filing not opened)",
+  "url": "https://www.chosun.com/english/industry-en/2026/12/15/6TEI2NSG7FAJ5EPLRBBGSVYWAM/"
  },
 {
   "date": "2026-12-21",
@@ -158,8 +168,92 @@ comingUp: [
 
 ],
 
-// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (9–15 Dec 2026). url stays null only when a link is not verified.
+// Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (10–16 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+{
+  "date": "2026-12-15",
+  "layer": "semis",
+  "headline": "Federal Register: the BIS rule on backside-power-delivery design software and technology, large helium refrigeration and cryo-ECAD software is published and in force from 15 Dec; comments are due 16 Feb 2027 (interim final rule, in force)",
+  "detail": "An interim final rule that is now in force, not a proposal. Federal Register API record for document 2026-25447, “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies” (RIN 0694-AK17, Docket No. 260918-0010), checked 16 Dec 2026 SGT: publication date 15 Dec 2026, citation 91 FR 82664, type Rule. The DATES line reads: “This rule is effective December 15, 2026. Comments must be received by BIS no later than February 16, 2027.” The abstract says BIS is implementing a worldwide licensing requirement on large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology, adding four new ECCNs and revising four existing ones. The content of the rule is described in the 11 Dec item, which covered the public-inspection PDF before publication and is kept unchanged. This item adds only the publication, the effective date and the comment deadline.",
+  "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+  "src": "Federal Register API and document page for 2026-25447, publication date 2026-12-15, 91 FR 82664 (official; in force 15 Dec 2026; comments to 16 Feb 2027)"
+ },
+{
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T00:26:00-05:00",
+  "layer": "semis",
+  "headline": "Reuters, via CNBC: Nvidia has told Chinese customers it is suspending shipments of four chips it is allowed to sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December RTX Pro 5500 shipments (reported, sources)",
+  "detail": "Reported from two unnamed people, not a company statement. CNBC carrying Reuters, published Tue 15 Dec 2026, 12:26 a.m. EST, updated 5:17 a.m. EST. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D; the fourth is not named in that report (the South China Morning Post, 15 Dec, 7:00 p.m. HKT, lists the RTX Pro 5500 among four models, citing two people). The people did not say why shipments were paused or for how long. Nvidia did not immediately respond. Nvidia also told customers it cancelled planned December small-scale shipments of the RTX Pro 5500; one person said rack-level systems linking 256 cards were cancelled because their aggregate computing power would have exceeded U.S. export limits. Reuters says commercial RTX Pro 5500 deliveries had been expected from the first quarter of 2027, and that it reported in October that ByteDance, Alibaba and Tencent ordered more than 3 million RTX Pro 5500 cards with a combined sticker price above $35 billion (Reuters’ earlier report). Reuters cites Nvidia’s results for China and Hong Kong revenue of $11.05 billion in the quarter ended 25 Oct 2026, up from $2.97 billion a year earlier. No export rule changed with this report. The BIS rule that took effect on 15 Dec is a separate item; its listed items are helium refrigeration, cryo-ECAD software, resonator cavities and backside-power-delivery software and technology.",
+  "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+  "src": "Reuters via CNBC, published 2026-12-15 12:26 a.m. EST, updated 5:17 a.m. EST (reported; two unnamed sources; Nvidia did not comment); SCMP, 2026-12-15 7:00 p.m. HKT (fourth model)"
+ },
+{
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T16:51:00-05:00",
+  "layer": "semis",
+  "headline": "Market print: Nvidia closed at $119.18 on 15 Dec, down 3.6%, its lowest close since May 2025; Korea’s KOSPI had closed 2.36% lower at 5,010.04 (market print)",
+  "detail": "A market print, not a company event. The Motley Fool, RJ Fulton, 15 Dec 2026, 4:51 p.m. EST: Nvidia closed down 3.59% at $119.18 on volume of about 293.4 million shares, while AMD rose 1.78% to $415.79 and Broadcom 0.53% to $349.95; the S&P 500 fell 1.29% to 6,894 and the Nasdaq Composite 0.87% to 23,106. CNBC (Shikhar Gupta; page updated 15 Dec, relative clock) prints the same $119.18 close and calls it the lowest since May 2025, and says the median LSEG price target is $230 (analyst figure). Seoul Economic Daily, 16 Dec 2026, 08:33 KST, prints $119.22 for the same close (a 4-cent gap, not reconciled; $119.18 is used) and says the KOSPI closed 15 Dec at 5,010.04, down 121.20 points or 2.36%. Intraday 16 Dec Asian moves are not used.",
+  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+  "src": "The Motley Fool, 2026-12-15 4:51 p.m. EST; CNBC, 2026-12-15 (updated; relative clock); Seoul Economic Daily, 2026-12-16 08:33 KST (market prints; not checked against an exchange feed)"
+ },
+{
+  "date": "2026-12-15",
+  "layer": "capex",
+  "headline": "Macquarie Technology: Anthropic signs a 15-year lease as sole tenant of the 55 MW IC3 SuperWest data centre in Sydney, with about A$230 million of annual EBITDA expected once fully operational (company)",
+  "detail": "A signed lease for a facility being fitted out, not an operating 55 MW site. Macquarie Technology Group ASX investor presentation, 15 Dec 2026 (document title “IC3 SuperWest - 55MW customer contract and funding”). Anthropic is the sole tenant for the full capacity of one building, IC3 SuperWest, for an initial 15-year term with customer renewal options. Delivery is in three phases: billing expected from June 2027 and September 2027, and the final 36 MW phase targeted by the end of FY28; core and shell plus an initial 7 MW fit-out were completed in September 2026, and the company says all end-state power has been energised. Expected contribution is about A$230 million of annual accounting EBITDA once fully operational, with about A$190 million of cash base-rent billings in the first 12 months with all phases billing. The build cost is about A$1.1 billion, of which A$350 million has been incurred; debt facilities were amended and upsized by A$450 million to A$950 million (subject to customary conditions); FY27 IC3SW capex guidance is A$420–470 million. Total end-state capacity of the three-building Macquarie Park campus rises to 73 MW from 65 MW. Reuters (via Investing.com, 15 Dec) puts the deal at more than A$3 billion ($1.9 billion); that total is Reuters’, not printed in the deck.",
+  "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vvcl8bbkjss.pdf",
+  "src": "Macquarie Technology Group ASX presentation, 2026-12-15 (company; lease signed; capacity phased to FY28); Reuters via Investing.com, 2026-12-15 (deal value)"
+ },
+{
+  "date": "2026-12-15",
+  "layer": "capex",
+  "headline": "Bloomberg, via TheFly: Anthropic will pay any interest above about 8.6% on TeraWulf’s proposed $5.25 billion of notes for the Kentucky campus it is to lease; early talk put the yield near 11% (reported, sources)",
+  "detail": "Reported from people familiar with the matter; not a priced deal. TheFly, 15 Dec 2026, summarising Bloomberg (Aaron Weinman and Gowri Gurumurthy): TeraWulf told investors it will pay a yield of 8.6% and no more, with Anthropic paying anything above that, and preliminary pricing talk put the yield around 11%. The offering itself is company-announced: TeraWulf release, 14 Dec 2026, 7:20 a.m. EST (GlobeNewswire), says subsidiary Raylan Finance LLC intends to offer $5.25 billion of senior secured notes due 2031 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings under a 20-year lease with Anthropic, subject to market conditions; it refers to a “credit support provider” without naming it. The Kentucky PSC suspension of a different TeraWulf agreement (Muskie, 10 Dec item) is separate. The notes had not priced at stamp.",
+  "url": "https://www.tipranks.com/news/the-fly/anthropic-to-cover-part-of-interest-on-data-center-financing-bloomberg-says-thefly-news",
+  "src": "TheFly via TipRanks, 2026-12-15, citing Bloomberg (reported; unnamed sources); TeraWulf release (GlobeNewswire), 2026-12-14 7:20 a.m. EST (company; proposed offering, not priced)"
+ },
+{
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T15:14:00+09:00",
+  "layer": "memory",
+  "headline": "Nikkei, via ChosunBiz: SK hynix is coordinating with Seoul and Tokyo on a first back-end (packaging and test) plant in Miyagi Prefecture, several hundred billion yen, with plans to be announced in 2027; SK hynix says nothing is confirmed (reported)",
+  "detail": "A reported plan, not an announced investment. ChosunBiz, 15 Dec 2026, 15:14 KST, citing Nikkei of the same day. Nikkei says SK hynix narrowed candidate sites to Miyagi and is consulting both governments, aiming to announce specific plans in 2027, with investment of several hundred billion yen; no construction start date is set, and the Korean government’s understanding is described as a prerequisite. The local site is about 300,000 square metres in the Second Sendai North Core Industrial Complex in Ohira. SK hynix is quoted: it is reviewing various measures including additional production bases, “but nothing has been confirmed at this point.” ChosunBiz says SK hynix’s 18 Sep reply to a Korea Exchange inquiry promised a re-announcement within three months, due on 17 Dec (that date is in Coming up).",
+  "url": "https://www.chosun.com/english/industry-en/2026/12/15/6TEI2NSG7FAJ5EPLRBBGSVYWAM/",
+  "src": "ChosunBiz, 2026-12-15 15:14 KST, citing Nikkei 2026-12-15 (reported; company says nothing confirmed; Nikkei not opened)"
+ },
+{
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T01:05:00-05:00",
+  "layer": "power",
+  "headline": "ABB: $200 million to expand European production of low-voltage power equipment and DC power architectures for data centers, including about $110 million at Frosinone, Italy (company)",
+  "detail": "A manufacturing-capacity investment, not a data-center project. ABB release (GlobeNewswire), Zurich, 15 Dec 2026, 01:05 ET. ABB is investing $200 million across Bulgaria, Finland, France, Germany, Italy, Switzerland, the Czech Republic and Sweden for circuit breakers, low-voltage switchgear, switches, UPS systems (including HiPerGuard medium-voltage UPS) and its Infinitus direct-current portfolio, citing demand from data centers and industrial electrification. About $110 million expands the Frosinone circuit-breaker centre, with a new 20,000-square-metre building scheduled to open in Q1 2028; about $90 million goes to the other factories. ABB says it announced a separate $200 million for medium-voltage products in Europe earlier in 2026.",
+  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421300/0/en/abb-invests-200-million-in-european-production-to-support-data-centers-and-industrial-electrification.html",
+  "src": "ABB release (GlobeNewswire), 2026-12-15 01:05 ET (company)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "semis",
+  "headline": "Sen. Hawley introduces the No AI Chips to China Act, which would bar exports of AI technology and chips to China and data-center services to Chinese AI (bill introduced; not law)",
+  "detail": "A bill, not an enacted control. Senator Josh Hawley’s release, Monday 14 Dec 2026, says he introduced the No AI Chips to China Act that day. As the release describes it, the bill would prohibit the export or diversion of AI intellectual property and technology, including chips, to China; prohibit direct or indirect support, including data center services, to Chinese AI; prohibit American companies from conducting AI research in China or with Chinese companies; and prohibit U.S. persons from investing in Chinese AI development. Search results list it as S. 5950, referred to the Senate Banking Committee; the Congress.gov page timed out and was not read. The bill text was not opened. It has not passed either chamber.",
+  "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+  "src": "Sen. Hawley release, 2026-12-14 (bill introduced; not law; bill text and Congress.gov page not opened)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "Firebird and Pampa Energía: an AI campus at Loma de la Lata, Argentina, put at over $10 billion at full buildout, starting at 35 MW in 2027 with potential for 780 MW; US EXIM issued a Letter of Interest for up to $3.5 billion (company plan; not a financing commitment)",
+  "detail": "A plan with a non-binding letter, not committed financing or an operating site. Firebird release dated 14 Dec 2026 (Miami, at the G20 Leaders’ Summit). The campus at Pampa Energía’s Loma de la Lata site in Neuquén would be designed, built and operated by Firebird, with an estimated investment of over $10 billion at full buildout. It would begin with a 35 MW data center that could become operational in 2027, with the potential to expand to 780 MW by the end of 2027 (the release does not say whether that is IT load). The Export-Import Bank of the United States issued a Letter of Interest for up to $3.5 billion in potential financing for the first phase under its ExportSI initiative; the release describes it as signalling willingness to consider financing. IntelliNews (15 Dec) notes EXIM’s standard wording that a letter of interest does not represent a financing commitment and that, per Bloomberg, no customer or anchor tenant has been disclosed.",
+  "url": "https://firebird.ai/news-argentina-and-the-united-states-back-us-10-billion-ai-computing-campus-by-firebi.html",
+  "src": "Firebird release, 2026-12-14 (company plan; EXIM letter of interest, not a commitment); IntelliNews, 2026-12-15 (context)"
+ },
+{
+  "date": "2026-12-14",
+  "layer": "capex",
+  "headline": "Memphis Report: Shelby County commissioners advance a data-center permit pause for unincorporated areas 9–3 on second reading; a third reading is still needed (proposal advancing; not enacted)",
+  "detail": "A local measure still short of final passage. Memphis Report, 14 Dec 2026, from the commission’s meeting video: the ordinance, item 28, passed second reading 9–3 and goes to a third reading, for which no date is set; the commission adjourned to 11 Jan 2027. It would bar the county from accepting, processing or issuing zoning, land-use, building and related infrastructure permits for data centers in unincorporated Shelby County; the earlier text capped the pause at 12 months, and the substitute’s duration and exemptions were not confirmed. The planning division told commissioners on 9 Dec it had no current data-center applications in unincorporated areas. Memphis Report says xAI’s two Memphis campuses are inside the city, so the measure would not cover them; this item does not treat any site as delayed or cancelled.",
+  "url": "https://memphisreport.com/2026/12/14/shelby-county-commission-data-center-moratorium-second-reading-9-3-dec-14-2026/",
+  "src": "Memphis Report, 2026-12-14 (second-reading vote from meeting video; not enacted)"
+ },
 {
   "date": "2026-12-14",
   "layer": "capex",
@@ -291,6 +385,14 @@ whatsNewThisWeek: [
  },
 {
   "date": "2026-12-11",
+  "layer": "power",
+  "headline": "PUCT approves the Comanche Peak–Amazon net metering arrangement for an approximately 1,200 MW data-center load beside the nuclear plant, with a 30-minute curtailment condition (final order; load not yet energized)",
+  "detail": "A regulatory approval, not an operating load. Public Utility Commission of Texas order in Docket No. 59399, filed 11 Dec 2026, 11:56 a.m.: the Commission approves the net metering arrangement between Comanche Peak Power Company LLC (Vistra) and Amazon Data Services, subject to conditions. The order describes an approximately 1,200 MW Amazon load co-located with the roughly 2,400 MW Comanche Peak plant in Somervell County, netted against plant output, with Amazon-owned backup generation and no retail grid service. Under the amended Condition 1, within 30 minutes of an ERCOT instruction during an actual or anticipated transmission emergency or Energy Emergency Alert, the Amazon load must fully curtail and the plant must make its available capacity available to ERCOT. The order says the load is not projected to reach its full 1,200 MW until fall 2031, and requires a joint application on whether to keep the conditions 36 to 60 months after the order. DCD, 14 Dec, adds that delivery is expected to start in Q4 2027 and that the campus is an up to $5 billion, 18-building AWS project (DCD’s figures). Added late: missed in the 12–15 Dec refreshes.",
+  "url": "https://interchange.puc.texas.gov/Documents/59399_106_1708981.PDF",
+  "src": "PUCT order, Docket 59399, filed 2026-12-11 11:56 a.m. CT (official; approved with conditions); DCD, 2026-12-14 (timing and cost, as reported)"
+ },
+{
+  "date": "2026-12-11",
   "published_at": "2026-12-11T07:30:00-05:00",
   "layer": "capex",
   "headline": "Soluna and Applied Digital close their Dorothy 3 joint venture; ChronoScale signs a 10-year lease for 52+ MW of planned critical IT near Silverton, Texas, about $1.053 billion in base rent (company; not operating)",
@@ -355,6 +457,14 @@ whatsNewThisWeek: [
   "detail": "A company post, not a new permit and not capacity that is operating. Amazon, 11 Dec 2026, no clock: “Amazon is investing $3 billion to build a new data center campus in Sidney, Ohio, creating at least 75 direct jobs and supporting hundreds more in the broader community.” The post says the agreement with the City of Sidney includes $50 million in direct payments, of which the company provided $4 million up front earlier this year, and that it has provided $150,000 in community grants. It says the Shelby County campus will include seven buildings, each with backup generators, and that Amazon has applied for an air-quality permit from the Ohio EPA for those generators. It says the generators run roughly 10 hours per year, mostly for required maintenance testing, and that the company installs Tier 4 emission controls. The post does not print a megawatt, and none is used. It does not use the name Project Galaxy. No megawatt is described as energized.",
   "url": "https://press.aboutamazon.com/aws/2026/12/how-amazon-is-protecting-air-quality-in-shelby-county-ohio",
   "src": "Amazon press post, 2026-12-11 (no clock). Company statement. No megawatt on the page. Not described as operating."
+ },
+{
+  "date": "2026-12-10",
+  "layer": "racks",
+  "headline": "IDC: worldwide server vendor revenue hit a record $227.6 billion in Q3 2026, up 97.3% year on year; GPU-accelerated servers were $130.4 billion (research data)",
+  "detail": "Research-firm tracker data, not company-reported results. IDC Worldwide Quarterly Server Tracker release, Boston, 10 Dec 2026. Q3 2026 vendor revenue was $227.6 billion, up 97.3% from $115.4 billion a year earlier and 36.8% from Q2’s $166.3 billion record. Unit shipments rose 30.7% to 5.52 million and average selling prices rose 51.0%; GPU-server ASPs rose from about $138,800 to about $213,900, and IDC cites DRAM and NAND pricing and component allocation. GPU-accelerated servers were $130.4 billion (+88.6%, 57.3% of revenue), other accelerated $27.3 billion (+134.0%), non-accelerated $69.9 billion (+102.2%). Non-x86 servers reached $110.9 billion, 48.7% of revenue. The United States was $157.6 billion (+109.2%). Dell led with 14.0% share ($31.97 billion, +243.7%), then Supermicro 7.9% (+301.6%), Lenovo 5.1%, HPE 3.3% and IEIT Systems 2.2%; ODM Direct was $119.3 billion (+71.0%), its share down to 52.4% from 60.5%. Added late: missed in the 11–15 Dec refreshes.",
+  "url": "https://www.idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/",
+  "src": "IDC Worldwide Quarterly Server Tracker release, 2026-12-10 (research data; not company-reported)"
  },
 {
   "date": "2026-12-10",
@@ -464,125 +574,6 @@ whatsNewThisWeek: [
   "detail": "A city-commission vote as reported, not a Cameron County abatement and not a plant that is operating. MyRGV, Nadia Tamez-Robledo, 10 Dec 2026, no clock. City commissioners on Wednesday approved two deals that grant SpaceX a 10-year tax abatement on a data center. Mayor Bobby Peden and Commissioner Haley Ruvalcaba approved the measures in 2-0 votes. The paper says SpaceX will invest at least $5 billion and create 100 full-time jobs in the city by 2030, and will pay the city $556 million in 26 payments through 2051. It says SpaceX will give the city $15 million on signing, that payments will increase by 3% each year, and that the final payment will be $29.6 million in 2051. Commissioners also passed a resolution of their intention to eliminate municipal taxes next year. The paper says tax rates of other government entities, including the county, will not be affected. It says Cameron County commissioners last month voted 3-2 against scheduling a public hearing on a county abatement for the 444-acre property. That county vote is background. It is not this city vote. The paper says SpaceX has said the project will involve $24 billion in initial investments. That $24 billion is attributed to SpaceX, not calculated here. No megawatt is in the article, and none is treated as energized.",
   "url": "https://myrgv.com/local-news/2026/12/10/starbase-approves-tax-abatement-deal-for-spacex-data-center/",
   "src": "MyRGV, 2026-12-10 (no clock). Reported 2-0 city vote on Wednesday 9 Dec. Not a county abatement and not operating capacity."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T14:39:00+08:00",
-  "layer": "racks",
-  "headline": "Taiwan ODMs’ November revenue: Wistron NT$560.9 billion (+99.86%), Quanta NT$370.2 billion (+91.89%), Wiwynn NT$171.6 billion (+77.08%) year on year (company monthly sales as reported)",
-  "detail": "Monthly sales figures as reported, citing the companies; the exchange filings were not opened. Taiwan News, Charlotte Lee, 9 Dec 2026, 14:39, citing CTEE. Wistron reported November revenue of NT$560.9 billion, up 99.86% from a year earlier, and January–November revenue of NT$3.85 trillion, up 99.57%; it expects AI-server demand to drive December growth and a record fourth quarter. Quanta reported November revenue of NT$370.2 billion, up 91.89%, its third-highest month, and NT$3.68 trillion for 11 months, up 99.05%. Wiwynn reported NT$171.6 billion, up 77.08%, its second-highest month, and NT$1.33 trillion for 11 months, up 56.67%. The article’s AI-server-mix figures for next year (85% to 90% of Quanta’s server revenue, 60% of Wiwynn’s revenue) are projections and are not used as results. Foxconn’s November sales were released before this window and are not included.",
-  "url": "https://www.taiwannews.com.tw/news/6486572",
-  "src": "Taiwan News, 2026-12-09 14:39, citing CTEE (company monthly revenue as reported; MOPS filings not opened)"
- },
-{
-  "date": "2026-12-09",
-  "layer": "net",
-  "headline": "Coherent’s CEO: a further multibillion-dollar PhotonLink design win, on top of the $20 billion agreement (conference remarks; no press release found)",
-  "detail": "Remarks at a conference, as transcribed, not a Coherent press release. Investing.com’s transcript of the Barclays 24th Annual Global Technology Conference, header “Wednesday, 09 December 2026,” page published 9 Dec 2026, 05:05 p.m., zone not printed, so that clock is not used as a publication time. Jim Anderson, chief executive, said: “In fact, we recently just won another design win on the platform. This is a new design win with, again, with a major data center customer, NPO, leverages our, again, our high-power CW laser. Multi-billion-dollar new design win.” He then said, of the $20 billion agreement, “The one that I just mentioned is in addition to that,” and that the $20 billion over five years is anchored on the ultra-high-power 400 milliwatt CW laser and also uses other PhotonLink components. On the ramp he said that in the March quarter Coherent expects “over $100 million of revenue on PhotonLink,” and that “in the December quarter next year” it expects “an annualized run rate of $1 billion or more in PhotonLink.” A summary line on the same page that puts that run rate in December 2025 is the summary’s. It is not his sentence, and it is not used. Coherent’s newsroom list, opened the same check, showed a 7 Dec notice that the CEO and CFO would attend the conference, and no design-win release. No customer is named.",
-  "url": "https://www.investing.com/news/transcripts/coherent-at-barclays-tech-conference-demand-stays-strong-as-margins-rise-93CH-5077639",
-  "src": "Investing.com transcript, Barclays conference, header 2026-12-09; page published 2026-12-09 05:05 p.m. (zone not printed, so no publication clock). Coherent newsroom had no design-win release. Conference remarks."
- },
-{
-  "date": "2026-12-09",
-  "published_clock": "2026-12-09T23:53:00",
-  "layer": "capex",
-  "headline": "Herald Review and Tucson Sentinel: Cochise County planning commissioners approved a SpaceX land-use permit 7-2 (reported; not a supervisors’ final approval)",
-  "detail": "A planning-commission vote as reported, not a Board of Supervisors approval and not a campus that is under construction. The Herald Review, Matt Hickman, 9 Dec 2026, no clock: the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed campus near the Apache Generating Station, after an almost 10-hour meeting. The readable portion says the approval adds net-zero water use and prohibits evaporative spray cooling and misting. A later block on that page was garbled and was not used. Tucson Sentinel, Paul Ingram, posted 9 Dec 2026, 11:53 p.m., zone not printed, says the zoning commission approved the proposed data center and describes “the 6-gigawatt facility.” That 6-gigawatt figure is the paper’s. The same article says Arizona Attorney General Kris Mayes’s letter asked how the company would source up to 6 gigawatts. It says commissioners John Benedict and Christine Zoumis were the no votes in the account of who opposed a continuance, and that the approval vote was 7-2. It says a motion to continue failed 3-6, and a motion for additional conditions also failed 3-6. The story ends with people preparing for a further fight, “including an appeal.” It does not say an appeal was filed, and it does not say the Board of Supervisors has approved the project. A county minutes page was not opened. No megawatt is described as energized. Herald Review: https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
-  "url": "https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote/",
-  "src": "Herald Review, 2026-12-09 (no clock); Tucson Sentinel, posted 2026-12-09 11:53 p.m. (zone not printed). Reported planning-commission vote. Not a Board of Supervisors approval. County minutes were not opened."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T16:41:29-05:00",
-  "layer": "semis",
-  "headline": "NVIDIA: the delayed Q3 FY27 10-Q discloses SEC, Justice and Commerce inquiries, a Megaspeed grand-jury subpoena, and a review of Taiwan deliveries to one customer (company filing)",
-  "detail": "The quarterly report, filed after the 4 Dec Form 12b-25. That late notice is outside this window and is not restated. NVIDIA Corporation, Form 10-Q for the quarter ended 25 Oct 2026. The EDGAR index says filing date 2026-12-09 and acceptance 2026-12-09 16:41:29, and it does not label the zone. CNBC’s story on the filing is timestamped 4:42 p.m. EST, so this feed reads the acceptance as 4:41 p.m. Eastern. In the contingencies note the company says that in December 2025 the U.S. Attorney’s Office for the Northern District of California served NVIDIA with a grand jury subpoena seeking information concerning Megaspeed and related entities and individuals, that NVIDIA has produced documents and is continuing to respond, including to follow-up requests. It says government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions, and actions, internal controls, the board’s decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or public disclosures. A separate paragraph says: “We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties.” The filing does not name that customer, a product, a unit count, or a fine. The same filing says supply and capacity commitments were $390 billion as of 25 Oct 2026. That figure is a commitment total in the filing. It is not a new capex guide.",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-  "src": "NVIDIA Form 10-Q, quarter ended 2026-10-25. EDGAR index acceptance 2026-12-09 16:41:29 (zone not labeled; read as Eastern because CNBC timestamps the filing story 4:42 p.m. EST). Company filing."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T16:17:56-05:00",
-  "layer": "semis",
-  "headline": "Broadcom: Q4 FY26 revenue $35.4 billion and AI semiconductor revenue $22.3 billion; FY27 AI revenue guidance raised to $125 billion (company, and the call)",
-  "detail": "Reported results, then management’s words on the call. The $125 billion figure is not in the press release. Broadcom’s release dated 9 Dec 2026 is Exhibit 99.1 to the Form 8-K. The EDGAR index acceptance time is 2026-12-09 16:17:56. StockTitan labels that acceptance 4:17 p.m. EST. The release itself does not print a clock. Fourth-quarter revenue was $35,442 million. The release rounds that to $35.4 billion, up 97 percent from the year-ago quarter. Hock Tan, president and CEO, is quoted: “In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,” and “The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion.” Amie Thuener, CFO, is quoted that consolidated revenue grew 97 percent year-over-year to $35.4 billion, non-GAAP EPS grew 100 percent to $3.91, and “We expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year,” with non-GAAP operating margin maintained at 66 percent. On the call, as transcribed by Investing.com, Tan said: “For full fiscal year 2027, we are raising our AI revenue guidance to $125 billion, up from our prior guidance of $115 billion.” He also said that in Q1 2027 “we expect our AI revenue to be $26 billion, up 209% year-over-year.” Reuters, as carried by Investing.com, says the company raised its fiscal 2027 AI semiconductor revenue forecast to $125 billion from $115 billion. That is the wire’s noun. Tan’s sentence says “AI revenue guidance.” Thuener, on the same transcript, said fiscal 2026 semiconductor revenue was $75 billion, up 103 percent, “driven by AI growth of 188% to $58 billion.” She said residual-value-guarantee exposure was $1.5 billion at 1 Nov 2026 and is expected to be approximately $50 billion at the end of fiscal 2027, and that two such agreements have been signed. Those guarantee figures are her words on the transcript. They are not a line in the press release opened here. The prior about-$115 billion FY27 figure was the Q3 call guide already on this dashboard. This item is the Q4 result and the raise. The results are no longer in Coming up. Transcript: https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811 Reuters via Investing.com: https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
-  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-  "src": "Broadcom press release, Exhibit 99.1, 9 Dec 2026 (no clock on the release); SEC acceptance 2026-12-09 16:17:56, labeled 4:17 p.m. EST by StockTitan. Investing.com transcript of the call (FY27 $125 billion is Tan’s sentence). Not in the press release."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T09:30:00-05:00",
-  "layer": "power",
-  "headline": "Low Carbon: final investment decision on the 400 MW Broadwing plant in Decatur, to supply Google and ADM (company; $2.9 billion is Bloomberg, reported)",
-  "detail": "A final investment decision, not a plant that is operating. Low Carbon Infrastructure and I Squared Capital, press release via PR Newswire, 9 Dec 2026, 09:30 ET: a final investment decision on Broadwing Energy, a natural-gas heat and power plant with integrated carbon capture in Decatur, Illinois. The release says financing is secured, permits are issued, major equipment is procured and construction is underway. When commercial operation begins in 2030, the plant will supply approximately 400 megawatts of electricity to Google and Archer-Daniels-Midland, and more than 1.5 million pounds of steam an hour to ADM. It will capture more than 90 percent of its carbon dioxide and store more than 2 million tons a year. The release calls the project a multibillion-dollar investment and says it is expected to generate more than $1 billion in economic benefits, including an estimated 650 full-time construction jobs over the next four years. It does not print $2.9 billion. It says LCI signed long-term agreements with Google for power and with ADM for power, steam, and CO2 transportation and storage, and that the Google agreement was executed in 2025. Kiewit Power Constructors is the contractor. Mitsubishi Power Americas will supply M501JAC gas turbines. Crain’s Chicago Business, 9 Dec 2026, 12:15 p.m. CST, carries Bloomberg by Dawn Lim: an I Squared-owned developer secured $2.9 billion in financing; Google will purchase most of the power from the 400 megawatt plant through the grid; people familiar with the matter said a consortium led by Mizuho and Mitsubishi UFJ provided the loan, priced at 225 basis points above benchmark. Bloomberg says construction is expected to finish by early 2030 and the plant to be fully online by mid-2030. The $2.9 billion, the spread, and that tighter timing are Bloomberg’s, not the company release. No megawatt is described as energized. Crain’s: https://www.chicagobusiness.com/technology/ccb-google-data-center-decatur-illinois-deal-20261209/",
-  "url": "https://www.prnewswire.com/news-releases/low-carbon-infrastructure-and-i-squared-capital-declare-final-investment-decision-and-commit-to-build-broadwing-energy-a-landmark-carbon-capture-power-plant-in-illinois-302961023.html",
-  "src": "Low Carbon Infrastructure press release, PR Newswire, 2026-12-09 09:30 ET (company; no $2.9 billion). Bloomberg via Crain’s, 2026-12-09 12:15 p.m. CST (reported financing)."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T09:00:00-05:00",
-  "layer": "capex",
-  "headline": "Giga Energy: $465 million in new financing for turnkey AI data centers, and a powered-land pipeline it puts at 7.4 GW by 2030 (company; not operating IT)",
-  "detail": "Company financing, not IT load that is operating. Giga Energy, GlobeNewswire, 9 Dec 2026, 09:00 ET: $465 million in new financing to accelerate turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors. The release says the company can deliver turnkey AI data centers in as fast as nine months. It says Giga owns or holds exclusive rights to 14 utility-approved powered land sites, with more than 7 gigawatts ramping over the next four years: 1.2 gigawatts by the end of 2027, 2.5 by the end of 2028, 3.2 by the end of 2029 and 7.4 by the end of 2030. Those figures are the company’s description of powered-land rights and a pipeline. A separate sentence says Giga has already delivered more than 8 GW of power and cooling infrastructure, including transformers, switchgear, chillers and direct-to-chip liquid cooling. That 8 GW is equipment the release says has been delivered. It is not 8 GW of operating data-center IT. The release does not split the $465 million into equity and debt and does not print a valuation. A split and a $1.93 billion valuation seen only in secondary accounts were not used. A Susquehanna forecast quoted in the release was not used.",
-  "url": "https://www.globenewswire.com/news-release/2026/12/09/3418274/0/en/giga-energy-raises-465m-to-deliver-turnkey-ai-data-centers-faster-and-accelerate-time-to-intelligence.html",
-  "src": "Giga Energy, GlobeNewswire, 2026-12-09 09:00 ET (company; powered-land pipeline, not operating IT load)"
- },
-{
-  "date": "2026-12-09",
-  "layer": "capex",
-  "headline": "EdgeConneX: about €3 billion for a Vaasa campus; construction began in Q2 2026, capacity planned for 2028 and 2029 (company; not operating)",
-  "detail": "A company plan, with construction already started, not capacity that is operating. EdgeConneX, dateline Vaasa, 9 Dec 2026, no clock: an investment of approximately €3 billion in a data center campus in Vaasa, Finland, for high-performance computing, cloud, and AI workloads. Following permit approval, construction commenced in Q2 2026, to deliver capacity in 2028 and 2029. Once fully operational, the campus is expected to support approximately 250 direct jobs and could support an additional estimated 400 indirect jobs. Those job figures are the company’s expectations. The mayor of Vaasa is quoted that the city has been following the construction work. The release does not print a megawatt. No megawatt is described as energized.",
-  "url": "https://www.edgeconnex.com/news/press-releases/edgeconnex-enters-finland-with-e3-billion-investment-in-vaasa-data-center-campus/",
-  "src": "EdgeConneX, dateline 2026-12-09 (no clock). Company plan; construction started Q2 2026; not operating capacity."
- },
-{
-  "date": "2026-12-09",
-  "layer": "capex",
-  "headline": "Brussels Times: Wallonia refused Google’s revised Feluy permit; the revised plan is put at 160 MW, up from 62 MW (refusal of a revision; appeal open)",
-  "detail": "A refusal of a revised permit, not a finding that every Google site in Belgium is cancelled. The Brussels Times, Wednesday 9 Dec 2026, no clock. Wallonia refused planning permission for a Google data centre in the Feluy business park in Hainaut. Nicolas Yernaux, spokesperson for the Walloon public administration, said the municipalities of Écaussinnes and Seneffe were informed on Tuesday and Google was notified on Wednesday. The permit granted in 2024 provided for three buildings. The revised proposal is one structure. The paper says 13 of 21 hectares would be sealed, which the authorities regard as more than 60 percent of the plot and excessive. It says required power rose from 62 megawatts to 160 megawatts, and it calls that an increase of 170 percent. The 170 percent is the paper’s. Google has 20 calendar days to respond and lodge an appeal. The minister for spatial planning would then rule. Google was not immediately available for comment. Yernaux also referred to permitting problems at another data centre under construction in Aiseau-Presles. That is a different site, and this refusal is not treated as a cancellation of it, or of the Saint-Ghislain centre pictured on the page. No election result is used.",
-  "url": "https://www.brusselstimes.com/belgium/2442802/wallonia-rejects-building-permit-google-data-centre-hainaut",
-  "src": "The Brussels Times, 2026-12-09 (no clock). Refusal of a revised permit; 20-day appeal; not a cancellation of every Google site in Belgium."
- },
-{
-  "date": "2026-12-09",
-  "layer": "capex",
-  "headline": "Sen. Hawley introduced a one-year AI data-center moratorium bill, for facilities of 20 MW or more, unless conditions are met (proposal, not law)",
-  "detail": "A bill a senator’s office says it introduced, not a statute. Sen. Josh Hawley’s office, Wednesday 9 Dec 2026, no clock: the Moratorium on AI Data Centers Act would impose a one-year moratorium on construction of new AI data centers or upgrades of existing ones unless five conditions are met. Those conditions, as the office lists them, are a state public-utility-commission assurance that the data center pays electricity, water and other utility costs for the life of the service agreement; eminent-domain compensation at 150 percent of fair market value; local hearings; public disclosure of financial incentives; and a ban on NDAs that block review before local approval. The bill PDF posted by the office is in draft form. The header reads “S. ll” and “referred to the Committee on” with the committee left blank. No bill number is printed. A Congress.gov number was not found on this check. The text defines an AI data center as a facility, or co-located group, whose primary purpose is housing equipment for AI training or inference and whose maximum rated power capacity or total peak power load is 20 megawatts or more. The moratorium in the text would run for one year beginning on the date of enactment, and would not apply where the exception is met. It is not in force. The Hill, 9 Dec 2026, 3:38 p.m. ET, reports the introduction. A sentence elsewhere about ballot initiatives was not checked against election results and is not used. No campus is treated as paused because of this proposal. Bill text: https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf The Hill: https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/",
-  "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
-  "src": "Sen. Josh Hawley’s office, 2026-12-09 (no clock; proposal, not law). The posted PDF has no bill number. The Hill, 2026-12-09 3:38 p.m. ET."
- },
-{
-  "date": "2026-12-09",
-  "layer": "capex",
-  "headline": "DCD: Adriatic DC plans a 1 GW campus in Puglia and says the first-phase grid connection is now 500 MW (plan; capital not committed)",
-  "detail": "A developer’s plan, as reported, not a final investment decision and not capacity that is operating. Data Center Dynamics, Cristina Lago, 9 Dec 2026, no clock. Adriatic DC said it plans to begin construction next year of a 1 GW AI data-center campus in Puglia, southern Italy, on a 22-hectare brownfield in Bari’s former tobacco-factory area, with five buildings. The company said it applied in August under Italy’s Special Economic Zone fast-track procedure. It said the first phase was originally planned with a 200 MW grid connection and has been scaled to 500 MW, and that the connection is already secured with Terna. It also plans a connection to an existing 800 MW combined-cycle gas plant near the site for bridge and backup power. Construction is planned for Q3 2027, subject to planning permission and anchor customers. Adriatic DC told DCD that an approximately €2 billion figure is the estimated total investment for the full 1 GW campus across phases, and that the capital has not been committed. The quotation is: “Capital for each phase will be committed at final investment decision, together with the tenant and the infrastructure investors who will build and operate that phase.” The company said discussions with hyperscalers, neoclouds, operators and investors are confidential. Two further campuses in Brindisi are described as still in engineering and are not this 1 GW. A gross-floor-area pair on the page, about 502,000 sq ft and 153,000 sqm, does not match, so neither figure is used. No megawatt is described as energized.",
-  "url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
-  "src": "Data Center Dynamics, 2026-12-09 (no clock), quoting Adriatic DC. Plan only. Capital not committed. Not operating."
- },
-{
-  "date": "2026-12-09",
-  "layer": "power",
-  "headline": "IEEE Spectrum: Nvidia and Emerald AI’s 96 MW Aurora hall in Manassas is described as starting in early 2027, able to cut demand about 20% (planned, not operating)",
-  "detail": "A magazine feature about a facility that is not operating. IEEE Spectrum, Emily Waltz, 9 Dec 2026. The page does not print an absolute clock. A comment on the page is dated 09 Dec 2026. The article says the Aurora data center in Manassas, Virginia, will begin operating in early 2027 and reach full operation in 2027, and it calls the facility 96 megawatts. It says the hall will reduce electricity demand by about 20 percent when the grid is strained, by pausing, delaying or slowing workloads rather than switching to on-site backup generation. A later sentence says that when it is completed, Aurora is expected to be able to cut demand by 20 percent when Dominion Energy or PJM signals a need. That 20 percent is the article’s expectation. It is not a measured result from an operating hall. Ayse Coskun, Emerald AI’s chief scientist, is the source of the sentence that early results are expected in March. The article does not print a year on that sentence. It says Nvidia will be the tenant as well as the GPU supplier, the design follows Nvidia’s DSX Flex architecture, and compute will be brought onto the grid 8 MW at a time. Christopher Callaghan of PJM is quoted that the approach has not been seen at this scale. The article does not say the facility is operating. An October 2025 Emerald AI post seen in search was not opened and is not the source of the 2027 date. No delay is inferred from it.",
-  "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-  "src": "IEEE Spectrum, Emily Waltz, 2026-12-09 (no absolute clock; a comment on the page is dated 09 Dec 2026). Planned, not operating. The 20 percent is the article’s expectation."
- },
-{
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T18:01:00+09:00",
-  "layer": "power",
-  "headline": "Nikkei: Google signed a hydro virtual PPA with TEPCO and Sumitomo for data centers in Japan, sources say (reported; megawatts not in the portion opened)",
-  "detail": "Reported by Nikkei, from sources, not a Google, TEPCO or Sumitomo release. Nikkei Asia, Kento Hirashima and Shimpei Nakamura, 9 Dec 2026, 18:01 JST. The sentence that loaded says Google has signed a virtual power purchase agreement for hydroelectric power with Sumitomo Corp. and Tokyo Electric Power Co. Holdings to supply its data centers in Japan, sources told Nikkei. The rest of the English article did not load. The photo caption says the utility plans to invest tens of billions of yen to update hydropower facilities. The Japanese Nikkei page, 9 Dec 2026, 18:00, marked as a paid article, opens by saying TEPCO Holdings and Sumitomo will supply hydroelectric renewable energy to Google’s data centers in Japan, and that TEPCO will spend 数百億円 refurbishing equipment to raise output. That Japanese phrase is the same order of magnitude as the English caption’s tens of billions of yen. No dollar figure is converted here. A 50 MW figure and a count of 16 plants appeared only in secondary accounts of the paywalled copy. They were not on either page opened here, and they are not used. No company confirmation was opened.",
-  "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
-  "src": "Nikkei Asia, 2026-12-09 18:01 JST (sources told Nikkei; English body paywalled after the lede). Japanese Nikkei, 2026-12-09 18:00, free opening only. Reported."
- },
-{
-  "date": "2026-12-09",
-  "layer": "power",
-  "headline": "Datagrid and Transpower sign a grid agreement for Makarewa: 300 MW of IT load and up to 350 MW (company; not operating)",
-  "detail": "A company release, not power that is operating and not a final-investment-decision statement in this release. Datagrid media release, dateline Invercargill, 9 December 2026, no clock: Datagrid and Transpower have signed a Transpower Development Agreement to build a new grid substation connecting the clean AI data-centre campus at Makarewa, Southland, to the national grid, with IT load capacity of 300 MW. The substation will supply the campus’s full power load of up to 350 MW. Datagrid has already paid in full for the major equipment, including four high-voltage power transformers, under a pre-purchase agreement the parties signed in July 2026, and is meeting the full cost of the further connection works. The new 220/33 kV substation will be built on the Makarewa site, connect to the existing 220 kV Invercargill–North Makarewa line, and be owned and operated by Transpower. It will have four 120 MVA transformers, commissioned in stages. A footnote on this release says 360 MVA (about 350 MW) is the N-1 capacity of those four transformers, and that 300 MW is the approximate total IT load, which will draw a maximum of up to 350 MW. Rémi Galasso is quoted that the agreement provides a 360 MVA connection. Transpower construction on site is due to start in early 2027. The first transformer is scheduled for commissioning in late 2027, and the full substation by 2028. The release says the campus will draw on a system it describes as 95 percent renewable, with South Island grid-connected generation 100 percent renewable. Those percentages are the company’s. NZ Herald, 8 Dec 2026, 10:15 p.m., zone not printed, and BusinessDesk, 8 Dec 2026, 9:18 p.m., zone not printed, reported the same agreement. Older posts on the same Datagrid page, including a Meridian stake and a cable project, are not this agreement, and their figures are not used. No megawatt is described as energized.",
-  "url": "https://www.datagrid.nz/pr1-rc",
-  "src": "Datagrid media release, dateline 2026-12-09 (no clock). NZ Herald, 2026-12-08 10:15 p.m. (zone not printed); BusinessDesk, 2026-12-08 9:18 p.m. (zone not printed). Not operating."
  }
 ],
 };
