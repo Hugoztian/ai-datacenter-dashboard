@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-23",
-updated_sgt: "23 Dec 2026, 8:15 AM SGT",
+updated: "2026-12-26",
+updated_sgt: "26 Dec 2026, 8:15 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,8 +99,8 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-17",
-whatsNewUpdated: "23 Dec 2026, 8:15 AM SGT",
+whatsNewWeekOf: "2026-12-20",
+whatsNewUpdated: "26 Dec 2026, 8:15 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
@@ -123,6 +123,15 @@ comingUp: [
     "url": "https://www.nvidia.com/en-us/events/ces/"
   },
   {
+    "date": "2027-01-05",
+    "time": "10:00 a.m. PT (2:00 a.m. 6 Jan SGT)",
+    "event": "AMD CES 2027 Press Conference (Mandalay Bay, Las Vegas)",
+    "status": "Confirmed",
+    "note": "AMD’s official CES 2027 page (reported by ArabHardware 22 Dec 2026) sets a 5 Jan livestreamed press conference presented by Computing and Graphics EVP & GM Jack Huynh; specific product SKUs have not been disclosed in advance.",
+    "src": "AMD CES 2027 page via ArabHardware, 2026-12-22",
+    "url": "https://arabhardware.net/en/news/amd-ces-2027-press-conference-time"
+  },
+  {
     "date": "2027-01-08",
     "time": "1:30 p.m. Taipei / SGT",
     "event": "TSMC Monthly Sales — December 2026",
@@ -139,6 +148,15 @@ comingUp: [
     "note": "Listed on ERCOT’s official meeting calendar for Monday 11 Jan 2027, following ERCOT’s 17 Dec 2026 presentation to PUCT pushing Batch Zero large-load interconnection study results back six months to 8 Oct 2027.",
     "src": "ERCOT official Meeting Calendar, opened 2026-12-23 SGT",
     "url": "https://www.ercot.com/calendar"
+  },
+  {
+    "date": "2027-01-14",
+    "time": "2:00–3:30 p.m. Taipei / SGT",
+    "event": "TSMC Q4 2026 Results — Earnings Conference and Conference Call",
+    "status": "Confirmed",
+    "note": "Official TSMC Investor Relations Financial Calendar confirms Q4 2026 earnings conference and conference call on Thursday 14 Jan 2027 at 14:00 Asia/Taipei (Mandarin Oriental, Taipei), a key barometer for 2027 AI foundry CapEx and 2nm/CoWoS capacity.",
+    "src": "TSMC Investor Relations Financial Calendar, opened 2026-12-26 SGT",
+    "url": "https://investor.tsmc.com/english/financial-calendar"
   },
   {
     "date": "2027-01-14",
@@ -171,6 +189,111 @@ comingUp: [
 
 // Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (17–23 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+  {
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T11:55:00+09:00",
+    "layer": "memory",
+    "headline": "The Korea Times: Samsung Electronics DS division sets 2027 goals to reclaim HBM lead, mass-produce HBM4E in H1 2027, and return foundry to profit",
+    "detail": "Following its 23 Dec global strategy meeting led by CEO and DS chief Jun Young-hyun, Samsung plans HBM4E mass production in H1 2027 and 2nm preparation at Taylor, Texas. Samsung disclosed long-term memory supply agreements with 10 major customers (10 more in talks), targeting 60–70% of memory capacity under LTAs by 2030, and reported Q3 HBM4 sales more than tripled QoQ (~60% of HBM revenue); Counterpoint Research projects 40% Samsung, 37% SK hynix, and 23% Micron 2027 HBM shipment share.",
+    "src": "The Korea Times, published 2026-12-25 11:55 a.m. KST",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
+  },
+  {
+    "date": "2026-12-25",
+    "published_clock": "2026-12-25T12:01:08",
+    "layer": "capex",
+    "headline": "Seoul Economic Daily: 2027 Big Tech AI CapEx forecasts diverge between $1.2T (Morningstar) and $1.7T (JPMorgan) amid external-funding pressures (forecasts)",
+    "detail": "Research houses are split on 2027 hyperscaler spending: Morningstar forecasts $1.2T (+33% YoY vs. $900B in 2026, slowing from 87% growth) across Alphabet, Microsoft, Amazon, Meta, SpaceX, and Oracle; TrendForce (4 Dec) cut its nine-giant forecast (five U.S. ex-SpaceX plus ByteDance, Tencent, Alibaba, and Baidu) to $1.46T (+55%); JPMorgan projects $1.7T (+87%) for the six U.S. giants. S&P Global Ratings estimates $600B in 2026 external funding as CapEx exceeds operating cash flow (analyst forecasts, not company guidance).",
+    "src": "Seoul Economic Daily, published 2026-12-25 12:01:08",
+    "url": "https://en.sedaily.com/business/2026/12/25/big-tech-ai-spending-forecasts-split-for-2027"
+  },
+  {
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T12:38:00-05:00",
+    "layer": "semis",
+    "headline": "NBC News: President Trump says he will sign the Export Controls Modernization Act into law despite reservations (“I’m not going to do a veto”)",
+    "detail": "After unanimous House (331–0) and Senate passage earlier in the week, President Trump told NBC News on 24 Dec he will sign the sweeping two-tier AI chip export controls legislation as soon as it reaches his desk, stating “we want to guard our elite chips, but other chips we want to sell.” Statement of intent; bill awaits formal presidential signature.",
+    "src": "NBC News, published 2026-12-24 12:38 p.m. EST (updated 7:25 p.m. EST)",
+    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+  },
+  {
+    "date": "2026-12-24",
+    "published_clock": "2026-12-24T06:30:28",
+    "layer": "memory",
+    "headline": "Seoul Economic Daily: Samsung Electronics and SK hynix extend Big Tech memory supply LTAs to seven years (through 2033) alongside Micron’s $172B RPO filing",
+    "detail": "Industry sources report Samsung Electronics and SK hynix have signed new seven-year memory long-term agreements (LTAs) or extended five-year contracts by two years as Big Tech locks in supply through 2033 (Samsung with 10 large customers covering up to 70% of capacity through 2030; SK hynix with 14 covering >50% of 2027–2028 capacity). Micron’s 18 Dec SEC Q1 FY2027 filing similarly extended contracted revenue recognition to seven years (from five) as remaining performance obligations rose to $172B from $134B QoQ.",
+    "src": "Seoul Economic Daily, published 2026-12-24 06:30:28",
+    "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years"
+  },
+  {
+    "date": "2026-12-23",
+    "published_at": "2026-12-23T17:50:00-05:00",
+    "layer": "semis",
+    "headline": "The New York Times, via The Motley Fool: SpaceX reportedly on track to buy ~$250 billion of NVIDIA chips in 2027 (unconfirmed report)",
+    "detail": "The New York Times reported on 23 Dec (citing one unnamed source; unconfirmed by either company) that SpaceX is on track to purchase ~$250 billion of NVIDIA chips in 2027—roughly a third of NYT’s $700 billion projected 2027 NVIDIA sales—becoming NVIDIA’s largest customer with volume discounts and priority access. NVIDIA shares closed up 4.36% at $140.81 on 23 Dec.",
+    "src": "The Motley Fool (citing NYT), published 2026-12-23 5:50 p.m. EST",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+  },
+  {
+    "date": "2026-12-23",
+    "published_at": "2026-12-23T08:31:00-05:00",
+    "layer": "net",
+    "headline": "Kopin and Fabric.AI (GlobeNewswire): Announce first public CES 2027 demonstration of Neural I/o MicroLED optical interconnect for AI data centers",
+    "detail": "Joint 23 Dec release announces a private-suite CES 2027 demonstration of Neural I/o, a MicroLED-based ultra-high-speed optical interconnect aimed at next-generation AI factory bandwidth and energy-efficiency bottlenecks, with architecture and efficiency specifications to be unveiled at the show.",
+    "src": "GlobeNewswire (Fabric.AI / Kopin), published 2026-12-23 8:31 a.m. ET",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+  },
+  {
+    "date": "2026-12-23",
+    "published_at": "2026-12-23T07:25:00-05:00",
+    "layer": "semis",
+    "headline": "S&P Global Ratings, via TechTimes / Reuters: Downgrades NVIDIA long-term credit rating one notch to AA- from AA (negative outlook) on governance and export-compliance oversight",
+    "detail": "S&P lowered NVIDIA from AA to AA- with a negative outlook on 22 Dec (reported 23 Dec), citing disclosed material weaknesses in internal control over financial reporting, federal and state export-compliance investigations, and review of certain Taiwan shipments—not weaker sales. S&P noted it is too early to assess NVIDIA’s new board national-security and export-control committee.",
+    "src": "TechTimes (reporting S&P Global Ratings / Reuters), published 2026-12-23 7:25 a.m. EST",
+    "url": "https://www.techtimes.com/articles/332916/20261223/nvidia-credit-downgrade-sp-faults-weak-oversight-despite-strong-finances.htm"
+  },
+  {
+    "date": "2026-12-23",
+    "layer": "cool",
+    "headline": "Vertiv, via Yahoo Finance / Jain.com: Completes 30 MW direct-to-chip liquid cooling deployment at CLDC Mumbai 01 for hyperscale AI client",
+    "detail": "Reported 23 Dec that Vertiv (NYSE: VRT) completed a 30 MW high-density direct-to-chip liquid cooling installation (pumps, piping, heat exchangers, and controls) at the CLDC Mumbai 01 data center for an unnamed hyperscale AI customer; contract financial terms were not disclosed.",
+    "src": "Jain.com (citing Yahoo Finance / Simply Wall St), 2026-12-23",
+    "url": "https://www.jain.com/vertiv-30mw-ai-liquid-cooling-deployment-cldc-mumbai-01/"
+  },
+  {
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T03:40:00-05:00",
+    "layer": "memory",
+    "headline": "SK hynix, via TechTimes: Awards ₩35.64B (~$26.7M) Unitest and ₩49.2B (~$36.9M) Digital Frontier HBM4 wafer-tester orders, lifting 2026 two-supplier total to ~$277M",
+    "detail": "Korean filings disclosed 21 Dec (reported 22 Dec) show SK hynix handed Unitest its largest HBM4 wafer-tester order to date (₩35.64B / ~$26.73M through 15 Jun 2027) and DI subsidiary Digital Frontier a ₩49.2B (~$36.90M) order through 30 Jun 2027, reflecting longer test cycles for 16-high, 2,048-bit HBM4 stacks.",
+    "src": "TechTimes (citing Korean regulatory filings), published 2026-12-22 3:40 a.m. EST",
+    "url": "https://www.techtimes.com/articles/332854/20261222/sk-hynix-hands-unitest-its-biggest-hbm4-ai-memory-chip-tester-order-so-far.htm"
+  },
+  {
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T01:07:00-05:00",
+    "layer": "racks",
+    "headline": "TokenPost: Foxconn forecast to add ~8,500 NVL72-equivalent NVIDIA racks in 2027 (+28% YoY, share rising from 37% to 43%) as chip-backed lenders tighten terms (forecast/reported)",
+    "detail": "Supply-chain forecast projects total NVIDIA rack output rising ~8,900 NVL72-equivalent units (+11%) in 2027, with Foxconn adding ~8,500 units as Quanta and Wistron gains offset declines elsewhere. Separately, some lenders in financing talks are reportedly asking OpenAI to shorten chip-backed loan terms from five years to as little as three years.",
+    "src": "TokenPost, published 2026-12-22 1:07 a.m. EST",
+    "url": "https://www.tokenpost.com/news/business/80187"
+  },
+  {
+    "date": "2026-12-22",
+    "layer": "power",
+    "headline": "Texas PUCT, via Utility Dive: Approves Amazon–Vistra 1.2 GW nuclear co-location net-metering deal at 2.4 GW Comanche Peak plant with emergency grid curtailment",
+    "detail": "Utility Dive reported on 22 Dec that Texas regulators approved (11 Dec) a net-metering arrangement allowing Vistra’s 2.4 GW Comanche Peak nuclear plant to supply 1.2 GW to Amazon’s Somervell County data centers (ramping from 100 MW by end-2027 to 1.2 GW by end-2031), conditioned on curtailing data center load and returning plant output to ERCOT during emergencies.",
+    "src": "Utility Dive, published 2026-12-22",
+    "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/"
+  },
+  {
+    "date": "2026-12-22",
+    "layer": "net",
+    "headline": "Coherent: Publishes technical brief positioning Near-Packaged Optics (NPO) as a durable AI data center tier between pluggables and CPO",
+    "detail": "Coherent’s 22 Dec architecture brief argues NPO is not merely a transient bridge to co-packaged optics (CPO) but a durable AI cluster tier balancing host-chip proximity and power efficiency against front-panel pluggable modularity and serviceability.",
+    "src": "Coherent technical blog, 2026-12-22",
+    "url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+  },
   {
     "date": "2026-12-22",
     "published_at": "2026-12-22T06:13:00-05:00",
@@ -231,99 +354,6 @@ whatsNewThisWeek: [
     "detail": "Official Vistra Corp. press release via PRNewswire, 21 Dec 2026, 5:00 a.m. EST. Vistra (NYSE: VST), Amazon, and X-energy announced commercial agreements to begin feasibility determination for a potential 12-unit Xe-100 small modular reactor plant targeting 960 MW of new carbon-free capacity for PJM at Vistra’s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. Vistra and X-energy signed a Joint Development Agreement, with Amazon funding development and intending to enter a long-term power purchase agreement upon feasibility determination toward a final investment decision. Separately, Amazon signed a 20-year PPA for Beaver Valley’s existing capacity of nearly 1,900 MW.",
     "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
     "src": "Vistra Corp. press release via PRNewswire, published 2026-12-21 5:00 a.m. EST (official)"
-  },
-  {
-    "date": "2026-12-18",
-    "published_at": "2026-12-18T15:50:00+09:00",
-    "layer": "memory",
-    "headline": "Micron, via MoneyToday: CEO Sanjay Mehrotra warns HBM-driven memory shortage will persist through 2027 and 2028, with HBM market projected to triple in 2027",
-    "detail": "Published 18 Dec 2026, 3:50 p.m. KST (updated 5:19 p.m. KST). Covering Micron’s 17 Dec fiscal Q1 2027 earnings call, MoneyToday reports CEO Sanjay Mehrotra warned that overall memory supply constraints will persist through 2027 and 2028 with no clear indication of when supply will catch up to demand. Advanced HBM production continues to constrain wafer capacity for conventional DRAM, while the HBM market is projected to triple in 2027 versus 2026—supporting expanded long-term supply agreements (LTAs) and earnings visibility across Micron, Samsung Electronics, and SK hynix.",
-    "url": "https://www.mt.co.kr/en/industry/2026/12/18/2026121813225823694",
-    "src": "MoneyToday, published 2026-12-18 3:50 p.m. KST, updated 5:19 p.m. KST"
-  },
-  {
-    "date": "2026-12-18",
-    "published_at": "2026-12-18T04:00:00-06:00",
-    "layer": "power",
-    "headline": "South Korea / OilPrice.com: Finance Ministry approves $7.6 billion tranche for $22.3 billion, 6.47 GW Project Star gas power plant in Encinal, Texas",
-    "detail": "Published 18 Dec 2026, 4:00 a.m. CST. South Korea’s Ministry of Finance and Economy approved a $7.6 billion tranche for the investment vehicle developing Project Star in Encinal, Texas—resolving the capital call previously tracked for 22 Dec. Developed with NextEra Energy, the $22.3 billion natural-gas energy campus targets 6.47 GW of generation capacity to support Related Digital’s adjacent privately funded 5 GW data center campus while exporting excess power to the grid.",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
-    "src": "OilPrice.com citing South Korean Ministry of Finance and Economy, published 2026-12-18 4:00 a.m. CST"
-  },
-  {
-    "date": "2026-12-18",
-    "layer": "power",
-    "headline": "ERCOT, via DCD: Grid operator sets plan at 17 Dec PUCT meeting to delay Batch Zero large-load interconnection study results by six months to 8 Oct 2027",
-    "detail": "Data Center Dynamics, 18 Dec 2026 (no clock). In a presentation at the 17 Dec 2026 Public Utility Commission of Texas (PUCT) open meeting, ERCOT outlined plans to push publication of its Batch Zero large-load (≥75 MW) interconnection study results back six months to 8 Oct 2027. Prep work begins in January, ERCOT expects to seek a regulatory exemption in February to extend its existing 9 Apr deadline, and studies are slated to run from April to October 2027. Developers would have until 7 Dec 2027 to make contractual and financial commitments to retain allocated capacity, with ERCOT’s final transmission plan expected in March 2028.",
-    "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
-    "src": "DCD reporting ERCOT’s 2026-12-17 PUCT presentation, 2026-12-18 (no clock)"
-  },
-  {
-    "date": "2026-12-17",
-    "layer": "memory",
-    "headline": "Micron Q1 FY2027 results: Record $63.61B revenue (+366% YoY), 87% gross margin, $36B FCF; calendar 2027 HBM sold out; Q2 guided to $68B",
-    "detail": "Micron Technology fiscal Q1 2027 results and earnings call (17 Dec 2026; figures verified via ShiftDelete, GuruFocus, and Seeking Alpha transcript). Revenue reached a record $63.61 billion (+366% YoY, +17% QoQ), exceeding the high end of guidance ($61.5B ± $1.5B), with GAAP net income of $47.21 billion ($41.19 diluted EPS), non-GAAP net income of $45.90 billion ($39.93 EPS), 87% gross margin, and $36 billion in free cash flow. Management stated calendar 2027 HBM is sold out with pricing and volumes finalized and >80% of FY27 volume under long-term agreements. Micron guided Q2 FY27 revenue to $68 billion and gross margin flat at 87% for a third straight quarter, with 1H FY27 CapEx around $24 billion (vs. ~$25B prior expectation on timing) and construction approaching half of FY27 CapEx.",
-    "url": "https://shiftdelete.net/en/micron-q1-fiscal-2027-record-revenue-hbm-sold-out",
-    "src": "Micron Q1 FY2027 release & call (2026-12-17) via ShiftDelete (2026-12-18) & GuruFocus (2026-12-17 6:20 p.m.)"
-  },
-  {
-    "date": "2026-12-17",
-    "layer": "semis",
-    "headline": "TSMC: Announces plan to build and operate an advanced 2nm semiconductor fab in Brazos County, Texas (~$22.6 billion estimated CapEx)",
-    "detail": "Official TSMC press release, 17 Dec 2026 (no clock). TSMC announced an investment plan to build and operate an advanced 2-nanometer wafer fab in Brazos County, Texas, with mutual understanding and support commitments from the U.S. federal government, the State of Texas, and local stakeholders. Estimated total CapEx is approximately US$22.6 billion, directly creating more than 2,000 high-tech jobs plus tens of thousands of construction and indirect jobs. TSMC has initiated land purchases in Brazos County and begun off-site physical work via orders for customized semiconductor equipment and long-lead facility parts.",
-    "url": "https://pr.tsmc.com/english/news/3364",
-    "src": "TSMC official press release, 2026-12-17 (no clock)"
-  },
-  {
-    "date": "2026-12-17",
-    "published_at": "2026-12-17T14:53:00-05:00",
-    "layer": "semis",
-    "headline": "Senate Banking / Roll Call: Commerce Secretary Lutnick testifies on AI chip export controls and Megaspeed diversion, defends Entity List decision",
-    "detail": "Roll Call, posted 17 Dec 2026 at 2:53 p.m. EST. Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on 17 Dec over administration of AI chip export controls and suspected diversion of Nvidia accelerators to China via Singaporean data center firm Megaspeed. Lutnick defended Commerce’s decision not to add Megaspeed to the Entity List while stating he expects former Megaspeed executive Alice Huang and partner Kang Wei to be indicted on chip-smuggling charges; bipartisan senators pressed for tighter export-control enforcement and statutory curbs.",
-    "url": "https://www.rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
-    "src": "Roll Call, posted 2026-12-17 2:53 p.m. EST (absorbs 17 Dec Senate Banking hearing)"
-  },
-  {
-    "date": "2026-12-17",
-    "published_at": "2026-12-17T06:16:00-05:00",
-    "layer": "memory",
-    "headline": "SK hynix (Form 6-K): Discloses no decision has been made on reported Japan semiconductor facility; next update when confirmed or within six months",
-    "detail": "SK hynix SEC Form 6-K accepted 17 Dec 2026, 6:16 a.m. EST (available 6:17 a.m. EST via StockTitan / EDGAR), responding to the 21 Aug 2026 Korea Exchange inquiry on media reports of a potential Japan memory fab. SK hynix stated it is reviewing measures including additional production bases to strengthen its memory business, but no matters had been determined as of 17 Dec 2026, and committed to re-disclose when specific details are confirmed or within six months.",
-    "url": "https://www.stocktitan.net/sec-filings/SKHY/6-k-sk-hynix-inc-current-report-foreign-issuer-2767a94e71df.html",
-    "src": "SK hynix Form 6-K via SEC EDGAR / StockTitan, 2026-12-17 6:16 a.m. EST (official filing)"
-  },
-  {
-    "date": "2026-12-17",
-    "published_at": "2026-12-17T14:45:00+09:00",
-    "layer": "memory",
-    "headline": "SK hynix, via ChosunBiz: Unveils System-Technology Co-Optimization (STCO) platform at IEDM 2026 to design custom HBM for AI workloads",
-    "detail": "ChosunBiz, published 17 Dec 2026, 2:45 p.m. KST. SK hynix announced it unveiled a System-Technology Co-Optimization (STCO) simulation platform for next-generation HBM at IEDM 2026 in San Francisco. The platform links memory architecture directly to AI server latency, throughput, and energy efficiency—demonstrating that distinct HBM configurations optimize low-latency paid AI services versus high-concurrency free AI services.",
-    "url": "https://biz.chosun.com/en/en-it/2026/12/17/WOSGVC7ALVEJZJWELG2MD5AVW4/",
-    "src": "ChosunBiz, published 2026-12-17 2:45 p.m. KST"
-  },
-  {
-    "date": "2026-12-17",
-    "layer": "power",
-    "headline": "Texas PUCT, via NBC 5 DFW: Approves plan shifting power-grid expansion costs from residential ratepayers to large industrial users including data centers",
-    "detail": "NBC 5 Dallas-Fort Worth, published 17 Dec 2026 (updated 18 Dec 2026, 10:12 a.m.). At its Thursday 17 Dec open meeting, the Public Utility Commission of Texas (PUCT) approved a framework shifting electric-grid expansion expenses from residential customers to large industrial loads such as AI data centers. Commissioners also greenlit a proposal designed to shield Texas households from stranded transmission costs if new power lines are built for data centers that later shut down or exit the state.",
-    "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/",
-    "src": "NBC 5 DFW reporting 2026-12-17 PUCT vote, published 2026-12-17, updated 2026-12-18 10:12 a.m."
-  },
-  {
-    "date": "2026-12-17",
-    "layer": "net",
-    "headline": "Qualcomm and Lightmatter: Partner on system-level co-packaged optics (CPO) and ASIC–photonic co-design for next-gen AI clusters",
-    "detail": "Qualcomm OnQ official blog, 17 Dec 2026 (no clock). Qualcomm Technologies and Lightmatter announced they are combining complementary capabilities to advance a system-level co-packaged optics (CPO) solution and ASIC–photonic co-design, bringing optical engines closer to silicon to shorten electrical paths and relieve bandwidth, power, and interconnect bottlenecks across multi-rack AI clusters.",
-    "url": "https://www.qualcomm.com/news/onq/2026/12/ai-data-movement-co-packaged-optics",
-    "src": "Qualcomm official blog (OnQ), 2026-12-17 (no clock)"
-  },
-  {
-    "date": "2026-12-17",
-    "layer": "racks",
-    "headline": "Schneider Electric, AMD, and HPE: Reference design for AMD Helios rack-scale AI infrastructure supports up to 246 kW/rack and 10.4 MW greenfield IT capacity",
-    "detail": "Schneider Electric official data center blog, 17 Dec 2026 (no clock). As AI rack power densities move past 200 kW, AMD, HPE, and Schneider Electric detailed a coordinated rack-to-facility reference design for AMD Helios AI Factories addressing rack densities up to 246 kW and greenfield deployments up to 10.4 MW of IT capacity, aligning compute, networking, power delivery, and liquid cooling.",
-    "url": "https://blog.se.com/datacenter/2026/12/17/from-rack-scale-ai-to-operational-capacity-why-ai-infrastructure-must-move-as-one-system/",
-    "src": "Schneider Electric official blog, 2026-12-17 (no clock)"
   }
 ],
 };
