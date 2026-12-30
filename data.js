@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-26",
-updated_sgt: "26 Dec 2026, 8:15 AM SGT",
+updated: "2026-12-30",
+updated_sgt: "30 Dec 2026, 8:13 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,11 +99,19 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-20",
-whatsNewUpdated: "26 Dec 2026, 8:15 AM SGT",
+whatsNewWeekOf: "2026-12-24",
+whatsNewUpdated: "30 Dec 2026, 8:13 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
+  {
+    "date": "2027-01-01",
+    "event": "Export Controls Modernization Act of 2026 — presidential action deadline",
+    "status": "Reported",
+    "note": "NBC News (27 Dec 2026) reported that the bill, presented to the president on 21 Dec, would automatically become law unless signed or vetoed by 1 Jan 2027. President Trump said on 27 Dec he would not sign it but would allow it to become law. GovInfo’s S.6088 record, last updated 28 Dec 2026, does not yet record enactment. Corroborated by CNBC-TV18 (28 Dec 2026), which also reported 1 Jan.",
+    "src": "NBC News, 2026-12-27; official status: GovInfo S.6088",
+    "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+  },
   {
     "date": "2027-01-05",
     "time": "3:00–5:30 p.m. PT (7:00–9:30 a.m. 6 Jan SGT)",
@@ -130,6 +138,24 @@ comingUp: [
     "note": "AMD’s official CES 2027 page (reported by ArabHardware 22 Dec 2026) sets a 5 Jan livestreamed press conference presented by Computing and Graphics EVP & GM Jack Huynh; specific product SKUs have not been disclosed in advance.",
     "src": "AMD CES 2027 page via ArabHardware, 2026-12-22",
     "url": "https://arabhardware.net/en/news/amd-ces-2027-press-conference-time"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "6–9 Jan 2027",
+    "event": "CES 2027 (Las Vegas)",
+    "status": "Confirmed",
+    "note": "The official CES website lists CES 2027 for January 6–9 in Las Vegas. Company press events, including Intel, AMD and NVIDIA, begin before the main show and are listed separately.",
+    "src": "CES official website, opened 2026-12-30 SGT",
+    "url": "https://www.ces.tech/"
+  },
+  {
+    "date": "2027-01-07",
+    "time": "5:00 p.m. ET (6:00 a.m. 8 Jan SGT)",
+    "event": "Applied Digital Q2 FY2027 results conference call",
+    "status": "Confirmed",
+    "note": "Applied Digital announced on 22 Dec 2026 that it will hold its fiscal second quarter 2027 conference call on Thursday 7 Jan 2027 at 5:00 p.m. Eastern Time.",
+    "src": "Applied Digital Investor Relations / company press release, 2026-12-22",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425902/0/en/applied-digital-sets-fiscal-second-quarter-2027-conference-call-for-thursday-january-7-2027-at-5-00-p-m-eastern-time.html"
   },
   {
     "date": "2027-01-08",
@@ -172,7 +198,7 @@ comingUp: [
     "time": "After U.S. market close (provider schedule; unconfirmed by IR)",
     "event": "Intel Q4 FY2026 earnings (provider schedule; awaiting company IR confirmation)",
     "status": "Reported",
-    "note": "The Capex Report earnings calendar (22 Dec 2026) lists Intel as the first major semiconductor/foundry reporter on 20 Jan 2027 after market close, explicitly noting dates reflect provider schedules until confirmed by company IR.",
+    "note": "The Capex Report earnings calendar (22 Dec 2026) lists Intel as the first major semiconductor/foundry reporter on 20 Jan 2027 after market close, explicitly noting dates reflect provider schedules until confirmed by company IR. The Capex Report still listed 20 Jan 2027 as a provider schedule when checked on 30 Dec 2026 SGT; FN2 instead listed 28 Jan 2027. No company confirmation was found.",
     "src": "The Capex Report earnings calendar, 2026-12-22 (provider schedule; unconfirmed)",
     "url": "https://www.thecapex.report/calendar"
   },
@@ -181,14 +207,83 @@ comingUp: [
     "time": "Provider schedule (unconfirmed by IR)",
     "event": "Microsoft Q2 FY2027 earnings (provider schedule; awaiting company IR confirmation)",
     "status": "Reported",
-    "note": "The Capex Report earnings calendar (22 Dec 2026) lists Microsoft on 26 Jan 2027 as the first major hyperscaler of the earnings cycle, explicitly noting dates reflect provider schedules until confirmed by company IR.",
+    "note": "The Capex Report earnings calendar (22 Dec 2026) lists Microsoft on 26 Jan 2027 as the first major hyperscaler of the earnings cycle, explicitly noting dates reflect provider schedules until confirmed by company IR. The Capex Report still listed 26 Jan 2027 as a provider schedule when checked on 30 Dec 2026 SGT; FN2 and Olympus instead estimated 27 Jan 2027. No company confirmation was found.",
     "src": "The Capex Report earnings calendar, 2026-12-22 (provider schedule; unconfirmed)",
     "url": "https://www.thecapex.report/calendar"
+  },
+  {
+    "date": "2027-01-27",
+    "time": "7:30–8:30 a.m. EST (8:30–9:30 p.m. SGT)",
+    "event": "GE Vernova Q4 2026 earnings webcast",
+    "status": "Confirmed",
+    "note": "GE Vernova’s official investor events page lists its fourth quarter 2026 earnings webcast for 27 Jan 2027, 7:30–8:30 a.m. EST.",
+    "src": "GE Vernova official Investor Relations events page, opened 2026-12-30 SGT",
+    "url": "https://www.gevernova.com/investors/events/4th-quarter-2026-earnings-webcast"
+  },
+  {
+    "date": "2027-01-27",
+    "event": "ASML Q4 and full-year 2026 financial results",
+    "status": "Reported",
+    "note": "CapitalMEG (23 Dec 2026) and Olympus report that ASML’s investor relations site lists Q4 and full-year 2026 results for Wednesday 27 Jan 2027. ASML’s own page timed out during this check, so the date is left as reported rather than directly confirmed.",
+    "src": "CapitalMEG citing ASML Investor Relations, 2026-12-23",
+    "url": "https://www.cmelitegroup.com/knowledge-hub/asml-earnings-date/"
   }
 ],
 
 // Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (17–23 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T18:46:00+08:00",
+    "layer": "racks",
+    "headline": "Inventec, via CNA: Board approves US$60M capital injection for North American AI server expansion; plans US$220M Houston factory renovation",
+    "detail": "Inventec disclosed on 29 Dec 2026 that its board approved a US$60M cash capital injection into Inventec US, to be passed on by the same amount to Inventec (USA) Corp., funding new AI server projects, some R&D and production equipment. Separately, Inventec plans US$220M for renovating its Houston factory, including cleanrooms for PCBA processes serving ASIC-related products. These are distinct items, not one combined investment. Source: CNA, 2026-12-29, citing Inventec’s material disclosure.",
+    "src": "CNA, published 2026-12-29 6:46 p.m. Taipei / SGT (company disclosure)",
+    "url": "https://www.cna.com.tw/news/afe/202612290284.aspx"
+  },
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T18:02:05+08:00",
+    "layer": "net",
+    "headline": "UDN / Shanghai Securities News: Chinese optical module makers report 800G prices up 10% and 1.6T up 25–30% amid DSP shortages (reported)",
+    "detail": "UDN reported on 29 Dec 2026, citing Shanghai Securities News, that Chinese optical communications companies confirmed price increases of 10% for 800G modules and 25–30% for 1.6T modules, attributed to upstream material shortages and rising demand. High-speed DSPs constrained by 3nm and 5nm capacity are a key 1.6T bottleneck. Market participants said the increases were not universal: channel spot and urgent orders are priced higher and vary by customer. This is a supply-chain report, not a uniform official price list.",
+    "src": "UDN citing Shanghai Securities News, published 2026-12-29 6:02 p.m. Taipei / SGT",
+    "url": "https://udn.com/news/story/7333/9969151"
+  },
+  {
+    "date": "2026-12-28",
+    "published_at": "2026-12-28T11:59:00-05:00",
+    "layer": "cool",
+    "headline": "Munters: Wins record approximately SEK 4.7B data center cooling orders from a U.S. colocation customer",
+    "detail": "Munters announced on 28 Dec 2026 that its Data Center Technologies business received orders worth approximately SEK 4.7B for chilled-water computer room air handlers, coolant distribution units and air-cooled chillers from an unnamed U.S. colocation data center company. The orders will be included in Q4 2026 order intake. Production will take place in Texas and Virginia, with deliveries to multiple U.S. data centers from Q1 2028 through Q2 2029.",
+    "src": "Munters press release via PRNewswire, published 2026-12-28 11:59 a.m. ET (official)",
+    "url": "https://www.prnewswire.com/news-releases/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7--302975389.html"
+  },
+  {
+    "date": "2026-12-28",
+    "layer": "memory",
+    "headline": "U.S. Department of Defense: Removes CXMT from Section 1260H list of Chinese military companies following appeals court decision",
+    "detail": "A Defense Department notice filed for public inspection on 28 Dec 2026 (scheduled Federal Register publication 29 Dec; document dated 23 Dec) says the Deputy Secretary of Defense decided to delist ChangXin Memory Technologies (CXMT) from the Section 1260H list announced on 10 Jun 2026. The decision follows the 18 Aug 2026 ruling of the U.S. Court of Appeals for the D.C. Circuit in Hesai Technology Co. v. Department of Defense. The delisting is without prejudice to relisting CXMT on additional or supplementary grounds; the notice addresses only the Section 1260H list and does not announce changes to Commerce Department export controls.",
+    "src": "U.S. Department of Defense, Federal Register public inspection document 2026-26493, filed 2026-12-28 (official)",
+    "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+  },
+  {
+    "date": "2026-12-27",
+    "published_at": "2026-12-27T17:03:34-05:00",
+    "layer": "semis",
+    "headline": "NBC News: Trump reverses course, says he will not sign Export Controls Modernization Act but will let it become law without his signature",
+    "detail": "On 27 Dec 2026, reversing his 24 Dec statement that he would sign the bill, President Trump wrote that he would not sign the Export Controls Modernization Act of 2026, calling it unnecessary and damaging to relations with China, but would allow it to move forward without his signature. NBC News reported that the bill was transmitted to the president on 21 Dec and would automatically become law unless he signed or vetoed it by 1 Jan 2027. The official GovInfo bill record for S.6088, last updated 28 Dec 2026 and checked 30 Dec 2026 SGT, still lists 21 Dec “Presented to President” as its latest action: the bill is not recorded as law.",
+    "src": "NBC News, published 2026-12-27 5:03 p.m. EST; corroborated with GovInfo S.6088 bill status",
+    "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+  },
+  {
+    "date": "2026-12-27",
+    "layer": "memory",
+    "headline": "SK hynix: Starts early mass production of 8-High 32GB HBM4E for AI",
+    "detail": "SK hynix announced on 27 Dec 2026 that it completed development of HBM4E and started early mass production of the 8-High 32GB version, stacking eight 32Gb 1c DRAM dies with a 12nm base die and Advanced MR-MUF packaging. The company says the product exceeds 16Gbps per pin and improves power efficiency by more than 20% versus previous-generation HBM4. The early start supplies production-grade units for qualification by multiple global customers; SK hynix began sampling 12-High 48GB HBM4E in June.",
+    "src": "SK hynix Newsroom, published 2026-12-27 (official)",
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+  },
   {
     "date": "2026-12-25",
     "published_at": "2026-12-25T11:55:00+09:00",
@@ -226,134 +321,22 @@ whatsNewThisWeek: [
     "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years"
   },
   {
-    "date": "2026-12-23",
-    "published_at": "2026-12-23T17:50:00-05:00",
-    "layer": "semis",
-    "headline": "The New York Times, via The Motley Fool: SpaceX reportedly on track to buy ~$250 billion of NVIDIA chips in 2027 (unconfirmed report)",
-    "detail": "The New York Times reported on 23 Dec (citing one unnamed source; unconfirmed by either company) that SpaceX is on track to purchase ~$250 billion of NVIDIA chips in 2027—roughly a third of NYT’s $700 billion projected 2027 NVIDIA sales—becoming NVIDIA’s largest customer with volume discounts and priority access. NVIDIA shares closed up 4.36% at $140.81 on 23 Dec.",
-    "src": "The Motley Fool (citing NYT), published 2026-12-23 5:50 p.m. EST",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
-  },
-  {
-    "date": "2026-12-23",
-    "published_at": "2026-12-23T08:31:00-05:00",
-    "layer": "net",
-    "headline": "Kopin and Fabric.AI (GlobeNewswire): Announce first public CES 2027 demonstration of Neural I/o MicroLED optical interconnect for AI data centers",
-    "detail": "Joint 23 Dec release announces a private-suite CES 2027 demonstration of Neural I/o, a MicroLED-based ultra-high-speed optical interconnect aimed at next-generation AI factory bandwidth and energy-efficiency bottlenecks, with architecture and efficiency specifications to be unveiled at the show.",
-    "src": "GlobeNewswire (Fabric.AI / Kopin), published 2026-12-23 8:31 a.m. ET",
-    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
-  },
-  {
-    "date": "2026-12-23",
-    "published_at": "2026-12-23T07:25:00-05:00",
-    "layer": "semis",
-    "headline": "S&P Global Ratings, via TechTimes / Reuters: Downgrades NVIDIA long-term credit rating one notch to AA- from AA (negative outlook) on governance and export-compliance oversight",
-    "detail": "S&P lowered NVIDIA from AA to AA- with a negative outlook on 22 Dec (reported 23 Dec), citing disclosed material weaknesses in internal control over financial reporting, federal and state export-compliance investigations, and review of certain Taiwan shipments—not weaker sales. S&P noted it is too early to assess NVIDIA’s new board national-security and export-control committee.",
-    "src": "TechTimes (reporting S&P Global Ratings / Reuters), published 2026-12-23 7:25 a.m. EST",
-    "url": "https://www.techtimes.com/articles/332916/20261223/nvidia-credit-downgrade-sp-faults-weak-oversight-despite-strong-finances.htm"
-  },
-  {
-    "date": "2026-12-23",
-    "layer": "cool",
-    "headline": "Vertiv, via Yahoo Finance / Jain.com: Completes 30 MW direct-to-chip liquid cooling deployment at CLDC Mumbai 01 for hyperscale AI client",
-    "detail": "Reported 23 Dec that Vertiv (NYSE: VRT) completed a 30 MW high-density direct-to-chip liquid cooling installation (pumps, piping, heat exchangers, and controls) at the CLDC Mumbai 01 data center for an unnamed hyperscale AI customer; contract financial terms were not disclosed.",
-    "src": "Jain.com (citing Yahoo Finance / Simply Wall St), 2026-12-23",
-    "url": "https://www.jain.com/vertiv-30mw-ai-liquid-cooling-deployment-cldc-mumbai-01/"
-  },
-  {
-    "date": "2026-12-22",
-    "published_at": "2026-12-22T03:40:00-05:00",
-    "layer": "memory",
-    "headline": "SK hynix, via TechTimes: Awards ₩35.64B (~$26.7M) Unitest and ₩49.2B (~$36.9M) Digital Frontier HBM4 wafer-tester orders, lifting 2026 two-supplier total to ~$277M",
-    "detail": "Korean filings disclosed 21 Dec (reported 22 Dec) show SK hynix handed Unitest its largest HBM4 wafer-tester order to date (₩35.64B / ~$26.73M through 15 Jun 2027) and DI subsidiary Digital Frontier a ₩49.2B (~$36.90M) order through 30 Jun 2027, reflecting longer test cycles for 16-high, 2,048-bit HBM4 stacks.",
-    "src": "TechTimes (citing Korean regulatory filings), published 2026-12-22 3:40 a.m. EST",
-    "url": "https://www.techtimes.com/articles/332854/20261222/sk-hynix-hands-unitest-its-biggest-hbm4-ai-memory-chip-tester-order-so-far.htm"
-  },
-  {
-    "date": "2026-12-22",
-    "published_at": "2026-12-22T01:07:00-05:00",
-    "layer": "racks",
-    "headline": "TokenPost: Foxconn forecast to add ~8,500 NVL72-equivalent NVIDIA racks in 2027 (+28% YoY, share rising from 37% to 43%) as chip-backed lenders tighten terms (forecast/reported)",
-    "detail": "Supply-chain forecast projects total NVIDIA rack output rising ~8,900 NVL72-equivalent units (+11%) in 2027, with Foxconn adding ~8,500 units as Quanta and Wistron gains offset declines elsewhere. Separately, some lenders in financing talks are reportedly asking OpenAI to shorten chip-backed loan terms from five years to as little as three years.",
-    "src": "TokenPost, published 2026-12-22 1:07 a.m. EST",
-    "url": "https://www.tokenpost.com/news/business/80187"
-  },
-  {
-    "date": "2026-12-22",
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T10:01:24-05:00",
     "layer": "power",
-    "headline": "Texas PUCT, via Utility Dive: Approves Amazon–Vistra 1.2 GW nuclear co-location net-metering deal at 2.4 GW Comanche Peak plant with emergency grid curtailment",
-    "detail": "Utility Dive reported on 22 Dec that Texas regulators approved (11 Dec) a net-metering arrangement allowing Vistra’s 2.4 GW Comanche Peak nuclear plant to supply 1.2 GW to Amazon’s Somervell County data centers (ramping from 100 MW by end-2027 to 1.2 GW by end-2031), conditioned on curtailing data center load and returning plant output to ERCOT during emergencies.",
-    "src": "Utility Dive, published 2026-12-22",
-    "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/"
+    "headline": "New York Governor Kathy Hochul, via ABC7 New York: Signs Responsible Data Center Development Act into law, extending hyperscale data center moratorium through 2027",
+    "detail": "Governor Hochul signed the Responsible Data Center Development Act (S.10642/A.11560, per the Governor’s official 24 Dec 2026 announcement) into law on 24 Dec 2026. ABC7 New York reports that the enacted law extends the statewide moratorium on new hyperscale data centers through 2027, requires developers to cover more of their energy costs, and requires data centers of 20 MW or more to obtain at least 70% of their electricity from renewable sources by 2040. Data centers of 36 MW or more must hold public hearings and negotiate binding community benefits agreements before environmental permits. The Real Deal (24 Dec 2026) reports that further chapter amendments are expected to be voted on in the next legislative session; those amendments are not yet enacted. Neither the law nor these reports identifies a specific site as cancelled.",
+    "src": "ABC7 New York, published 2026-12-24 10:01 a.m. EST; corroborated by New York Governor’s official announcement, 2026-12-24",
+    "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/"
   },
   {
-    "date": "2026-12-22",
-    "layer": "net",
-    "headline": "Coherent: Publishes technical brief positioning Near-Packaged Optics (NPO) as a durable AI data center tier between pluggables and CPO",
-    "detail": "Coherent’s 22 Dec architecture brief argues NPO is not merely a transient bridge to co-packaged optics (CPO) but a durable AI cluster tier balancing host-chip proximity and power efficiency against front-panel pluggable modularity and serviceability.",
-    "src": "Coherent technical blog, 2026-12-22",
-    "url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
-  },
-  {
-    "date": "2026-12-22",
-    "published_at": "2026-12-22T06:13:00-05:00",
-    "layer": "semis",
-    "headline": "CNBC: AI chip export curbs hit global semiconductor stocks and draw EU diplomatic pushback as House-passed bill heads to Trump",
-    "detail": "Published Tue 22 Dec 2026, 6:13 a.m. EST. Following unanimous passage of tightened China AI chip export controls by both the House and Senate, Nvidia, AMD, Lam Research and Micron were set to open sharply lower and Nasdaq-100 futures unwound prior-session gains. CNBC notes the package’s MATCH Act provisions seek to bring allied suppliers under comparable rules—pressuring Dutch and Japanese lawmakers to tighten equipment controls or face unilateral U.S. restrictions—prompting pushback from European Parliament international trade committee chair Bernd Lange. The bill is not yet law and awaits President Donald Trump’s decision.",
-    "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-    "src": "CNBC (Mike Sheen), published 2026-12-22 6:13 a.m. EST"
-  },
-  {
-    "date": "2026-12-22",
-    "published_clock": "2026-12-22T10:20:18",
-    "layer": "memory",
-    "headline": "Seoul Economic Daily: Samsung Electronics HBM share forecast to reach 40% in 2027, overtaking SK hynix at 37%, as HBM4 transition deepens supply crunch (forecast)",
-    "detail": "Published 2026-12-22 10:20:18 (KST; zone not printed on line). Seoul Economic Daily’s AI PRISM briefing reports a forecast that Samsung Electronics’ HBM market share will climb to 40% in 2027, surpassing SK hynix at 37%, with the HBM4 transition acting as the key swing factor and HBM4 revenue share jumping to double digits. It warns the HBM supply crunch is expected to deepen next year and advises semiconductor buyers to diversify supply sources and review long-term contracts within Q1 2027. Treated as an industry/press forecast, not company guidance.",
-    "url": "https://en.sedaily.com/economy/2026/12/22/samsung-to-take-hbm-crown-next-year-with-40-percent-share",
-    "src": "Seoul Economic Daily, published 2026-12-22 10:20:18 (zone not printed; press forecast)"
-  },
-  {
-    "date": "2026-12-22",
-    "layer": "power",
-    "headline": "EIA, via DCD: U.S. nuclear operators plan more than 1 GW of capacity additions through uprates by 2034, driven by data center demand",
-    "detail": "Data Center Dynamics, 22 Dec 2026 (no clock), citing U.S. Energy Information Administration (EIA) research. U.S. nuclear power operators expect to add more than 1 GW of generation capacity through plant uprates by 2034, upgrading existing operational units rather than building greenfield reactors. Roughly 60% of the planned uprate capacity is concentrated in the PJM Interconnection footprint (including major data center hubs in Virginia and Pennsylvania). Duke Energy accounts for about a quarter of currently reported planned uprates, and Energy Northwest plans to add 162 MW at its Columbia Generating Station in Washington state in 2031.",
-    "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-    "src": "DCD citing U.S. EIA, 2026-12-22 (no clock)"
-  },
-  {
-    "date": "2026-12-22",
-    "layer": "cool",
-    "headline": "NVIDIA, via DCD Studio: Engineering liquid-cooled AI factories with 45°C zero-water closed-loop cooling (DSX) and waste heat recovery",
-    "detail": "Data Center Dynamics, 22 Dec 2026 (no clock). In a DCD Studio interview recorded at SC26, NVIDIA Technical Director and Distinguished Engineer Dr. Ali Heydari discusses engineering liquid-cooled AI factories, highlighting zero-water closed-loop cooling architectures running at 45°C (DSX), power reduction, waste heat recovery, on-premise power generation, and ecosystem collaboration with thermal/infrastructure partners including nVent.",
-    "url": "https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-engineering-the-liquid-cooled-ai-factory-with-ali-heydari-nvidia/",
-    "src": "DCD Studio interview with NVIDIA’s Ali Heydari, 2026-12-22 (no clock)"
-  },
-  {
-    "date": "2026-12-21",
-    "published_at": "2026-12-21T18:18:00-05:00",
-    "layer": "semis",
-    "headline": "ABC News: U.S. House unanimously passes Export Controls Modernization Act (331–0) after Senate passage, sending two-tier AI chip curbs to Trump",
-    "detail": "Published 21 Dec 2026, 6:18 p.m. EST. The U.S. House passed the Export Controls Modernization Act 331–0 (166 Republicans, 165 Democrats; 101 members did not vote) on Monday afternoon, following unanimous Senate passage early Sunday 20 Dec. The package largely mirrors stalled NDAA provisions and folds in elements of the AI OVERWATCH Act, MATCH Act, and Chip Security Act, creating two Congressional performance tiers: 'restricted' chips (including Nvidia’s Blackwell) and 'covered' chips (including Nvidia’s older H200). Whether President Trump will sign the bill remains uncertain; the White House did not comment.",
-    "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-    "src": "ABC News, published 2026-12-21 6:18 p.m. EST (enrolled bill; not yet signed into law)"
-  },
-  {
-    "date": "2026-12-21",
-    "published_at": "2026-12-21T12:56:00-05:00",
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T08:17:27+09:00",
     "layer": "capex",
-    "headline": "Nasdaq-100 reconstitution (via Benzinga): CoreWeave exits and Anthropic joins effective 21 Dec; Anthropic slides ~7% midday in debut session",
-    "detail": "Published 21 Dec 2026, 12:56 p.m. EST. The annual Nasdaq-100 reconstitution took effect prior to market open on Monday 21 Dec 2026, removing CoreWeave and adding Anthropic (NASDAQ: ANT). After jumping 12.8% to a record $155.07 on Friday 18 Dec amid passive index buying, Anthropic fell as much as 10.6% early Monday and traded nearly 7% lower by midday—erasing about $147 billion in market value—amid criticism over restricting outside research access to some future models and reports of a partial collapse at a $45 billion West Virginia data center being developed for the company.",
-    "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
-    "src": "Benzinga, published 2026-12-21 12:56 p.m. EST (absorbs 21 Dec Nasdaq-100 reconstitution)"
-  },
-  {
-    "date": "2026-12-21",
-    "published_at": "2026-12-21T05:00:00-05:00",
-    "layer": "power",
-    "headline": "Vistra, Amazon, and X-energy: Commercial agreements for 960 MW, 12-unit Xe-100 SMR feasibility at Beaver Valley (PA) plus 20-year Amazon PPA for ~1,900 MW existing nuclear capacity",
-    "detail": "Official Vistra Corp. press release via PRNewswire, 21 Dec 2026, 5:00 a.m. EST. Vistra (NYSE: VST), Amazon, and X-energy announced commercial agreements to begin feasibility determination for a potential 12-unit Xe-100 small modular reactor plant targeting 960 MW of new carbon-free capacity for PJM at Vistra’s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. Vistra and X-energy signed a Joint Development Agreement, with Amazon funding development and intending to enter a long-term power purchase agreement upon feasibility determination toward a final investment decision. Separately, Amazon signed a 20-year PPA for Beaver Valley’s existing capacity of nearly 1,900 MW.",
-    "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
-    "src": "Vistra Corp. press release via PRNewswire, published 2026-12-21 5:00 a.m. EST (official)"
+    "headline": "SK hynix, via Yonhap: Plans US$10B cash commitment to an external AI and semiconductor investment fund",
+    "detail": "SK hynix said in a regulatory filing on 24 Dec 2026 that it will contribute US$10B in cash to an externally managed artificial intelligence and semiconductor fund over the next year. Contributions will be made in installments, and the exact commitment and investment period may change depending on external business circumstances. This is a financial investment fund, distinct from SK hynix’s own manufacturing capital expenditure.",
+    "src": "Yonhap News Agency, published 2026-12-24 8:17 a.m. KST (company regulatory filing)",
+    "url": "https://en.yna.co.kr/view/AEN20261224000800320"
   }
 ],
 };
