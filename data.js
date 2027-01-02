@@ -1,7 +1,7 @@
 // AI Datacenter Dashboard data. Every figure carries source/url/asOf. null = TBD (not invented).
 window.AIDC = {
-updated: "2026-12-30",
-updated_sgt: "30 Dec 2026, 8:13 AM SGT",
+updated: "2027-01-02",
+updated_sgt: "2 Jan 2027, 8:09 AM SGT",
 sources: {
  cnbcCapex:{t:"CNBC — Microsoft, Google hold capex forecasts",u:"https://www.cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html",d:"2026-10-29"},
  luminix:{t:"Luminix — Hyperscaler Capex Q3 2026 (compiles company guidance)",u:"https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026/source/4",d:"2026-10-30"},
@@ -99,27 +99,19 @@ layers: [
   segs:[["Compute","Servers & accelerators — largest share"],["Facilities","Shells, power, cooling (incl. leases)"],["MW buildout","GW-scale campuses; MW totals TBD per company"]],
   cos:[["AMZN","Amazon / AWS","~$220B 2026"],["GOOGL","Alphabet","$195–205B"],["MSFT","Microsoft","~$170B CY26"],["META","Meta","$135–145B"],["ORCL","Oracle","$90–95B FY27"],["SPCX","SpaceX (incl. xAI)","~$83–88B CY26 implied"]]}
 ],
-whatsNewWeekOf: "2026-12-24",
-whatsNewUpdated: "30 Dec 2026, 8:13 AM SGT",
+whatsNewWeekOf: "2026-12-27",
+whatsNewUpdated: "2 Jan 2027, 8:09 AM SGT",
 whatsNewEmpty:"No material CapEx/TAM changes since Q3 calls (29–30 Oct 2026).",
 
 comingUp: [
-  {
-    "date": "2027-01-01",
-    "event": "Export Controls Modernization Act of 2026 — presidential action deadline",
-    "status": "Reported",
-    "note": "NBC News (27 Dec 2026) reported that the bill, presented to the president on 21 Dec, would automatically become law unless signed or vetoed by 1 Jan 2027. President Trump said on 27 Dec he would not sign it but would allow it to become law. GovInfo’s S.6088 record, last updated 28 Dec 2026, does not yet record enactment. Corroborated by CNBC-TV18 (28 Dec 2026), which also reported 1 Jan.",
-    "src": "NBC News, 2026-12-27; official status: GovInfo S.6088",
-    "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-  },
   {
     "date": "2027-01-05",
     "time": "3:00–5:30 p.m. PT (7:00–9:30 a.m. 6 Jan SGT)",
     "event": "Intel Global Flagship Event (CES 2027 keynote, Las Vegas) and 6–7 Jan technology showcase",
     "status": "Confirmed",
-    "note": "Intel media alert (issued 30 Nov 2026, reported by Hardware Busters 20 Dec 2026) sets an invite-only keynote at The Venetian Hotel with livestream at Intel.com/CES, followed by a 6–7 Jan showcase. The media alert does not name a specific processor SKU or architecture codename.",
-    "src": "Intel CES 2027 media alert via Hardware Busters, 2026-12-20",
-    "url": "https://hwbusters.com/news/intel-ces-2027-keynote-january-5-schedule/"
+    "note": "Intel’s official CES 2027 page lists a livestream on Tuesday 5 Jan from 3:00–5:30 p.m. PT, with in-person attendance at the Venetian Hotel by invitation only, and lists further Intel sessions and activities on 6–7 Jan.",
+    "src": "Intel official CES 2027 page, opened 2027-01-02 SGT",
+    "url": "https://www.intel.com/content/www/us/en/events/ces.html"
   },
   {
     "date": "2027-01-05",
@@ -135,9 +127,9 @@ comingUp: [
     "time": "10:00 a.m. PT (2:00 a.m. 6 Jan SGT)",
     "event": "AMD CES 2027 Press Conference (Mandalay Bay, Las Vegas)",
     "status": "Confirmed",
-    "note": "AMD’s official CES 2027 page (reported by ArabHardware 22 Dec 2026) sets a 5 Jan livestreamed press conference presented by Computing and Graphics EVP & GM Jack Huynh; specific product SKUs have not been disclosed in advance.",
-    "src": "AMD CES 2027 page via ArabHardware, 2026-12-22",
-    "url": "https://arabhardware.net/en/news/amd-ces-2027-press-conference-time"
+    "note": "AMD’s official CES 2027 page lists its livestreamed press conference keynote for Tuesday 5 Jan 2027 at 10:00 a.m. PT, presented by Computing and Graphics EVP & GM Jack Huynh. The Mandalay Bay venue was reported by ArabHardware (22 Dec 2026). AMD separately lists an LVCC Campus Central Plaza showcase for 6–9 Jan.",
+    "src": "AMD official CES 2027 page, opened 2027-01-02 SGT; venue: ArabHardware, 2026-12-22",
+    "url": "https://www.amd.com/en/corporate/events/ces.html"
   },
   {
     "date": "2027-01-06",
@@ -165,6 +157,14 @@ comingUp: [
     "note": "Official TSMC Financial Calendar lists the December 2026 monthly sales release for Friday 8 Jan 2027 at 13:30 Asia/Taipei, completing Q4 2026 monthly revenue prints ahead of TSMC’s Q4 earnings conference.",
     "src": "TSMC Investor Relations Financial Calendar, opened 2026-12-23 SGT",
     "url": "https://investor.tsmc.com/english/financial-calendar"
+  },
+  {
+    "date": "2027-01-08",
+    "event": "Samsung Electronics Q4 2026 preliminary earnings",
+    "status": "Reported",
+    "note": "MoneyToday (31 Dec 2026) reported that, according to the electronics industry, Samsung Electronics is likely to announce preliminary fourth-quarter earnings on 8 Jan 2027. The Herald Business (1 Jan 2027) likewise reported, citing industry sources, that Samsung is scheduled to release them on 8 Jan. No company confirmation of the date was found.",
+    "src": "MoneyToday, 2026-12-31; corroborated by The Herald Business, 2027-01-01 (industry sources; unconfirmed)",
+    "url": "https://www.mt.co.kr/en/industry/2026/12/31/2026123114484215684"
   },
   {
     "date": "2027-01-11",
@@ -233,6 +233,93 @@ comingUp: [
 // Array shape {date, headline, detail?, url?, layer?, src?} — aggregated by master dashboard. Optional published_at / published_clock are real publication clocks only. The array is the rolling window as of the SGT stamp (17–23 Dec 2026). url stays null only when a link is not verified.
 whatsNewThisWeek: [
   {
+    "date": "2027-01-01",
+    "published_at": "2027-01-01T09:31:00+09:00",
+    "layer": "semis",
+    "headline": "The Korea Times (Yonhap): South Korea’s December 2026 exports hit a record $141.3B as semiconductor exports reach $74.45B",
+    "detail": "South Korea’s Ministry of Trade, Industry and Resources said in a 1 Jan 2027 press release that December exports jumped 103.3% year on year to a record $141.3B, the 19th consecutive monthly increase. Semiconductor exports soared 258% year on year to $74.45B. Imports rose 39% to $79.72B, leaving a monthly trade surplus of $61.58B. Full-year 2026 exports reached a record $1.19T, surpassing $1T for the first time.",
+    "src": "Yonhap via The Korea Times, published 2027-01-01 9:31 a.m. KST (government trade data)",
+    "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+  },
+  {
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T06:03:00-05:00",
+    "layer": "power",
+    "headline": "Xcel Energy: Signs 20-year power agreement for a hyperscaler data center backed by approximately 4.4 GW of new generation",
+    "detail": "Xcel Energy disclosed in a Form 8-K filed 31 Dec 2026 that it entered into a 20-year electric service agreement with an unnamed hyperscaler for a data center supported by approximately 4,400 MW of new generation resources: 3,000 MW company-owned and 1,400 MW from power purchase agreements. Xcel expects approximately $8B of incremental capital investment. The customer will bear the incremental costs of serving its load, with credit protections. Xcel expects to make regulatory filings seeking approval of the agreement and associated generation in 2027; the deal has not yet received that approval.",
+    "src": "Xcel Energy Form 8-K, SEC, filed 2026-12-31 (available on EDGAR 6:03 a.m. ET per StockTitan) (official)",
+    "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+  },
+  {
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T08:43:00+08:00",
+    "layer": "racks",
+    "headline": "Communications World, via Tencent News: China Mobile plans to procure 1,375 AI servers with 11,000 Alibaba T-Head PPU 1.5 accelerator cards (planned procurement)",
+    "detail": "Communications World reported on 31 Dec 2026 that China Mobile released centralized AI server procurement information on 30 Dec 2026, planning to buy 1,375 AI servers equipped with Alibaba chip unit T-Head’s PPU 1.5 accelerator cards, totaling 11,000 cards. The plan comprises 375 servers with 3,000 144G-memory cards and 1,000 servers with 8,000 96G-memory cards, all eight-card servers. This is a planned procurement, not a completed award.",
+    "src": "Communications World (通信世界) via Tencent News, published 2026-12-31 8:43 a.m. Beijing / SGT",
+    "url": "https://news.qq.com/rain/a/20261231A040BI00"
+  },
+  {
+    "date": "2026-12-30",
+    "published_at": "2026-12-30T18:27:00+09:00",
+    "layer": "memory",
+    "headline": "SK hynix, via CHOSUNBIZ: Agrees to buy €6.53B of ASML DUV lithography equipment for memory production through end-2028",
+    "detail": "SK hynix said in a regulatory filing on 30 Dec 2026 that it agreed to purchase €6.53B (about ₩9.3135T) of deep ultraviolet (DUV) lithography equipment from ASML. The company said it is securing equipment needed for medium- and long-term memory production in advance because of manufacturing and delivery lead times. Deliveries will be staged over two years through the end of 2028, with payments as each piece of equipment is delivered. The amount includes installation and modification costs and equals 5.3% of SK hynix’s consolidated assets at the end of the previous year.",
+    "src": "CHOSUNBIZ, published 2026-12-30 6:27 p.m. KST (company regulatory filing)",
+    "url": "https://biz.chosun.com/en/en-it/2026/12/30/HNPSE6I4BRB5RMQ5O3QGJGBTTI/"
+  },
+  {
+    "date": "2026-12-30",
+    "layer": "power",
+    "headline": "NRG Energy: Signs 15-year PPA to supply approximately 1 GW to a cloud and AI hyperscaler from a planned 1.2 GW Texas gas plant",
+    "detail": "NRG Energy announced on 30 Dec 2026 that it signed a long-term power purchase agreement with an unnamed investment-grade global cloud and AI hyperscaler to serve approximately 1 GW of new data center load. NRG plans to develop, own and operate a co-located 1.2 GW natural gas plant near Donie, Texas, an expected investment of approximately $3.2B, with 200 MW available to the ERCOT grid. The agreement covers 15 years from commercial operation. NRG expects the first unit online in late 2029 and full contracted capacity by early 2030, subject to project milestones and ad valorem agreements. NRG is also in discussions with the same customer about a potential additional 2.4 GW at a separate Texas site; that expansion is not an agreed project.",
+    "src": "NRG Energy press release, SEC Form 8-K exhibit 99.1, published 2026-12-30 (official)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
+  },
+  {
+    "date": "2026-12-30",
+    "layer": "semis",
+    "headline": "Huawei, via CHOSUNBIZ: Expects 2026 revenue above 1 trillion yuan, says Ascend 950 large-scale shipments began; warns of prolonged advanced semiconductor shortages",
+    "detail": "In his 30 Dec 2026 New Year’s message, Huawei rotating chairman Xu Zhijun said Huawei expected 2026 revenue to exceed 1 trillion yuan, a record; this is a company expectation, not reported full-year results. He listed the start of large-scale shipments of the Ascend 950 series among the year’s achievements. For 2027 he said Huawei must concentrate limited resources on AI factory competitiveness, resolving supply bottlenecks and computing infrastructure, and warned that geopolitical uncertainty will cause shortages of advanced semiconductor manufacturing processes, essential equipment and materials to persist for a long time.",
+    "src": "CHOSUNBIZ, published 2026-12-30 5:34 p.m. KST (company New Year’s message)",
+    "url": "https://biz.chosun.com/en/en-it/2026/12/30/D2P6D4ZTXFAXHPMUYKLM3PLMNU/"
+  },
+  {
+    "date": "2026-12-30",
+    "published_at": "2026-12-30T01:23:00-05:00",
+    "layer": "capex",
+    "headline": "CNBC / The Information: Oracle arranging to borrow up to $15.7B from Broadcom to buy OpenAI custom Jalapeño chips (reported)",
+    "detail": "CNBC reported on 30 Dec 2026 that, according to The Information citing two people familiar with the deal, Oracle has arranged to borrow up to $15.7B from Broadcom to buy OpenAI’s custom Jalapeño chips and could lease those chips to OpenAI. Oracle and Broadcom disclosed matching financing terms in separate regulatory filings, but neither named the counterparty or identified the chips. Oracle said it could draw funds through 29 Mar 2029 at a fixed 5.5% annual interest rate, repaying each draw in quarterly installments over five years, and reported no outstanding borrowings under the agreement as of 30 Nov. The chip purchase itself could exceed the loan amount, according to The Information.",
+    "src": "CNBC citing The Information, published 2026-12-30 1:23 a.m. ET (updated 8:33 a.m. ET)",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  },
+  {
+    "date": "2026-12-30",
+    "layer": "capex",
+    "headline": "Financial Times, via PYMNTS: Five tech giants forecast to spend $1.2T on capital expenditure in 2027, per Visible Alpha (forecast)",
+    "detail": "PYMNTS reported on 30 Dec 2026 that the Financial Times, citing a Visible Alpha estimate, expects Amazon, Google, Meta, Microsoft and Oracle to spend a combined $1.2T on capital expenditure in 2027, more than the rest of the S&P 500 combined. The five companies recorded $610B in capital expenditure in the first nine months of 2026, around 45% of the S&P 500’s $1.35T total, according to the FT. The 2027 figure is an analyst estimate, not company guidance.",
+    "src": "PYMNTS citing the Financial Times, published 2026-12-30",
+    "url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/"
+  },
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T12:03:00-05:00",
+    "layer": "semis",
+    "headline": "Reuters, via Yahoo Finance Canada: Google reportedly expects its 2027 custom AI chip production to roughly match NVIDIA’s (reported)",
+    "detail": "Reuters reported on 29 Dec 2026, citing two people familiar with Google’s plans, that Google expects its production volumes at contract chipmakers such as TSMC to roughly match NVIDIA’s in 2027. Another person familiar with the plans said Meta recently agreed to lease most of the 2027 capacity for Google’s TPU chips held by Crux AI, a joint venture backed by Google and Blackstone. Google and Crux AI declined to comment; NVIDIA and Meta did not respond, and TSMC said it does not comment on rumors or individual customers. This is an unconfirmed report, not company guidance.",
+    "src": "Reuters via Yahoo Finance Canada, published 2026-12-29 12:03 p.m. ET",
+    "url": "https://ca.finance.yahoo.com/news/nvidias-grip-ai-market-loosens-170325386.html"
+  },
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T22:16:00+09:00",
+    "layer": "cool",
+    "headline": "Naintech, via The Elec: Plans to unveil hybrid thermoelectric AI server rack cooling system at CES 2027",
+    "detail": "Naintech said on 29 Dec 2026 that it will unveil its hybrid thermoelectric rack cooling (HTRC) system at CES 2027, scheduled for 6–9 Jan in Las Vegas. The rack-integrated system uses fans and radiators under normal conditions and diverts coolant to a thermoelectric unit when GPU workloads exceed a threshold. At CES, Naintech plans to discuss validating the system’s performance under actual operating conditions with server manufacturers and data center operators.",
+    "src": "The Elec, published 2026-12-29 10:16 p.m. KST (company announcement)",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16831"
+  },
+  {
     "date": "2026-12-29",
     "published_at": "2026-12-29T18:46:00+08:00",
     "layer": "racks",
@@ -283,60 +370,6 @@ whatsNewThisWeek: [
     "detail": "SK hynix announced on 27 Dec 2026 that it completed development of HBM4E and started early mass production of the 8-High 32GB version, stacking eight 32Gb 1c DRAM dies with a 12nm base die and Advanced MR-MUF packaging. The company says the product exceeds 16Gbps per pin and improves power efficiency by more than 20% versus previous-generation HBM4. The early start supplies production-grade units for qualification by multiple global customers; SK hynix began sampling 12-High 48GB HBM4E in June.",
     "src": "SK hynix Newsroom, published 2026-12-27 (official)",
     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-  },
-  {
-    "date": "2026-12-25",
-    "published_at": "2026-12-25T11:55:00+09:00",
-    "layer": "memory",
-    "headline": "The Korea Times: Samsung Electronics DS division sets 2027 goals to reclaim HBM lead, mass-produce HBM4E in H1 2027, and return foundry to profit",
-    "detail": "Following its 23 Dec global strategy meeting led by CEO and DS chief Jun Young-hyun, Samsung plans HBM4E mass production in H1 2027 and 2nm preparation at Taylor, Texas. Samsung disclosed long-term memory supply agreements with 10 major customers (10 more in talks), targeting 60–70% of memory capacity under LTAs by 2030, and reported Q3 HBM4 sales more than tripled QoQ (~60% of HBM revenue); Counterpoint Research projects 40% Samsung, 37% SK hynix, and 23% Micron 2027 HBM shipment share.",
-    "src": "The Korea Times, published 2026-12-25 11:55 a.m. KST",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
-  },
-  {
-    "date": "2026-12-25",
-    "published_clock": "2026-12-25T12:01:08",
-    "layer": "capex",
-    "headline": "Seoul Economic Daily: 2027 Big Tech AI CapEx forecasts diverge between $1.2T (Morningstar) and $1.7T (JPMorgan) amid external-funding pressures (forecasts)",
-    "detail": "Research houses are split on 2027 hyperscaler spending: Morningstar forecasts $1.2T (+33% YoY vs. $900B in 2026, slowing from 87% growth) across Alphabet, Microsoft, Amazon, Meta, SpaceX, and Oracle; TrendForce (4 Dec) cut its nine-giant forecast (five U.S. ex-SpaceX plus ByteDance, Tencent, Alibaba, and Baidu) to $1.46T (+55%); JPMorgan projects $1.7T (+87%) for the six U.S. giants. S&P Global Ratings estimates $600B in 2026 external funding as CapEx exceeds operating cash flow (analyst forecasts, not company guidance).",
-    "src": "Seoul Economic Daily, published 2026-12-25 12:01:08",
-    "url": "https://en.sedaily.com/business/2026/12/25/big-tech-ai-spending-forecasts-split-for-2027"
-  },
-  {
-    "date": "2026-12-24",
-    "published_at": "2026-12-24T12:38:00-05:00",
-    "layer": "semis",
-    "headline": "NBC News: President Trump says he will sign the Export Controls Modernization Act into law despite reservations (“I’m not going to do a veto”)",
-    "detail": "After unanimous House (331–0) and Senate passage earlier in the week, President Trump told NBC News on 24 Dec he will sign the sweeping two-tier AI chip export controls legislation as soon as it reaches his desk, stating “we want to guard our elite chips, but other chips we want to sell.” Statement of intent; bill awaits formal presidential signature.",
-    "src": "NBC News, published 2026-12-24 12:38 p.m. EST (updated 7:25 p.m. EST)",
-    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
-  },
-  {
-    "date": "2026-12-24",
-    "published_clock": "2026-12-24T06:30:28",
-    "layer": "memory",
-    "headline": "Seoul Economic Daily: Samsung Electronics and SK hynix extend Big Tech memory supply LTAs to seven years (through 2033) alongside Micron’s $172B RPO filing",
-    "detail": "Industry sources report Samsung Electronics and SK hynix have signed new seven-year memory long-term agreements (LTAs) or extended five-year contracts by two years as Big Tech locks in supply through 2033 (Samsung with 10 large customers covering up to 70% of capacity through 2030; SK hynix with 14 covering >50% of 2027–2028 capacity). Micron’s 18 Dec SEC Q1 FY2027 filing similarly extended contracted revenue recognition to seven years (from five) as remaining performance obligations rose to $172B from $134B QoQ.",
-    "src": "Seoul Economic Daily, published 2026-12-24 06:30:28",
-    "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years"
-  },
-  {
-    "date": "2026-12-24",
-    "published_at": "2026-12-24T10:01:24-05:00",
-    "layer": "power",
-    "headline": "New York Governor Kathy Hochul, via ABC7 New York: Signs Responsible Data Center Development Act into law, extending hyperscale data center moratorium through 2027",
-    "detail": "Governor Hochul signed the Responsible Data Center Development Act (S.10642/A.11560, per the Governor’s official 24 Dec 2026 announcement) into law on 24 Dec 2026. ABC7 New York reports that the enacted law extends the statewide moratorium on new hyperscale data centers through 2027, requires developers to cover more of their energy costs, and requires data centers of 20 MW or more to obtain at least 70% of their electricity from renewable sources by 2040. Data centers of 36 MW or more must hold public hearings and negotiate binding community benefits agreements before environmental permits. The Real Deal (24 Dec 2026) reports that further chapter amendments are expected to be voted on in the next legislative session; those amendments are not yet enacted. Neither the law nor these reports identifies a specific site as cancelled.",
-    "src": "ABC7 New York, published 2026-12-24 10:01 a.m. EST; corroborated by New York Governor’s official announcement, 2026-12-24",
-    "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/"
-  },
-  {
-    "date": "2026-12-24",
-    "published_at": "2026-12-24T08:17:27+09:00",
-    "layer": "capex",
-    "headline": "SK hynix, via Yonhap: Plans US$10B cash commitment to an external AI and semiconductor investment fund",
-    "detail": "SK hynix said in a regulatory filing on 24 Dec 2026 that it will contribute US$10B in cash to an externally managed artificial intelligence and semiconductor fund over the next year. Contributions will be made in installments, and the exact commitment and investment period may change depending on external business circumstances. This is a financial investment fund, distinct from SK hynix’s own manufacturing capital expenditure.",
-    "src": "Yonhap News Agency, published 2026-12-24 8:17 a.m. KST (company regulatory filing)",
-    "url": "https://en.yna.co.kr/view/AEN20261224000800320"
   }
 ],
 };

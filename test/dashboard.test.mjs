@@ -23,7 +23,7 @@ function loadSites() {
 }
 
 const NOW = Date.parse("2026-11-07T04:39:00Z");
-const WINDOW = Date.parse("2026-12-30T00:13:00Z");
+const WINDOW = Date.parse("2027-01-02T00:09:00Z");
 
 test("shared feeds keep the master-dashboard export shape", () => {
   const window = loadData();
@@ -37,14 +37,14 @@ test("shared feeds keep the master-dashboard export shape", () => {
       assert.ok(["date", "headline", "detail", "url", "layer", "src", "published_at", "published_clock"].includes(key), key);
     }
   }
-  assert.equal(window.AIDC.updated_sgt, "30 Dec 2026, 8:13 AM SGT");
-  assert.equal(window.AIDC.whatsNewWeekOf, "2026-12-24");
-  assert.equal(window.AIDC.whatsNewUpdated, "30 Dec 2026, 8:13 AM SGT");
-  assert.equal(window.AIDC.updated, "2026-12-30");
+  assert.equal(window.AIDC.updated_sgt, "2 Jan 2027, 8:09 AM SGT");
+  assert.equal(window.AIDC.whatsNewWeekOf, "2026-12-27");
+  assert.equal(window.AIDC.whatsNewUpdated, "2 Jan 2027, 8:09 AM SGT");
+  assert.equal(window.AIDC.updated, "2027-01-02");
   const items = window.AIDC.whatsNewThisWeek;
-  assert.equal(items.length, 12);
-  assert.ok(items.every((item) => item.date >= "2026-12-24" && item.date <= "2026-12-30"));
-  assert.equal(items.some((item) => item.date <= "2026-12-23"), false);
+  assert.equal(items.length, 16);
+  assert.ok(items.every((item) => item.date >= "2026-12-27" && item.date <= "2027-01-02"));
+  assert.equal(items.some((item) => item.date <= "2026-12-26"), false);
   for (const item of window.AIDC.comingUp) {
     assert.match(item.date, /^\d{4}-\d{2}-\d{2}$/);
     assert.equal(typeof item.event, "string");
@@ -56,7 +56,7 @@ test("shared feeds keep the master-dashboard export shape", () => {
 test("rolling seven SGT dates, newest first, no date-only 48h badge", () => {
   const { AIDC } = loadData();
   const shown = logic.selectWhatsNew(AIDC.whatsNewThisWeek, WINDOW);
-  assert.equal(shown.length, 12);
+  assert.equal(shown.length, 16);
   assert.ok(shown.every((item) => logic.inRolling7(item.date, WINDOW)));
   for (let i = 1; i < shown.length; i++) assert.ok(shown[i - 1].date >= shown[i].date);
   assert.equal(logic.inRolling7("2026-11-01", NOW), true);
@@ -67,78 +67,40 @@ test("rolling seven SGT dates, newest first, no date-only 48h badge", () => {
   assert.equal(logic.isFresh({ date: "2026-11-04", published_at: "2026-11-04T14:41:00-06:00" }, NOW), false);
   const fresh = shown.filter((item) => logic.isFresh(item, WINDOW));
   assert.deepEqual(Array.from(fresh, (item) => item.headline), [
-    "Inventec, via CNA: Board approves US$60M capital injection for North American AI server expansion; plans US$220M Houston factory renovation",
-    "UDN / Shanghai Securities News: Chinese optical module makers report 800G prices up 10% and 1.6T up 25–30% amid DSP shortages (reported)",
-    "Munters: Wins record approximately SEK 4.7B data center cooling orders from a U.S. colocation customer"
+    "The Korea Times (Yonhap): South Korea’s December 2026 exports hit a record $141.3B as semiconductor exports reach $74.45B",
+    "Communications World, via Tencent News: China Mobile plans to procure 1,375 AI servers with 11,000 Alibaba T-Head PPU 1.5 accelerator cards (planned procurement)",
+    "Xcel Energy: Signs 20-year power agreement for a hyperscaler data center backed by approximately 4.4 GW of new generation"
   ]);
   assert.equal(fresh.some((item) => item.headline.startsWith("SK hynix: Starts early mass production")), false);
   assert.equal(fresh.some((item) => item.headline.startsWith("The Korea Times:")), false);
   assert.equal(fresh.some((item) => item.headline.startsWith("U.S. Department of Defense:")), false);
 });
 
-test("24–30 Dec window keeps verified in-range items and drops prior 21–23 Dec items", () => {
+test("27 Dec 2026–2 Jan 2027 window keeps verified in-range items and drops prior 24–25 Dec items", () => {
   const { AIDC } = loadData();
   const items = AIDC.whatsNewThisWeek;
-  assert.equal(AIDC.whatsNewWeekOf, "2026-12-24");
-  assert.equal(items.length, 12);
-  assert.ok(items.every((item) => item.date >= "2026-12-24" && item.date <= "2026-12-30"));
-  assert.equal(items.some((item) => item.date < "2026-12-24"), false);
+  assert.equal(AIDC.whatsNewWeekOf, "2026-12-27");
+  assert.equal(items.length, 16);
+  assert.ok(items.every((item) => item.date >= "2026-12-27" && item.date <= "2027-01-02"));
+  assert.equal(items.some((item) => item.date < "2026-12-27"), false);
   const droppedUrls = [
-    "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
-    "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html",
-    "https://www.techtimes.com/articles/332916/20261223/nvidia-credit-downgrade-sp-faults-weak-oversight-despite-strong-finances.htm",
-    "https://www.jain.com/vertiv-30mw-ai-liquid-cooling-deployment-cldc-mumbai-01/",
-    "https://www.techtimes.com/articles/332854/20261222/sk-hynix-hands-unitest-its-biggest-hbm4-ai-memory-chip-tester-order-so-far.htm",
-    "https://www.tokenpost.com/news/business/80187",
-    "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
-    "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
-    "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-    "https://en.sedaily.com/economy/2026/12/22/samsung-to-take-hbm-crown-next-year-with-40-percent-share",
-    "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-    "https://www.datacenterdynamics.com/en/video-interviews/studio/dcd-studio-engineering-the-liquid-cooled-ai-factory-with-ali-heydari-nvidia/",
-    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-    "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
-    "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
+    "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
+    "https://en.sedaily.com/business/2026/12/25/big-tech-ai-spending-forecasts-split-for-2027",
+    "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+    "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+    "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/",
+    "https://en.yna.co.kr/view/AEN20261224000800320"
   ];
   for (const url of droppedUrls) assert.equal(items.some((item) => item.url === url), false, url);
   for (let i = 1; i < items.length; i++) assert.ok(items[i - 1].date >= items[i].date);
   assert.equal(new Set(items.map((item) => item.url)).size, items.length);
-  assert.equal(logic.inRolling7("2026-12-23", WINDOW), false);
-  assert.equal(logic.inRolling7("2026-12-24", WINDOW), true);
-  assert.equal(logic.inRolling7("2026-12-30", WINDOW), true);
-  assert.equal(logic.inRolling7("2026-12-31", WINDOW), false);
+  assert.equal(logic.inRolling7("2026-12-26", WINDOW), false);
+  assert.equal(logic.inRolling7("2026-12-27", WINDOW), true);
+  assert.equal(logic.inRolling7("2027-01-02", WINDOW), true);
+  assert.equal(logic.inRolling7("2027-01-03", WINDOW), false);
 });
 
-test("24–25 Dec retained policy, memory, and CapEx items match verified source figures", () => {
-  const { AIDC } = loadData();
-  const items = AIDC.whatsNewThisWeek;
-
-  const trump = items.find((item) => item.headline.startsWith("NBC News: President Trump says he will sign"));
-  assert.equal(trump.date, "2026-12-24");
-  assert.equal(trump.published_at, "2026-12-24T12:38:00-05:00");
-  assert.match(trump.detail, /331–0/);
-  assert.match(trump.detail, /awaits formal presidential signature/);
-
-  const sam = items.find((item) => item.headline.startsWith("The Korea Times:"));
-  assert.equal(sam.date, "2026-12-25");
-  assert.match(sam.detail, /HBM4E/);
-  assert.match(sam.detail, /60–70%/);
-  assert.match(sam.detail, /40% Samsung/);
-
-  const lta = items.find((item) => item.headline.startsWith("Seoul Economic Daily: Samsung Electronics and SK hynix"));
-  assert.equal(lta.date, "2026-12-24");
-  assert.match(lta.detail, /seven-year/);
-  assert.match(lta.detail, /\$172B/);
-
-  const capex = items.find((item) => item.headline.startsWith("Seoul Economic Daily: 2027 Big Tech AI CapEx"));
-  assert.equal(capex.date, "2026-12-25");
-  assert.match(capex.detail, /\$1\.2T/);
-  assert.match(capex.detail, /\$1\.46T/);
-  assert.match(capex.detail, /\$1\.7T/);
-
-});
-
-test("24–29 Dec new memory, cooling, racks, networking, funding, and policy items match verified source figures", () => {
+test("27–29 Dec retained memory, cooling, racks, networking, and policy items match verified source figures", () => {
   const { AIDC } = loadData();
   const items = AIDC.whatsNewThisWeek;
   {
@@ -200,28 +162,124 @@ test("24–29 Dec new memory, cooling, racks, networking, funding, and policy it
     assert.match(item.headline + " " + item.detail, /16Gbps/);
     assert.match(item.headline + " " + item.detail, /more than 20%/);
   }
-  {
-    const item = items.find((entry) => entry.headline.startsWith("New York Governor Kathy Hochul, via ABC7 New York:"));
-    assert.ok(item);
-    assert.equal(item.date, "2026-12-24");
-    assert.equal(item.layer, "power");
-    assert.equal(item.url, "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/");
-    assert.match(item.headline + " " + item.detail, /2027/);
-    assert.match(item.headline + " " + item.detail, /70%/);
-    assert.match(item.headline + " " + item.detail, /not yet enacted/);
-    assert.match(item.headline + " " + item.detail, /specific site as cancelled/);
-  }
-  {
-    const item = items.find((entry) => entry.headline.startsWith("SK hynix, via Yonhap:"));
-    assert.ok(item);
-    assert.equal(item.date, "2026-12-24");
-    assert.equal(item.layer, "capex");
-    assert.equal(item.url, "https://en.yna.co.kr/view/AEN20261224000800320");
-    assert.match(item.headline + " " + item.detail, /US\$10B/);
-    assert.match(item.headline + " " + item.detail, /financial investment fund/);
-  }
 });
 
+
+test("29 Dec 2026–1 Jan 2027 new items match verified source figures", () => {
+  const { AIDC } = loadData();
+  const items = AIDC.whatsNewThisWeek;
+  {
+    const item = items.find((entry) => entry.headline.startsWith("The Korea Times (Yonhap):"));
+    assert.ok(item);
+    assert.equal(item.date, "2027-01-01");
+    assert.equal(item.layer, "semis");
+    assert.equal(item.url, "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales");
+    assert.equal(item.published_at, "2027-01-01T09:31:00+09:00");
+    assert.match(item.headline + " " + item.detail, /\$141\.3B/);
+    assert.match(item.headline + " " + item.detail, /\$74\.45B/);
+    assert.match(item.headline + " " + item.detail, /103\.3%/);
+    assert.match(item.headline + " " + item.detail, /258%/);
+    assert.match(item.headline + " " + item.detail, /\$1\.19T/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Xcel Energy:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-31");
+    assert.equal(item.layer, "power");
+    assert.equal(item.url, "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm");
+    assert.equal(item.published_at, "2026-12-31T06:03:00-05:00");
+    assert.match(item.headline + " " + item.detail, /4,400 MW/);
+    assert.match(item.headline + " " + item.detail, /3,000 MW/);
+    assert.match(item.headline + " " + item.detail, /1,400 MW/);
+    assert.match(item.headline + " " + item.detail, /\$8B/);
+    assert.match(item.headline + " " + item.detail, /not yet received/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Communications World, via Tencent News:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-31");
+    assert.equal(item.layer, "racks");
+    assert.equal(item.url, "https://news.qq.com/rain/a/20261231A040BI00");
+    assert.equal(item.published_at, "2026-12-31T08:43:00+08:00");
+    assert.match(item.headline + " " + item.detail, /1,375/);
+    assert.match(item.headline + " " + item.detail, /11,000/);
+    assert.match(item.headline + " " + item.detail, /not a completed award/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("SK hynix, via CHOSUNBIZ:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-30");
+    assert.equal(item.layer, "memory");
+    assert.equal(item.url, "https://biz.chosun.com/en/en-it/2026/12/30/HNPSE6I4BRB5RMQ5O3QGJGBTTI/");
+    assert.equal(item.published_at, "2026-12-30T18:27:00+09:00");
+    assert.match(item.headline + " " + item.detail, /€6\.53B/);
+    assert.match(item.headline + " " + item.detail, /end of 2028/);
+    assert.match(item.headline + " " + item.detail, /5\.3%/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("NRG Energy:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-30");
+    assert.equal(item.layer, "power");
+    assert.equal(item.url, "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm");
+    assert.match(item.headline + " " + item.detail, /1\.2 GW/);
+    assert.match(item.headline + " " + item.detail, /\$3\.2B/);
+    assert.match(item.headline + " " + item.detail, /late 2029/);
+    assert.match(item.headline + " " + item.detail, /not an agreed project/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Huawei, via CHOSUNBIZ:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-30");
+    assert.equal(item.layer, "semis");
+    assert.equal(item.url, "https://biz.chosun.com/en/en-it/2026/12/30/D2P6D4ZTXFAXHPMUYKLM3PLMNU/");
+    assert.match(item.headline + " " + item.detail, /1 trillion yuan/);
+    assert.match(item.headline + " " + item.detail, /Ascend 950/);
+    assert.match(item.headline + " " + item.detail, /not reported full-year results/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("CNBC / The Information:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-30");
+    assert.equal(item.layer, "capex");
+    assert.equal(item.url, "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html");
+    assert.equal(item.published_at, "2026-12-30T01:23:00-05:00");
+    assert.match(item.headline + " " + item.detail, /\$15\.7B/);
+    assert.match(item.headline + " " + item.detail, /5\.5%/);
+    assert.match(item.headline + " " + item.detail, /29 Mar 2029/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Financial Times, via PYMNTS:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-30");
+    assert.equal(item.layer, "capex");
+    assert.equal(item.url, "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/");
+    assert.match(item.headline + " " + item.detail, /\$1\.2T/);
+    assert.match(item.headline + " " + item.detail, /\$610B/);
+    assert.match(item.headline + " " + item.detail, /not company guidance/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Naintech, via The Elec:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-29");
+    assert.equal(item.layer, "cool");
+    assert.equal(item.url, "https://www.thelec.net/news/articleView.html?idxno=16831");
+    assert.equal(item.published_at, "2026-12-29T22:16:00+09:00");
+    assert.match(item.headline + " " + item.detail, /CES 2027/);
+    assert.match(item.headline + " " + item.detail, /HTRC/);
+  }
+  {
+    const item = items.find((entry) => entry.headline.startsWith("Reuters, via Yahoo Finance Canada:"));
+    assert.ok(item);
+    assert.equal(item.date, "2026-12-29");
+    assert.equal(item.layer, "semis");
+    assert.equal(item.url, "https://ca.finance.yahoo.com/news/nvidias-grip-ai-market-loosens-170325386.html");
+    assert.equal(item.published_at, "2026-12-29T12:03:00-05:00");
+    assert.match(item.headline + " " + item.detail, /2027/);
+    assert.match(item.headline + " " + item.detail, /Crux AI/);
+    assert.match(item.headline + " " + item.detail, /not company guidance/);
+  }
+});
 
 test("ballot and Texas items do not assert removed claims and comingUp includes confirmed Jan 2027 catalysts", () => {
   const text = fs.readFileSync(new URL("../data.js", import.meta.url), "utf8");
@@ -232,14 +290,17 @@ test("ballot and Texas items do not assert removed claims and comingUp includes 
   assert.equal(AIDC.whatsNewThisWeek.some((item) => item.headline.includes("Hinojosa")), false);
   assert.equal(AIDC.comingUp.length, 14);
   for (let i = 1; i < AIDC.comingUp.length; i++) assert.ok(AIDC.comingUp[i - 1].date <= AIDC.comingUp[i].date);
-  assert.equal(AIDC.comingUp.some((item) => item.date < "2026-12-30"), false);
+  assert.equal(AIDC.comingUp.some((item) => item.date < "2027-01-02"), false);
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("AMD CES 2027 Press Conference") && item.date === "2027-01-05"));
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("TSMC Monthly Sales — December 2026") && item.date === "2027-01-08"));
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("TSMC Q4 2026 Results") && item.date === "2027-01-14"));
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("NVIDIA at CES 2027") && item.date === "2027-01-05"));
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("Intel Global Flagship Event") && item.date === "2027-01-05"));
   assert.ok(AIDC.comingUp.some((item) => item.event.includes("PUCT") && item.date === "2027-01-14"));
-  assert.ok(AIDC.comingUp.some((item) => item.event === "Export Controls Modernization Act of 2026 — presidential action deadline" && item.date === "2027-01-01" && item.status === "Reported"));
+  assert.equal(AIDC.comingUp.some((item) => item.event === "Export Controls Modernization Act of 2026 — presidential action deadline"), false);
+  assert.ok(AIDC.comingUp.some((item) => item.event === "Samsung Electronics Q4 2026 preliminary earnings" && item.date === "2027-01-08" && item.status === "Reported"));
+  assert.ok(AIDC.comingUp.some((item) => item.event.includes("AMD CES 2027 Press Conference") && item.url === "https://www.amd.com/en/corporate/events/ces.html" && item.status === "Confirmed"));
+  assert.ok(AIDC.comingUp.some((item) => item.event.includes("Intel Global Flagship Event") && item.url === "https://www.intel.com/content/www/us/en/events/ces.html" && item.status === "Confirmed"));
   assert.ok(AIDC.comingUp.some((item) => item.event === "CES 2027 (Las Vegas)" && item.date === "2027-01-06" && item.status === "Confirmed"));
   assert.ok(AIDC.comingUp.some((item) => item.event === "Applied Digital Q2 FY2027 results conference call" && item.date === "2027-01-07" && item.status === "Confirmed"));
   assert.ok(AIDC.comingUp.some((item) => item.event === "GE Vernova Q4 2026 earnings webcast" && item.date === "2027-01-27" && item.status === "Confirmed"));
@@ -285,17 +346,19 @@ test("eight campuses, Abilene cluster, no cross-basis sizing, null is not zero",
   assert.equal(raw.sources["risk-uae"].access_caveat.includes("401") || raw.follow_up_recheck.uae.includes("401"), true);
 });
 
-test("30 Dec refresh covers all stack layers without dropping retained in-window items", () => {
+test("2 Jan refresh covers all stack layers without dropping retained in-window items", () => {
   const { AIDC } = loadData();
   const layers = new Set(AIDC.whatsNewThisWeek.map((item) => item.layer));
   for (const expected of ["semis", "memory", "power", "net", "cool", "racks", "capex"]) {
     assert.ok(layers.has(expected), "missing layer " + expected);
   }
   for (const url of [
-    "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
-    "https://en.sedaily.com/business/2026/12/25/big-tech-ai-spending-forecasts-split-for-2027",
-    "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-    "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years"
+    "https://www.cna.com.tw/news/afe/202612290284.aspx",
+    "https://udn.com/news/story/7333/9969151",
+    "https://www.prnewswire.com/news-releases/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4-7--302975389.html",
+    "https://public-inspection.federalregister.gov/2026-26493.pdf",
+    "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+    "https://news.skhynix.com/en/mass-production-hbm4e/"
   ]) {
     assert.ok(AIDC.whatsNewThisWeek.some((item) => item.url === url), url);
   }
